@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -15,7 +15,7 @@
 
 # Incoming Reports — Decisions and Remaining Questions
 
-[← Topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Current decisions](https://github.com/Finland6738/wow-forever-game-design/wiki/Glossary-And-Decisions) · [Warfare model comparison](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models)
+[← Topic directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Current decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Glossary-And-Decisions) · [Warfare model comparison](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models)
 
 ## Selected directions
 
@@ -58,7 +58,7 @@ The report's 9 classes × 3 specializations × 2 difficulties × 10 seasons = 54
 
 The early concern about compulsory guild fragmentation changes when city combat is voluntary and local. A guild can continue ordinary activities with city rivalry switched off. Inside the area, participating rival-city members need consistent targeting and support rules; party/guild membership cannot silently override their chosen hostility.
 
-The [comparison](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) evaluates two-faction, full-city and bivalent approaches. The preferred prototype uses ordinary faction combat as a foundation and evaluates the city relationship per pair. Turning on one person's flag must not change the entire battlefield's mode or create immunity against ordinary legal PvP.
+The [comparison](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models) evaluates two-faction, full-city and bivalent approaches. The preferred prototype uses ordinary faction combat as a foundation and evaluates the city relationship per pair. Turning on one person's flag must not change the entire battlefield's mode or create immunity against ordinary legal PvP.
 
 Territory can record major-faction ownership and city stewardship as separate levels. Exact capture claims, mixed-city groups, repeated recapture trading and support from unflagged allies must be solved in the pilot. The broader province/supply/fortress system remains a possible later expansion, not required infrastructure for the initial guard-and-boss camps.
 
@@ -68,7 +68,7 @@ The selected base-object/conditional-variant model distinguishes possession from
 
 A 50% loss of 10,000,000 leaves 5,000,000, so it does not guarantee falling below a 1,000,000 first-reward threshold. Current-service eligibility already deactivates a departed city's crest. A stronger below-first-reward reset would be an additional rule, not a mathematical consequence of halving.
 
-Toggling combat off should not itself be treated as city desertion. [Warfare rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) records the recommended distinction and the remaining tuning.
+Toggling combat off should not itself be treated as city desertion. [Warfare rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards) records the recommended distinction and the remaining tuning.
 
 ## Remaining work
 
@@ -77,6 +77,6 @@ Specify the smallest useful Rune/repertoire and Warfare pilots, choose stat and 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/proposals/incoming-reports-review.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/proposals/incoming-reports-review.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/proposals/incoming-reports-review.md)
+> Source: [docs/proposals/incoming-reports-review.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/proposals/incoming-reports-review.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/proposals/incoming-reports-review.md)
 
 </details>

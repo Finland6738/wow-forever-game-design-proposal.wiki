@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -12,9 +12,9 @@
 
 # Equipment and Progression
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Raids](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids) · [Rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Raids](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raids) · [Rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
 
-![Equipment, finite Runes, scoped raid equipment, a one-slot ability collection and recognition have separate purposes and limits.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/progression-channels.svg)
+![Equipment, finite Runes, scoped raid equipment, a one-slot ability collection and recognition have separate purposes and limits.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/progression-channels.svg)
 
 ## Complementary progression channels
 
@@ -30,23 +30,23 @@
 
 Accessible quests, dungeons, professions and reviewed world rewards provide reasonable preparation alternatives. A newly leveled character still prepares; an adequately equipped returning character does not replace every slot merely because several updates passed.
 
-The [raid contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#design-contract) explains the full baseline rule. [Player journeys](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq) show how it works for new characters, returning raiders and Veteran-only groups.
+The [raid contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raids#design-contract) explains the full baseline rule. [Player journeys](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq) show how it works for new characters, returning raiders and Veteran-only groups.
 
-The revised promise concerns direct equipment access, not an immediately complete ability library. A player may revisit a specific historical raid to learn a useful ability for an optimized build. [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) records that intentional progression goal. [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) provide a separate finite numerical journey already included in the permanent power envelope.
+The revised promise concerns direct equipment access, not an immediately complete ability library. A player may revisit a specific historical raid to learn a useful ability for an optimized build. [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) records that intentional progression goal. [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) provide a separate finite numerical journey already included in the permanent power envelope.
 
 ## Effective power includes effects
 
 Item level alone does not establish equivalence. Stats, weapon behavior, procs, enchants, consumables, pets and interactions affect real capability. Contextual effects require authoritative scope checks, effect-family rules and capped budgets.
 
-See the [technical framework](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework) for state transitions and acceptance cases. [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons) use accessible approved profiles so legacy item farming does not become their hidden preparation track.
+See the [technical framework](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework) for state transitions and acceptance cases. [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons) use accessible approved profiles so legacy item farming does not become their hidden preparation track.
 
 ## Selected directions and remaining decisions
 
-Fixed-ceiling Rune progression and the globally useful one-slot raid repertoire are selected directions. Each difficulty teaches only its own repertoire option. Exact Rune tuning, reward eligibility/production scope and competitive normalization remain open. A separate Mastery-XP tree is not adopted automatically. The [review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) tracks the remaining decisions.
+Fixed-ceiling Rune progression and the globally useful one-slot raid repertoire are selected directions. Each difficulty teaches only its own repertoire option. Exact Rune tuning, reward eligibility/production scope and competitive normalization remain open. A separate Mastery-XP tree is not adopted automatically. The [review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review) tracks the remaining decisions.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/systems/equipment-and-progression.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/systems/equipment-and-progression.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/equipment-and-progression.md)
+> Source: [docs/systems/equipment-and-progression.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/systems/equipment-and-progression.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/systems/equipment-and-progression.md)
 
 </details>

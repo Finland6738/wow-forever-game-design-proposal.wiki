@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -24,11 +24,11 @@
 
 # A conceptual framework for scoped power
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Evaluation plan](https://github.com/Finland6738/wow-forever-game-design/wiki/Roadmap-And-Evaluation)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Evaluation plan](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation)
 
 > This is a behavior specification and an illustrative data model. It is not production code, an API contract, a database migration, or a description of Blizzard's internal systems. Exact budgets, performance costs and engine integration need investigation.
 
-![Server-owned policies validate equipment, finite Runes, contextual scope and one repertoire entry before computing the effective loadout.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/power-validation.svg)
+![Server-owned policies validate equipment, finite Runes, contextual scope and one repertoire entry before computing the effective loadout.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/power-validation.svg)
 
 ## Invariants
 
@@ -176,7 +176,7 @@ An archive or preset system stores references to owned effects. It should not cr
 
 ## Settlement state and reconstruction
 
-Bind a settlement cycle to a canonical event ID within an explicit world/ruleset scope. State transitions follow the [invasion lifecycle](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions); related world copies consume a versioned authoritative snapshot rather than independently creating reward-bearing destructions.
+Bind a settlement cycle to a canonical event ID within an explicit world/ruleset scope. State transitions follow the [invasion lifecycle](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions); related world copies consume a versioned authoritative snapshot rather than independently creating reward-bearing destructions.
 
 Validate a resource delivery as one transaction: check project state and accepted quantity, consume only that quantity, advance project progress and record the contribution ID. Retried requests cannot consume resources twice or grant duplicate progress. Completed projects reject or return overflow under a published policy.
 
@@ -224,9 +224,9 @@ The preferred prototype combines ordinary faction combat and the local opt-in ci
 
 Record race origin and chosen major faction separately. Every proposed new race permits either major faction after its introduction; city-standard eligibility then follows the chosen faction. Race appearance must not decide targeting permissions. Armor adaptations change presentation, not item identity, slot count or effective power.
 
-An Artificer deployment needs an owner, construct identifier, anchor, function/loadout, independent health and threat relation. Only the owner's repair actions restore construct HP; ordinary direct/group healing targets the player instead. Ordinary dummies stay stationary until a valid command moves them. The extra autonomous capstone has a separate duration/cooldown state and reviewed power allowance. Threat-transfer and external-prevention policies still need engine validation; no production architecture is claimed. See the [tank dossier](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer).
+An Artificer deployment needs an owner, construct identifier, anchor, function/loadout, independent health and threat relation. Only the owner's repair actions restore construct HP; ordinary direct/group healing targets the player instead. Ordinary dummies stay stationary until a valid command moves them. The extra autonomous capstone has a separate duration/cooldown state and reviewed power allowance. Threat-transfer and external-prevention policies still need engine validation; no production architecture is claimed. See the [tank dossier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer).
 
-The Summoner reserve has gathered, committed and consumed states, owned by one player. Its small beings have no targetable health state. Counterplay follows caster/effect rules; decorative followers cannot multiply procs, reward shares or raid bonuses. Scope and normalization apply through the owner. See [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner).
+The Summoner reserve has gathered, committed and consumed states, owned by one player. Its small beings have no targetable health state. Counterplay follows caster/effect rules; decorative followers cannot multiply procs, reward shares or raid bonuses. Scope and normalization apply through the owner. See [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner).
 
 Support contributions require validated control, prevention, dispel or objective events rather than damage-only eligibility. A support occupies one of a five-player group's flexible slots; both selected group patterns face the same ordinary encounter. Competitive composition/profile rules remain open. These are behavior contracts for prototypes, not new live systems.
 
@@ -305,6 +305,6 @@ The largest unresolved risk is effective-power balancing across classes and enco
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/04-technical-framework.md)
+> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/04-technical-framework.md)
 
 </details>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -25,11 +25,11 @@
 
 # Races
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) · [Identity review questions](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles#questions-for-the-next-design-review)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) · [Identity review questions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#questions-for-the-next-design-review)
 
 Start with **ten peoples already represented in Vanilla, The Burning Crusade or Wrath of the Lich King**. Their existing NPC appearance is the visual reference, rather than an invented replacement name. Six original concepts remain below as secondary alternatives. None is an announced playable addition.
 
-![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/identity-development.svg)
+![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/identity-development.svg)
 
 ## Selection policy and historical scope
 
@@ -47,16 +47,16 @@ The work bands compare expected complexity, not measured time or production esti
 
 | Candidate | Historical visual reference | Distinct identity | Expected fitting work | Recommendation |
 | --- | --- | --- | --- | --- |
-| [Ethereals](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#1-ethereals) — Eterei | TBC; Consortium and Mana-Tombs | Wrapped energy body | Substantial: opacity, body layers, anchors and robes | High creative priority; first equipment proof |
-| [Ogres](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#2-ogres) | Vanilla; Stonemaul and other clans | Large, heavy-built humanoid | Substantial: scale, belly, shoulders and helmets | Strong candidate; begin with one head |
-| [Naga](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#3-naga) | Vanilla coasts and Blackfathom Deeps | Serpentine body | Exceptional: tail, leg/foot presentation, mounts and arms | Desirable research candidate; separate feasibility track |
-| [Classic Worgen](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#4-classic-worgen) | Vanilla Silverpine and Shadowfang Keep | Older feral werewolf silhouette | Substantial: muzzle, posture, claws and animations | Prototype the requested appearance explicitly |
-| [Quilboar / Razormane](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#5-quilboar-and-the-razormane) | Vanilla Durotar and the Barrens | Bristles, tusks and thornland culture | Substantial: mane, muzzle, torso and back items | Strong candidate with narrative review |
-| [Kobolds](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#6-kobolds) — Coboldi | Vanilla Elwynn mines | Small underground people | Substantial: stature, posture, muzzle and headgear | Candidate if armor remains readable at scale |
-| [Gnolls](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#7-gnolls) | Vanilla; Riverpaw and other packs | Hyena-like frontier silhouette | Substantial: muzzle, mane, posture and grips | Strong first-wave candidate |
-| [Furbolgs](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#8-furbolgs) | Vanilla forests and Timbermaw | Broad bear-like body | Substantial: fur, paws, robes and shoulders | Good cultural candidate; prove armor coverage early |
-| [Arakkoa](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#9-arakkoa) | TBC; original hunched, flightless appearance | Avian silhouette and ritual identity | Very substantial: beak, talons, feathers and cloak | Distinctive research candidate; no flight assumption |
-| [Tuskarr](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#10-tuskarr) | Wrath; Kalu'ak settlements | Walrus-like coastal community | Substantial: tusks, broad torso, neck and feet | Strong Wrath-era alternative; arrival story needed |
+| [Ethereals](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#1-ethereals) — Eterei | TBC; Consortium and Mana-Tombs | Wrapped energy body | Substantial: opacity, body layers, anchors and robes | High creative priority; first equipment proof |
+| [Ogres](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#2-ogres) | Vanilla; Stonemaul and other clans | Large, heavy-built humanoid | Substantial: scale, belly, shoulders and helmets | Strong candidate; begin with one head |
+| [Naga](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#3-naga) | Vanilla coasts and Blackfathom Deeps | Serpentine body | Exceptional: tail, leg/foot presentation, mounts and arms | Desirable research candidate; separate feasibility track |
+| [Classic Worgen](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#4-classic-worgen) | Vanilla Silverpine and Shadowfang Keep | Older feral werewolf silhouette | Substantial: muzzle, posture, claws and animations | Prototype the requested appearance explicitly |
+| [Quilboar / Razormane](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#5-quilboar-and-the-razormane) | Vanilla Durotar and the Barrens | Bristles, tusks and thornland culture | Substantial: mane, muzzle, torso and back items | Strong candidate with narrative review |
+| [Kobolds](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#6-kobolds) — Coboldi | Vanilla Elwynn mines | Small underground people | Substantial: stature, posture, muzzle and headgear | Candidate if armor remains readable at scale |
+| [Gnolls](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#7-gnolls) | Vanilla; Riverpaw and other packs | Hyena-like frontier silhouette | Substantial: muzzle, mane, posture and grips | Strong first-wave candidate |
+| [Furbolgs](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#8-furbolgs) | Vanilla forests and Timbermaw | Broad bear-like body | Substantial: fur, paws, robes and shoulders | Good cultural candidate; prove armor coverage early |
+| [Arakkoa](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#9-arakkoa) | TBC; original hunched, flightless appearance | Avian silhouette and ritual identity | Very substantial: beak, talons, feathers and cloak | Distinctive research candidate; no flight assumption |
+| [Tuskarr](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#10-tuskarr) | Wrath; Kalu'ak settlements | Walrus-like coastal community | Substantial: tusks, broad torso, neck and feet | Strong Wrath-era alternative; arrival story needed |
 
 This is a comparison, not a commitment to ship ten races. Test **Ethereal, Ogre and Gnoll equipment mockups** first: the first tests a requested unusual body, the others test broad and bestial bipeds. This recommendation is a feasibility sample, not a selected release order. Keep Naga locomotion and armor research separate rather than treating it as a cheap follow-up.
 
@@ -233,6 +233,6 @@ No race requires prestige rank, prior raid completion or territorial victory to 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/identity/races.md)
+> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races.md)
 
 </details>

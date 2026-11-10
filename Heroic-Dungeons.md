@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pve--raids-and-dungeons)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#pve--raids-and-dungeons)
 
 <details>
 <summary>On this page</summary>
@@ -12,11 +12,11 @@
 
 # Heroic Dungeons (HC)
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
-Tactical, untimed five-player level-60 adventures. This page covers access, encounter design, composition, rewards and the Heroic pilot. For timed competition, see [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons).
+Tactical, untimed five-player level-60 adventures. This page covers access, encounter design, composition, rewards and the Heroic pilot. For timed competition, see [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons).
 
-![An untimed five-player level-60 Heroic uses tactical choices against an illustrative healer, summoner, guardian and scout pack.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/heroic-dungeon.svg)
+![An untimed five-player level-60 Heroic uses tactical choices against an illustrative healer, summoner, guardian and scout pack.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/heroic-dungeon.svg)
 
 ## Heroic design goals
 
@@ -54,6 +54,6 @@ Start with a few representative dungeons and test pacing, composition diversity,
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/heroic-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/heroic-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/heroic-dungeons.md)
+> Source: [docs/activities/heroic-dungeons.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/heroic-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/heroic-dungeons.md)
 
 </details>

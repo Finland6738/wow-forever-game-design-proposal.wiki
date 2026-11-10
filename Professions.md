@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#open-world)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#open-world)
 
 <details>
 <summary>On this page</summary>
@@ -12,9 +12,9 @@
 
 # Professions and Crafting
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World) · [Rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World) · [Rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
 
-![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/world-activities.svg)
+![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/world-activities.svg)
 
 ## Purpose
 
@@ -36,7 +36,7 @@ Distinctive appearances can remain exclusive to an accomplishment. A combat effe
 | Regional activities | Local opportunities and optional projects | Necessary PvE supplies cannot depend exclusively on territorial victory |
 | Reconstruction | Event supplies fund communal repairs | Avoid rare-material taxes; consume only the accepted delivery quantity |
 
-For artifact-specific detail, see [World Boss crafting](https://github.com/Finland6738/wow-forever-game-design/wiki/World-Bosses#world-boss-artifacts-and-crafting). For faucets and ownership, see [rewards and acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition).
+For artifact-specific detail, see [World Boss crafting](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/World-Bosses#world-boss-artifacts-and-crafting). For faucets and ownership, see [rewards and acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition).
 
 ## Economy and long-term relevance
 
@@ -47,6 +47,6 @@ Progression must not reward producing and destroying trivial items solely to inf
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/professions.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/professions.md)
+> Source: [docs/activities/professions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/professions.md)
 
 </details>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -15,7 +15,7 @@
 
 # Reward boundaries, acquisition and ownership
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Technical framework](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Technical framework](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework)
 
 ## Separate access, reward eligibility and prestige
 
@@ -47,7 +47,7 @@ An approved recipe is not automatically harmless: its output and acquisition eff
 
 For baseline equipment and reviewed world/crafting effects, functional alternatives should be available in achievable time and at a reasonable cost. A rare auction-house listing is insufficient evidence. Compare preparation paths by role, preference, population and access schedule.
 
-The [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) is an explicit different case: a raid may remain the exclusive source of a desired ability. Returning for that build option is intended. Do not extend the equipment-equivalence promise into a guarantee that every historical ability is automatically granted elsewhere.
+The [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) is an explicit different case: a raid may remain the exclusive source of a desired ability. Returning for that build option is intended. Do not extend the equipment-equivalence promise into a guarantee that every historical ability is automatically granted elsewhere.
 
 Equivalence need not erase visual identity. A settlement reward can have a unique appearance while an accessible crafted item offers comparable combat function. Specialization remains valuable when it creates choices within the budget rather than access to a stronger budget.
 
@@ -89,13 +89,13 @@ Persist authoritative entitlements before confirming completion. If recovery req
 
 Cosmetic does not mean automatic. A title, medal or appearance can represent a demanding objective without granting permanent combat power. Collections also need clear criteria and understandable progress; extreme rarity alone does not establish meaningful prestige.
 
-The city-service reward direction keeps base objects permanently owned, makes city treatments depend on eligible current service and loses some departed-city reputation when changing service. The [full policy](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) distinguishes those changes from toggling combat; the penalty amount and thresholds remain open.
+The city-service reward direction keeps base objects permanently owned, makes city treatments depend on eligible current service and loses some departed-city reputation when changing service. The [full policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards) distinguishes those changes from toggling combat; the penalty amount and thresholds remain open.
 
 When correcting an unintended powerful effect, preserve ownership and collections where possible and communicate the functional change. A permanent budget can require balance corrections without making each content update a planned gear replacement cycle.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/11-rewards-and-acquisition.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/11-rewards-and-acquisition.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/11-rewards-and-acquisition.md)
+> Source: [docs/11-rewards-and-acquisition.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/11-rewards-and-acquisition.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/11-rewards-and-acquisition.md)
 
 </details>

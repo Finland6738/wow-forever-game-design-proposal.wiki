@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -12,7 +12,7 @@
 
 # Sources and factual boundaries
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
 Last checked: **10 November 2026**. Official pages may change; this register states the limited purpose for which each is cited. The design does not depend on a particular future raid launch date or an unverified interview summary.
 
@@ -52,11 +52,11 @@ Four-to-eight-week raid progression, 30–60-minute territorial benefits and sho
 
 The level ×1/×2/×5 prestige formula is a user-proposed prototype, not a validated performance model. The 5–20-player range and 1–5-floor envelope are requested design parameters; exact scaling, reward rates and feasibility remain unproven. Generated module assemblies can repeat, so the design does not promise a globally unique layout for every run.
 
-The [concept catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions) now distinguishes established Warcraft peoples from six secondary original alternatives, and uses English class archetypes with self-contained mechanics. The role/spec proposals, neutral introductions and armor adaptations are design choices, not statements that Blizzard has approved or implemented them. Claims such as “no class has ever done this” or “the most requested class” are not treated as verified facts.
+The [concept catalog](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/New-Regions) now distinguishes established Warcraft peoples from six secondary original alternatives, and uses English class archetypes with self-contained mechanics. The role/spec proposals, neutral introductions and armor adaptations are design choices, not statements that Blizzard has approved or implemented them. Claims such as “no class has ever done this” or “the most requested class” are not treated as verified facts.
 
 ## Historical race references and technical limits
 
-The following references identify the early-era appearances used by the [race catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/Races). Community pages are secondary historical indexes; their later expansion sections are not automatically adopted. Blizzard's retrospective Arakkoa and Wrath zone articles support the limited historical distinctions listed below.
+The following references identify the early-era appearances used by the [race catalog](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races). Community pages are secondary historical indexes; their later expansion sections are not automatically adopted. Blizzard's retrospective Arakkoa and Wrath zone articles support the limited historical distinctions listed below.
 
 | Reference | Limited use in this proposal |
 | --- | --- |
@@ -73,17 +73,17 @@ The following references identify the early-era appearances used by the [race ca
 
 **No local game-client, mesh, skeleton, UV or equipment-attachment audit has been performed.** Gear-fitting work bands are design estimates based on the proposed anatomies. A cost band is not an implementation measurement, and a model seen holding a weapon does not establish support for arbitrary player items. TBC/Wrath references do not prove those assets are already present in Forever's client.
 
-Pure support, stationary tank dummies, the extra autonomous puppet and the Summoner's no-HP small beings are original proposal rules. Their descriptions are not balance results or claims about an existing engine. The [role register](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles) records the author's selected constraints and the remaining questions.
+Pure support, stationary tank dummies, the extra autonomous puppet and the Summoner's no-HP small beings are original proposal rules. Their descriptions are not balance results or claims about an existing engine. The [role register](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) records the author's selected constraints and the remaining questions.
 
 ## Source handling
 
 Prefer direct official links for claims about announced game behavior. When a source changes, update the affected claim and this register. Secondary reports and unsourced statements in earlier brainstorming are not treated as verified facts.
 
-Use original wording and concise paraphrases. The repository does not reproduce official articles, screenshots or promotional art. Its cover is generated concept art, and its diagrams describe hypothetical systems; see [asset provenance](https://github.com/Finland6738/wow-forever-game-design/wiki/Asset-Notes).
+Use original wording and concise paraphrases. The repository does not reproduce official articles, screenshots or promotional art. Its cover is generated concept art, and its diagrams describe hypothetical systems; see [asset provenance](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Asset-Notes).
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/references.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/references.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/references.md)
+> Source: [docs/references.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/references.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/references.md)
 
 </details>

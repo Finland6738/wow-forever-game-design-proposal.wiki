@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -19,9 +19,9 @@
 
 # Summoner — Swarms and Spirits
 
-[← Class catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) · [Roles and specializations](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles) · [Artificer](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer)
+[← Class catalog](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) · [Roles and specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) · [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer)
 
-![Ranged actions gather non-selectable beings without HP; Swarmcaller and Soulbinder provide ranged DPS, while Sporekeeper provides pure support.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/summoner-branches.svg)
+![Ranged actions gather non-selectable beings without HP; Swarmcaller and Soulbinder provide ranged DPS, while Sporekeeper provides pure support.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/summoner-branches.svg)
 
 ## Shared class identity
 
@@ -33,7 +33,7 @@ The earlier Bard/Piper direction is retired from this concept. Music and rats ar
 
 ## Role and equipment
 
-Swarmcaller and Soulbinder are **ranged DPS** with bounded utility/control. Sporekeeper occupies a **pure support** role, with low direct damage and no full healer or tank responsibility. Its prototype must demonstrate the [two viable five-player compositions](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles#five-player-compositions).
+Swarmcaller and Soulbinder are **ranged DPS** with bounded utility/control. Sporekeeper occupies a **pure support** role, with low direct damage and no full healer or tank responsibility. Its prototype must demonstrate the [two viable five-player compositions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#five-player-compositions).
 
 Prototype light armor and a staff or one-handed caster focus. Those are working equipment choices, not a new required profession or an independent pet gearing system. The caster's approved profile funds the entire kit, including its small beings.
 
@@ -155,6 +155,6 @@ Measure reserve pacing, active inputs, target-change friction, direct-versus-com
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes/summoner.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/identity/classes/summoner.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/identity/classes/summoner.md)
+> Source: [docs/identity/classes/summoner.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/identity/classes/summoner.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/summoner.md)
 
 </details>

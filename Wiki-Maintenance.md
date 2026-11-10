@@ -1,9 +1,11 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
 
 - [One source, two reading views](#one-source-two-reading-views)
+- [Announcements after publication](#announcements-after-publication)
+- [Repository rename](#repository-rename)
 - [What is included](#what-is-included)
 - [Contributor workflow](#contributor-workflow)
 - [Addition, rename and removal](#addition-rename-and-removal)
@@ -14,13 +16,29 @@
 
 # Wiki publishing and maintenance
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Contributing](https://github.com/Finland6738/wow-forever-game-design/wiki/Contributing)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Contributing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Contributing)
 
 ## One source, two reading views
 
-The [GitHub Wiki](https://github.com/Finland6738/wow-forever-game-design/wiki) is generated from the repository's Markdown. Edit the repository files to change the concept. A push or merge into `main` triggers the [Sync GitHub Wiki workflow](https://github.com/Finland6738/wow-forever-game-design/actions/workflows/wiki-sync.yml).
+The [GitHub Wiki](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki) is generated from the repository's Markdown. Edit the repository files to change the concept. A push or merge into `main` triggers the [Sync GitHub Wiki workflow](https://github.com/Finland6738/wow-forever-game-design-proposal/actions/workflows/wiki-sync.yml).
 
 The pipeline validates source links and section anchors, runs generator tests, rebuilds the pages and publishes a normal commit to the separate wiki Git repository. It does not rewrite gameplay decisions, invent tuning values or publish the forum draft to a forum.
+
+## Announcements after publication
+
+The same workflow has a separate announcement job that runs only after successful wiki publication from `main`. It uses `discussions: write` and the temporary repository token to create a post in [Announcements](https://github.com/Finland6738/wow-forever-game-design-proposal/discussions/categories/announcements). No personal access token is stored in the repository.
+
+[The publisher](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/scripts/announce_concept_changes.py) summarizes newly added/edited `CHANGELOG.md` bullets and links the affected README, design documents and diagrams at the exact source revision. If release notes are absent, it reports commit subjects as such. Metadata/code-only changes are skipped; editorial changes within concept sources are still documentation updates and are announced conservatively.
+
+Each post includes a repository-and-commit marker. A rerun detects an existing post, and a later run catches up from the latest successfully announced ancestor. An older workflow rerun cannot announce a revision already covered by a newer post. Publications are serialized by the workflow's concurrency group.
+
+[Configuration](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/.github/concept-announcements.json) selects the category slug and initial baseline commit. Do not reset the baseline to hide a failed announcement. If publishing fails, rerun the workflow; it rechecks the existing Discussion before creating another. If a request timed out after GitHub accepted it, the marker prevents a duplicate on that rerun. Missing permissions/category or unrelated rewritten history fail visibly rather than posting to a different destination.
+
+The local default is preview-only: `python scripts/announce_concept_changes.py --output .preview/announcement.md`. The workflow's explicit `--publish` performs the live operation. Pull requests run checks without wiki or Discussion publication.
+
+## Repository rename
+
+The repository is now `Finland6738/wow-forever-game-design-proposal`. It was renamed in place; commit objects, branches, wiki and Discussions belong to the same repository. Publishing resolves the current repository and category IDs at runtime. Existing clones should update `origin` to the current URL; no reclone, history rewrite or force push is required.
 
 ## What is included
 
@@ -45,7 +63,7 @@ No separate manual wiki edit is needed. Direct edits to generated pages are repl
 
 ## Addition, rename and removal
 
-New source documents are discovered automatically. [wiki/navigation.json](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/wiki/navigation.json) assigns topic labels, categories, descriptions and stable page names such as `Raids`, `Races` and `Classes`. Topics not yet assigned to a category remain visible under Additional Topics. Default names derive from source paths; conflicting names fail validation rather than overwriting a page.
+New source documents are discovered automatically. [wiki/navigation.json](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/wiki/navigation.json) assigns topic labels, categories, descriptions and stable page names such as `Raids`, `Races` and `Classes`. Topics not yet assigned to a category remain visible under Additional Topics. Default names derive from source paths; conflicting names fail validation rather than overwriting a page.
 
 When moving content between topic sources, update incoming section links as part of the same change. Category configuration and source links are validated before publication. Project Reference can be collapsed so technical material does not obscure activity navigation.
 
@@ -74,6 +92,6 @@ The workflow also supports manual dispatch from its Actions page. Automatic sync
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/14-wiki-maintenance.md)
+> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/14-wiki-maintenance.md)
 
 </details>

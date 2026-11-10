@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -31,17 +31,17 @@
 
 # Classes
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) · [Roles and specializations](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles) · [Artificer](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) · [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races) · [Roles and specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) · [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) · [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)
 
 This catalog uses recognizable **archetype names**, explicit group roles and proposed specializations. Earlier invented labels remain as aliases so existing ideas can be traced. The eighteen families are a design pool, not eighteen approved launch classes. The thirteen mechanical studies are possible branches of those families, not an additional roster.
 
-![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/identity-development.svg)
+![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/identity-development.svg)
 
 ## How to read the class proposals
 
 **Tank, healer, DPS and pure support** describe group responsibility. Melee/ranged describes delivery; physical/magical describes damage. Control can contribute to several roles. Bruiser is deferred from the active role model. Repairing devices does not automatically make a class a healer.
 
-Pure support is a selected direction to investigate, with low direct damage and no full healer or tank responsibility. In five-player content it can replace one DPS: both 1 tank + 1 healer + 3 DPS and 1 tank + 1 healer + 2 DPS + 1 support must work. Each specialization has a clear budget; none supplies all roles at full strength. Read the [role contract and open decisions](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles).
+Pure support is a selected direction to investigate, with low direct damage and no full healer or tank responsibility. In five-player content it can replace one DPS: both 1 tank + 1 healer + 3 DPS and 1 tank + 1 healer + 2 DPS + 1 support must work. Each specialization has a clear budget; none supplies all roles at full strength. Read the [role contract and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles).
 
 Class names use **English archetypes**; previous invented labels are aliases only. Armor types, most branches and the final shortlist remain proposals. Archetype labels do not import another game's rules, named characters, spells or progression. The text defines the intended loops directly.
 
@@ -51,26 +51,26 @@ The equipment column suggests a first prototype identity, not a finalized loot r
 
 | Archetype | Previous alias | Proposed primary roles | Secondary style | Branches to investigate | Equipment starting point |
 | --- | --- | --- | --- | --- | --- |
-| [Bard](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#bard) | Veilcantor | Pure support; separate healer/DPS branches | Performance, control | Conductor, Cantor, Battle Skald | Light armor; instrument focus and weapon |
-| [Alchemist](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#alchemist) | Cruciblewright | Ranged DPS; healer branch | Area denial, preparation | Bombardier, Combat Medic, Mutagenist | Light/medium armor; reusable apparatus |
-| [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner) | Pactbinder | Ranged DPS or pure support by tree | Ordered small beings | **Swarmcaller, Soulbinder, Sporekeeper** | Light armor; staff/focus |
-| [Inquisitor](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#inquisitor) | Oathseeker | Melee DPS | Bounded utility, control | Judgment, Interrogator | Medium/heavy armor; weapon and focus |
-| [Oracle](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#oracle) | Doomseer | Healer; pure support branch candidate | Prediction, mitigation | Seer, Omen | Light armor; staff or focus |
-| [Witch](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#witch) | Hexweaver | Ranged DPS | Debuffs, control | Hexkeeper, Familiar | Light armor; focus and familiar |
-| [Investigator](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#investigator) | Cipherstalker | DPS; pure support branch candidate | Observation, tactical tools | Field Agent, Analyst | Light/medium armor; weapons and tools |
-| [Spellblade](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#spellblade) | Aetheredge | Melee DPS; tank branch candidate | Defensive timing | Channeler, Spellguard | Medium/heavy armor; blade and focus |
-| [Gunslinger](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#gunslinger) | Flintdancer | Ranged DPS | Mobility, precision | Sharpshooter, Trickshot | Light/medium armor; firearm types pending |
-| [Cavalier](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#cavalier) | Saddlewarden | Melee DPS; tank branch candidate | Companion coordination | Outrider, Mounted Guardian | Medium/heavy armor; weapon and companion |
-| [Necromancer](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#necromancer) | Ashcaller | Ranged DPS | Summons, attrition, control | Legion, Decay | Light armor; staff/focus and formations |
-| [Artificer](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) | Cogwarden | **Tank**; separate ranged DPS branch | Interception, positioning, repair | **Puppet Warden**, Artillery | Prototype medium armor; tool/weapon and focus |
-| [Warden](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#warden) | Gloamwarden | Melee DPS | Pursuit, local protection | Pursuer, Sentinel | Medium/heavy armor; close-range weapons |
-| [Dark Ranger](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#dark-ranger) | Duskfletcher | Ranged DPS | Curses, control | Shade Archer, Spectral Marks | Medium armor; reviewed ranged weapon |
-| [Runemaster](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#runemaster) | Sigilforger | DPS; melee/ranged branch choice | Preparation, bounded utility | Runeblade, Rune Scholar | Armor depends on branch; inscribed weapon/focus |
-| [Beastmaster](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#beastmaster) | Wildmarshal | DPS; melee/ranged branch choice | Pack commands | Packleader, Beast Rider | Medium armor; weapons and companions |
-| [Hemomancer](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#hemomancer) | Sanguivane | Ranged DPS | Attrition, self-sustain | Bloodweaver, Nightform | Light armor; focus and blood resource |
-| [Martial Adept](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#martial-adept) | Stillguard | Tank or melee DPS by branch | Stances, counters | Guarded Staff, Open Hand | Light/medium armor; staff or hand weapons |
+| [Bard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#bard) | Veilcantor | Pure support; separate healer/DPS branches | Performance, control | Conductor, Cantor, Battle Skald | Light armor; instrument focus and weapon |
+| [Alchemist](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#alchemist) | Cruciblewright | Ranged DPS; healer branch | Area denial, preparation | Bombardier, Combat Medic, Mutagenist | Light/medium armor; reusable apparatus |
+| [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner) | Pactbinder | Ranged DPS or pure support by tree | Ordered small beings | **Swarmcaller, Soulbinder, Sporekeeper** | Light armor; staff/focus |
+| [Inquisitor](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#inquisitor) | Oathseeker | Melee DPS | Bounded utility, control | Judgment, Interrogator | Medium/heavy armor; weapon and focus |
+| [Oracle](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#oracle) | Doomseer | Healer; pure support branch candidate | Prediction, mitigation | Seer, Omen | Light armor; staff or focus |
+| [Witch](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#witch) | Hexweaver | Ranged DPS | Debuffs, control | Hexkeeper, Familiar | Light armor; focus and familiar |
+| [Investigator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#investigator) | Cipherstalker | DPS; pure support branch candidate | Observation, tactical tools | Field Agent, Analyst | Light/medium armor; weapons and tools |
+| [Spellblade](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#spellblade) | Aetheredge | Melee DPS; tank branch candidate | Defensive timing | Channeler, Spellguard | Medium/heavy armor; blade and focus |
+| [Gunslinger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#gunslinger) | Flintdancer | Ranged DPS | Mobility, precision | Sharpshooter, Trickshot | Light/medium armor; firearm types pending |
+| [Cavalier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#cavalier) | Saddlewarden | Melee DPS; tank branch candidate | Companion coordination | Outrider, Mounted Guardian | Medium/heavy armor; weapon and companion |
+| [Necromancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#necromancer) | Ashcaller | Ranged DPS | Summons, attrition, control | Legion, Decay | Light armor; staff/focus and formations |
+| [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) | Cogwarden | **Tank**; separate ranged DPS branch | Interception, positioning, repair | **Puppet Warden**, Artillery | Prototype medium armor; tool/weapon and focus |
+| [Warden](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#warden) | Gloamwarden | Melee DPS | Pursuit, local protection | Pursuer, Sentinel | Medium/heavy armor; close-range weapons |
+| [Dark Ranger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#dark-ranger) | Duskfletcher | Ranged DPS | Curses, control | Shade Archer, Spectral Marks | Medium armor; reviewed ranged weapon |
+| [Runemaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#runemaster) | Sigilforger | DPS; melee/ranged branch choice | Preparation, bounded utility | Runeblade, Rune Scholar | Armor depends on branch; inscribed weapon/focus |
+| [Beastmaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#beastmaster) | Wildmarshal | DPS; melee/ranged branch choice | Pack commands | Packleader, Beast Rider | Medium armor; weapons and companions |
+| [Hemomancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#hemomancer) | Sanguivane | Ranged DPS | Attrition, self-sustain | Bloodweaver, Nightform | Light armor; focus and blood resource |
+| [Martial Adept](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#martial-adept) | Stillguard | Tank or melee DPS by branch | Stances, counters | Guarded Staff, Open Hand | Light/medium armor; staff or hand weapons |
 
-Detailed first dossiers: **[Artificer tank](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer)** and **[Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner)**. Both preserve the requested mechanics and expose unresolved choices instead of presenting numerical placeholders as balance results.
+Detailed first dossiers: **[Artificer tank](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer)** and **[Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)**. Both preserve the requested mechanics and expose unresolved choices instead of presenting numerical placeholders as balance results.
 
 ## Family design briefs
 
@@ -90,7 +90,7 @@ An instrument is a class focus, not a new profession requirement. Performances n
 
 **Selected loop:** use ranged abilities to accumulate small beings, send portions to a designated target and decide between basic attacks, persistent pressure and consumption. The beings follow their owner, cannot be individually selected and have no HP. Counterplay targets the caster and the commanded effects.
 
-**Selected branches:** Swarmcaller uses insects; Soulbinder uses souls/wisps; Sporekeeper is pure support with a living colony. See the [full dossier](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner). The earlier single bonded-entity/Conduit idea remains an alternative study, not an approved fourth tree or an extra pet added to the swarm kit.
+**Selected branches:** Swarmcaller uses insects; Soulbinder uses souls/wisps; Sporekeeper is pure support with a living colony. See the [full dossier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner). The earlier single bonded-entity/Conduit idea remains an alternative study, not an approved fourth tree or an extra pet added to the swarm kit.
 
 ### Inquisitor
 
@@ -144,7 +144,7 @@ An instrument is a class focus, not a new profession requirement. Performances n
 
 The **Puppet Warden is explicitly a tank proposal**. Three or four stationary training-dummy-like devices generate threat and taunt nearby enemies. Each has separate HP and can be repaired only by the Artificer. The player moves them with hammer strikes/kicks and selects physical/magical shields or weapons through talents. Ordinary dummies do not chase targets automatically. A temporary autonomous capstone puppet is an **extra summon**, with its own power allowance and cooldown.
 
-The family also permits a separate Artillery DPS branch, with defensive output reduced accordingly. It does not receive full tank capability on top of full ranged damage. The [complete dossier](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) covers threat, independent construct health within one reviewed class budget, repair-only recovery, healer interaction, interposition, boss mechanics and PvP.
+The family also permits a separate Artillery DPS branch, with defensive output reduced accordingly. It does not receive full tank capability on top of full ranged damage. The [complete dossier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) covers threat, independent construct health within one reviewed class budget, repair-only recovery, healer interaction, interposition, boss mechanics and PvP.
 
 ### Warden
 
@@ -210,11 +210,11 @@ Equipment, finite Runes, local Normal/Veteran bonuses and the one-slot raid repe
 
 Test readability, latency, keybind count, accessibility, pet pathing, crowded-world entity load and clear enemy counterplay. Use public measurements and prototype rejection criteria, not a promise that every idea can be balanced by adjusting damage alone.
 
-The first in-depth reviews are Artificer tank and Summoner because the author requested their mechanics explicitly. This does not commit a release priority. Pure support and the two five-player compositions are selected directions to test; their numerical viability is not established. Final archetypes, most branches, armor and race/class combinations remain open in the [review register](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles#questions-for-the-next-design-review).
+The first in-depth reviews are Artificer tank and Summoner because the author requested their mechanics explicitly. This does not commit a release priority. Pure support and the two five-player compositions are selected directions to test; their numerical viability is not established. Final archetypes, most branches, armor and race/class combinations remain open in the [review register](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#questions-for-the-next-design-review).
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/identity/classes.md)
+> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes.md)
 
 </details>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -9,7 +9,7 @@
 
 # Forum summary draft — not published
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
 Suggested destination: [WoW: Forever General Discussion, EU](https://eu.forums.blizzard.com/en/wow/c/wow-forever/wow-forever-general-discussion/360). This is an editorial draft for a later post. The repository is the detailed reference.
 
@@ -47,13 +47,13 @@ There are real costs: normalization must handle procs and consumables, contextua
 
 This is an independent proposal, not an announced Blizzard feature or a claim about its internal implementation.
 
-**Full proposal, diagrams and technical details:** [WoW: Forever game-design repository](https://github.com/Finland6738/wow-forever-game-design)
+**Full proposal, diagrams and technical details:** [WoW: Forever game-design repository](https://github.com/Finland6738/wow-forever-game-design-proposal)
 
 Would local raid progression feel rewarding with stable permanent power? What would keep old raids worth visiting without making them mandatory? Which level-60 activities would you choose if regular item-level increases were no longer the main incentive?
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/forum-summary.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/forum-summary.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/forum-summary.md)
+> Source: [docs/forum-summary.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/forum-summary.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/forum-summary.md)
 
 </details>

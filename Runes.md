@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -16,9 +16,9 @@
 
 # Runes
 
-[← Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) · [Prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) · [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities)
+[← Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression) · [Prestige](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks) · [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities)
 
-![Validated activity milestones grant progress to a fixed lifetime Rune ceiling, after which history persists without overflow statistics or a new rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/rune-progression.svg)
+![Validated activity milestones grant progress to a fixed lifetime Rune ceiling, after which history persists without overflow statistics or a new rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/rune-progression.svg)
 
 ## Selected direction
 
@@ -58,7 +58,7 @@ The permanent envelope includes equipment, Runes and all other reviewed permanen
 
 Raid entry is still based on an accessible preparation target rather than mandatory Rune completion. Encounters must be tested for appropriately prepared characters with incomplete Rune progress as well as characters at the ceiling. A fully developed Rune record may offer a bounded advantage; it must not silently become a requirement to complete years of prior content.
 
-Rune progress and the [raid ability repertoire](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) have different purposes. Runes stop increasing numerically. Abilities expand the set of choices, while only one repertoire option can be equipped. Their combined effective power and interactions still require testing.
+Rune progress and the [raid ability repertoire](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) have different purposes. Runes stop increasing numerically. Abilities expand the set of choices, while only one repertoire option can be equipped. Their combined effective power and interactions still require testing.
 
 ## History without another prestige ladder
 
@@ -68,7 +68,7 @@ Any optional cosmetic milestone should reuse existing collection/recognition str
 
 ## Competitive activities
 
-Challenge Dungeons already use an approved normalization profile. Rune effects must be explicitly covered by that profile; a veteran's accumulated stats cannot bypass normalized competition. Arena-specific Rune treatment belongs to the [Arena design page](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas) and remains to be finalized with its competitive rules.
+Challenge Dungeons already use an approved normalization profile. Rune effects must be explicitly covered by that profile; a veteran's accumulated stats cannot bypass normalized competition. Arena-specific Rune treatment belongs to the [Arena design page](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas) and remains to be finalized with its competitive rules.
 
 Ordinary gameplay can use earned Rune progress inside the fixed envelope. Ranked profiles may replace, equalize or exclude numerical effects according to a published policy. No competitive mode should accidentally inherit an unreviewed permanent bonus.
 
@@ -85,6 +85,6 @@ Measure acquisition time, source diversity, role eligibility, stat breakpoints, 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/systems/runes.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/systems/runes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/runes.md)
+> Source: [docs/systems/runes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/systems/runes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/systems/runes.md)
 
 </details>

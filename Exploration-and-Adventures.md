@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#open-world)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#open-world)
 
 <details>
 <summary>On this page</summary>
@@ -12,9 +12,9 @@
 
 # Exploration and Small-Group Adventures
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World) · [Explorer prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World) · [Explorer prestige](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks)
 
-![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/world-activities.svg)
+![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/world-activities.svg)
 
 ## Stories, discovery and class identity
 
@@ -32,15 +32,15 @@ These adventures serve groups without a full dungeon party. They are distinct fr
 
 Award reviewed discovery and objective completions, not dialogue clicks, idle presence or repeatedly crossing a zone boundary. Continuing regional activity can use fresh assistance requests, authored investigations and meaningful projects.
 
-[Explorer prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#explorer-discovery-and-meaningful-world-contribution) recognizes that history without granting statistics, economic throughput or raid entry privileges. Settlement defense and reconstruction also feed civic recognition under the event rules.
+[Explorer prestige](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks#explorer-discovery-and-meaningful-world-contribution) recognizes that history without granting statistics, economic throughput or raid entry privileges. Settlement defense and reconstruction also feed civic recognition under the event rules.
 
 ## Legacy integration
 
-Official context describes an account-wide Legacy System. New milestones or collections could integrate with it, but this proposal does not assume its internal architecture or stack unbounded perks. Combat effects remain subject to the baseline and activity-normalization policies; see [factual boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/References).
+Official context describes an account-wide Legacy System. New milestones or collections could integrate with it, but this proposal does not assume its internal architecture or stack unbounded perks. Combat effects remain subject to the baseline and activity-normalization policies; see [factual boundaries](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/References).
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/exploration-and-adventures.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/exploration-and-adventures.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/exploration-and-adventures.md)
+> Source: [docs/activities/exploration-and-adventures.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/exploration-and-adventures.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/exploration-and-adventures.md)
 
 </details>

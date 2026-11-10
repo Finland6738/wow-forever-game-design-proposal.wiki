@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#open-world)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#open-world)
 
 <details>
 <summary>On this page</summary>
@@ -15,7 +15,7 @@
 
 # NPC Invasions and Reconstruction
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Explorer prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Explorer prestige](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework)
 
 ## A world that players help maintain
 
@@ -27,7 +27,7 @@ The appeal is a visible shared consequence: players preserve a place they know, 
 
 ## Event lifecycle
 
-![A hostile NPC invasion moves from warning to defense. Victory preserves the settlement; defeat opens resource gathering, rebuilding and NPC restoration. Both paths return to a functioning village.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/settlement-cycle.svg)
+![A hostile NPC invasion moves from warning to defense. Victory preserves the settlement; defeat opens resource gathering, rebuilding and NPC restoration. Both paths return to a functioning village.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/settlement-cycle.svg)
 
 | State | Player activity | Settlement behavior |
 | --- | --- | --- |
@@ -97,6 +97,6 @@ Expand only if players value the visible consequences without feeling forced to 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/06-invasions-and-reconstruction.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/06-invasions-and-reconstruction.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/06-invasions-and-reconstruction.md)
+> Source: [docs/06-invasions-and-reconstruction.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/06-invasions-and-reconstruction.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/06-invasions-and-reconstruction.md)
 
 </details>

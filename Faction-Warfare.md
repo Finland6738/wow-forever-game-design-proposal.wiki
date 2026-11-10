@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pvp-and-faction-warfare)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#pvp-and-faction-warfare)
 
 <details>
 <summary>On this page</summary>
@@ -15,13 +15,13 @@
 
 # Faction Warfare
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP) · [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [PvP](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/PvP) · [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World-PvP)
 
-![Ordinary faction PvP and local opt-in city rivalry are separate relationships; city service, city flag and ordinary PvP state remain distinct.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/warfare-layers.svg)
+![Ordinary faction PvP and local opt-in city rivalry are separate relationships; city service, city flag and ordinary PvP state remain distinct.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/warfare-layers.svg)
 
 ## Preferred prototype: ordinary factions with voluntary city rivalry
 
-The recommended model is bivalent: ordinary Horde/Alliance combat remains the foundation, and an NPC-enabled city flag adds voluntary rivalry only inside Warfare areas. The system resolves each pair of characters; it does not globally switch modes when someone changes their flag. See the [full comparison and prototype](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models).
+The recommended model is bivalent: ordinary Horde/Alliance combat remains the foundation, and an NPC-enabled city flag adds voluntary rivalry only inside Warfare areas. The system resolves each pair of characters; it does not globally switch modes when someone changes their flag. See the [full comparison and prototype](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models).
 
 Players pledge service to an eligible **city or community within their existing major faction**. A Horde character can choose an eligible Horde standard regardless of race, and an Alliance character can choose an eligible Alliance standard. Cross-faction enrollment is not part of this direction.
 
@@ -41,7 +41,7 @@ The core activity is a group assault on a designated Warfare camp or small fort.
 | Capture | Resolve the declared major-faction capture or city-stewardship change | Control duration, mixed participation, recurring windows and atomic claim rules |
 | Recognition | Grant valid participants city-service reputation | Rates, diminishing returns and reward thresholds |
 
-Only designated objective NPCs belong to this capture mechanism. Ordinary city guards, questgivers, vendors and essential travel services do not become destroyable capture targets. [NPC invasion recovery](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) remains a separate system.
+Only designated objective NPCs belong to this capture mechanism. Ordinary city guards, questgivers, vendors and essential travel services do not become destroyable capture targets. [NPC invasion recovery](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions) remains a separate system.
 
 Guard and boss completion must be authoritative and tied to one capture occurrence. A final hit alone must not decide every participant's reward or allow a banner switch at the last second to steal the capture. The exact winning-claim policy remains to be specified.
 
@@ -56,7 +56,7 @@ Warfare uses its own city-service reputation and rank presentation, separate fro
 | Mount | A distinct themed mount or treatment for each eligible sponsor | No increased combat capability or exclusive travel advantage |
 | Service recognition | City-themed titles or collection milestones | No raid buff, Rune-cap increase or required PvE material |
 
-The selected reward direction, conditional on retaining city service, keeps base objects permanently owned while city crests/variants require eligible current service. Changing city loses some reputation with the departed city; the amount and thresholds remain open. The [reward policy](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) separates ownership, live appearance eligibility and reputation loss.
+The selected reward direction, conditional on retaining city service, keeps base objects permanently owned while city crests/variants require eligible current service. Changing city loses some reputation with the departed city; the amount and thresholds remain open. The [reward policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards) separates ownership, live appearance eligibility and reputation loss.
 
 ## Warfare flag and ordinary PvP are separate
 
@@ -73,7 +73,7 @@ The Warfare flag declares an active city standard and eligibility for that comba
 
 Ordinary faction hostility and voluntary city Warfare must be evaluated explicitly. No statement here promises that opting out of Warfare makes a character safe from ordinary combat on a PvP ruleset.
 
-Same-major-faction rivalry is restricted to Warfare areas with both city flags active. One city-neutral ally is not a city target. Support/healing participation and the detailed capture state still require explicit rules; the [prototype](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#resolve-relations-per-pair) records the relationship matrix and edge cases.
+Same-major-faction rivalry is restricted to Warfare areas with both city flags active. One city-neutral ally is not a city target. Support/healing participation and the detailed capture state still require explicit rules; the [prototype](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models#resolve-relations-per-pair) records the relationship matrix and edge cases.
 
 ## Changing standards and leaving combat
 
@@ -93,11 +93,11 @@ The pilot should use a small number of designated camps, known guard/boss sets a
 
 ## Relationship to the earlier report
 
-The province/supply/fortress proposal remains a separate expansion candidate. It is not a prerequisite for this capture design. The [report review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) records selected directions and remaining decisions; [Warfare Models](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) explains the recommendation and its limits.
+The province/supply/fortress proposal remains a separate expansion candidate. It is not a prerequisite for this capture design. The [report review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review) records selected directions and remaining decisions; [Warfare Models](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models) explains the recommendation and its limits.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/faction-warfare.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/faction-warfare.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/faction-warfare.md)
+> Source: [docs/activities/faction-warfare.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/faction-warfare.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/faction-warfare.md)
 
 </details>

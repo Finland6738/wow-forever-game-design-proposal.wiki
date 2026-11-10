@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -28,7 +28,7 @@
 
 # Player journeys and frequently asked questions
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Decision register](https://github.com/Finland6738/wow-forever-game-design/wiki/Glossary-And-Decisions)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Decision register](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Glossary-And-Decisions)
 
 ## A new level-60 character
 
@@ -42,7 +42,7 @@ A player returns during Update C with an adequate permanent set from Update A. T
 
 If their build needs adjustment, accessible sidegrades can provide it. The preparation journey should not silently become “replace every slot with this update's stronger baseline.” Measure real acquisition sources and time, rather than only whether the item-level number stayed constant.
 
-They may also seek a useful [ability](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) from a particular old raid. That is now an intended historical reward goal. Entering the current raid directly does not mean already owning every optimized build option.
+They may also seek a useful [ability](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) from a particular old raid. That is now an intended historical reward goal. Entering the current raid directly does not mean already owning every optimized build option.
 
 ## A Veteran-only guild
 
@@ -112,23 +112,23 @@ No. The race catalog now prioritizes ten established peoples from Vanilla/TBC/Wr
 
 ## Can friends choose different new races and still join one faction?
 
-Yes. Every new playable race has an introductory experience followed by an Alliance/Horde choice. That choice defines the character's faction and eligible Warfare city standards; ancestry does not fix them. The exact introductions and later faction-change policy remain open. See [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#neutral-origins-and-faction-choice).
+Yes. Every new playable race has an introductory experience followed by an Alliance/Horde choice. That choice defines the character's faction and eligible Warfare city standards; ancestry does not fix them. The exact introductions and later faction-change policy remain open. See [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races#neutral-origins-and-faction-choice).
 
 ## Does pure support require a sixth player or a compulsory new class?
 
-No. The selected goal supports both 1 tank + 1 healer + 3 DPS and 1 tank + 1 healer + 2 DPS + 1 support in the same ordinary five-player content. Support contributes active utility rather than full damage, tanking or healing. Whether the kits and encounters achieve this remains a prototype test. See [Roles](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles).
+No. The selected goal supports both 1 tank + 1 healer + 3 DPS and 1 tank + 1 healer + 2 DPS + 1 support in the same ordinary five-player content. Support contributes active utility rather than full damage, tanking or healing. Whether the kits and encounters achieve this remains a prototype test. See [Roles](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles).
 
 ## Are the Artificer's devices and the Summoner's small beings the same pet system?
 
-No. The [Artificer tank](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) uses stationary dummies with separate HP, repaired only by the Artificer, with threat, taunt and deliberate repositioning. Its extra autonomous capstone puppet is temporary. Exact survival numbers need testing. The [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner) uses non-selectable beings with no HP as an accumulated and commanded resource; opponents pressure the caster and respond to its effects.
+No. The [Artificer tank](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) uses stationary dummies with separate HP, repaired only by the Artificer, with threat, taunt and deliberate repositioning. Its extra autonomous capstone puppet is temporary. Exact survival numbers need testing. The [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner) uses non-selectable beings with no HP as an accumulated and commanded resource; opponents pressure the caster and respond to its effects.
 
 ## Where should a correction be made?
 
-Edit the relevant Markdown in the main repository and submit the change through the normal review process. A merge into `main` updates the wiki automatically. The wiki is the reading view; [wiki maintenance](https://github.com/Finland6738/wow-forever-game-design/wiki/Wiki-Maintenance) describes synchronization, validation and recovery.
+Edit the relevant Markdown in the main repository and submit the change through the normal review process. A merge into `main` updates the wiki automatically. The wiki is the reading view; [wiki maintenance](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Wiki-Maintenance) describes synchronization, validation and recovery.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/12-player-journeys-and-faq.md)
+> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/12-player-journeys-and-faq.md)
 
 </details>

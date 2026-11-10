@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pve--raids-and-dungeons)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#pve--raids-and-dungeons)
 
 <details>
 <summary>On this page</summary>
@@ -17,7 +17,7 @@
 
 # Raids
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework)
 
 ## Design contract
 
@@ -25,11 +25,11 @@ The permanent equipment-power range does not increase merely because a new conte
 
 This allows a finite initial gearing journey. It does not require every level-60 character to have identical stats or immediately enter every encounter without preparation. Accessible quests, dungeons, world activities and crafting provide routes to the agreed baseline. Those routes stay available as the game grows.
 
-The [prestige ranks](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks), [settlement events](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) and [procedural expeditions](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons) add optional activities and recognition. They do not grant higher permanent budgets, cross-difficulty bonuses or prerequisites for a newly released raid.
+The [prestige ranks](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks), [settlement events](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions) and [procedural expeditions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Procedural-Dungeons) add optional activities and recognition. They do not grant higher permanent budgets, cross-difficulty bonuses or prerequisites for a newly released raid.
 
 The baseline must include more than visible item level: weapon damage, armor, primary and secondary stats, proc effects, enchantments, consumables, relevant profession benefits and any combat-relevant permanent unlocks all affect effective power. A theoretical budget requires encounter and class testing to become a credible balance target.
 
-The permanent envelope now includes [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) with a fixed lifetime ceiling. The separate [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) also lets players learn useful abilities from historical raids and equip one beyond its source raid. Direct entry does not promise an identical optimized ability library: old raids can remain practical collection goals without a sequential item-level ladder.
+The permanent envelope now includes [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) with a fixed lifetime ceiling. The separate [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) also lets players learn useful abilities from historical raids and equip one beyond its source raid. Direct entry does not promise an identical optimized ability library: old raids can remain practical collection goals without a sequential item-level ladder.
 
 ## Why use permanent gear with contextual bonuses?
 
@@ -81,7 +81,7 @@ A shared progression allowance could reduce double farming, but might also penal
 
 ## Independent Normal and Veteran paths
 
-![Normal and Veteran have separate contextual equipment tracks and each teaches only its own ability; both earned options share a one-slot repertoire.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/raid-difficulties.svg)
+![Normal and Veteran have separate contextual equipment tracks and each teaches only its own ability; both earned options share a one-slot repertoire.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/raid-difficulties.svg)
 
 Normal targets groups who want to experience the complete raid with basic preparation and coordination. Accessibility requires readable mechanics, understandable feedback and recoverable mistakes. It cannot promise a 100% completion rate for all groups.
 
@@ -138,11 +138,11 @@ No reward model guarantees that every old raid retains enough players. Evaluate 
 - Are old equipment/proc advantages kept within budget, and can players reasonably acquire the historical abilities they intentionally seek for a build?
 - Can a player understand an inactive effect and recover their loadout without excessive inventory work?
 
-The [technical acceptance matrix](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#acceptance-matrix) turns these questions into concrete cases. The [evaluation plan](https://github.com/Finland6738/wow-forever-game-design/wiki/Roadmap-And-Evaluation) includes the social behavior that a rules engine alone cannot prove.
+The [technical acceptance matrix](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#acceptance-matrix) turns these questions into concrete cases. The [evaluation plan](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation) includes the social behavior that a rules engine alone cannot prove.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/01-progression-and-raids.md)
+> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/01-progression-and-raids.md)
 
 </details>

@@ -1,8 +1,9 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
 
+- [0.8 — 2026-11-10](#08--2026-11-10)
 - [0.7 — 2026-11-10](#07--2026-11-10)
 - [0.6 — 2026-11-10](#06--2026-11-10)
 - [0.5 — 2026-11-10](#05--2026-11-10)
@@ -14,6 +15,13 @@
 </details>
 
 # Change history
+
+## 0.8 — 2026-11-10
+
+- Renamed the existing GitHub repository to `wow-forever-game-design-proposal`, retaining repository identity and Git history; updated source links and publishing defaults.
+- Added automatic Announcements Discussions after successful concept/wiki publication on `main`, using changed release notes and links to affected sources.
+- Added duplicate prevention, catch-up from the last announced revision and safe handling of reruns; infrastructure-only changes do not create standalone concept posts.
+- Documented announcement scope, preview and recovery; retained normal wiki and source history without force pushes.
 
 ## 0.7 — 2026-11-10
 
@@ -79,6 +87,6 @@ This version describes a design proposal. It does not ship gameplay systems or r
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
+> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CHANGELOG.md)
 
 </details>

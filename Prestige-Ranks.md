@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -16,9 +16,9 @@
 
 # Prestige and Competitive Recognition
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Settlement recognition](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Settlement recognition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions)
 
-![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/recognition-domains.svg)
+![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/recognition-domains.svg)
 
 ## Recognition without another power system
 
@@ -37,7 +37,7 @@ The requested system resembles a persistent participation record. It must not be
 
 Honor is kept conceptually distinct here; its current mechanics are not redefined or assumed to match a competitive rating. “Roleplay honor” from settlement defense becomes Explorer civic commendations, avoiding two unrelated currencies called Honor.
 
-[Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) are a separate fixed-ceiling numerical system with a history record, not another rank. [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) form a combat-choice collection; the similar name does not make them rewards from the Adventurer participation score. [City service](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) records a specific allegiance rather than adding another general-purpose participation ladder.
+[Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) are a separate fixed-ceiling numerical system with a history record, not another rank. [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) form a combat-choice collection; the similar name does not make them rewards from the Adventurer participation score. [City service](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) records a specific allegiance rather than adding another general-purpose participation ladder.
 
 ## Adventurer: a simple starting score
 
@@ -114,7 +114,7 @@ Public badges should be optional and accompanied by an accessible explanation of
 
 Suitable rewards include title variations, profile borders, cosmetic badges, banners, appearances, pets and commemorative collection milestones. None increases damage, healing, health, resistance, loot quality, gold yield, material yield, floor depth or access to a new class/race.
 
-Arena rating rules belong to [Arenas](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas), timed standings to [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons), and city-service ranks to [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare). Their formats and reset rules must not be inferred from the Adventurer/Explorer participation ladder.
+Arena rating rules belong to [Arenas](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas), timed standings to [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons), and city-service ranks to [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare). Their formats and reset rules must not be inferred from the Adventurer/Explorer participation ladder.
 
 Avoid an XP buff or profession throughput perk that quietly converts rank into progression efficiency. The reward is recognition itself and optional identity, not another mandatory account grind. Any cosmetic vendor uses the earned cosmetic entitlement rather than selling combat items.
 
@@ -127,6 +127,6 @@ Thresholds, repeat windows, completion recognition, discoverable objectives and 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/08-prestige-ranks.md)
+> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/08-prestige-ranks.md)
 
 </details>

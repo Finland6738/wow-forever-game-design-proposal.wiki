@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -14,7 +14,7 @@
 
 # Social design, simple rules and earned prestige
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
 ## The experience worth preserving
 
@@ -85,6 +85,6 @@ These principles guide design review. They do not replace playtests, player disa
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/10-social-design-and-earned-prestige.md)
+> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/10-social-design-and-earned-prestige.md)
 
 </details>

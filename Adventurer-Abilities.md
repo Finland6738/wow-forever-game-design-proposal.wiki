@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -16,9 +16,9 @@
 
 # Adventurer Abilities
 
-[← Raids](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids) · [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) · [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes)
+[← Raids](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raids) · [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression) · [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes)
 
-![Raid options remain permanently collected, but exactly one active or passive entry is equipped with explicit swap and competitive rules.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/adventurer-repertoire.svg)
+![Raid options remain permanently collected, but exactly one active or passive entry is equipped with explicit swap and competitive rules.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/adventurer-repertoire.svg)
 
 ## Selected direction
 
@@ -88,6 +88,6 @@ Monitor old-raid group formation, dominant mandatory-feeling options, acquisitio
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/systems/adventurer-abilities.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/systems/adventurer-abilities.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/adventurer-abilities.md)
+> Source: [docs/systems/adventurer-abilities.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/systems/adventurer-abilities.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/systems/adventurer-abilities.md)
 
 </details>

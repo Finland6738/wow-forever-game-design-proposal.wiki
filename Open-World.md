@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#open-world)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#open-world)
 
 <details>
 <summary>On this page</summary>
@@ -11,13 +11,13 @@
 
 # Open World
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
 ## A cooperative living world
 
 A permanent level-60 world needs reasons to explore beyond traveling to instance portals. Elite regions, territorial encounters, faction objectives, professions and story activities can create those reasons without adding another mandatory power ladder.
 
-The expanded proposal also adds [NPC invasions and communal reconstruction](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions), [world-discovered procedural expeditions](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons), [Explorer recognition](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) and [future regions and playable identities](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions). Their details live in separate pages to keep the world, reward and identity rules explicit.
+The expanded proposal also adds [NPC invasions and communal reconstruction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions), [world-discovered procedural expeditions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Procedural-Dungeons), [Explorer recognition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks) and [future regions and playable identities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/New-Regions). Their details live in separate pages to keep the world, reward and identity rules explicit.
 
 The guiding constraint is reward independence. A player may specialize in world content, and a raider may visit it for enjoyment or collections. Neither should need the other's exclusive rewards to participate in their preferred activity.
 
@@ -25,14 +25,14 @@ The guiding constraint is reward independence. A player may specialize in world 
 
 | Topic | What to read here |
 | --- | --- |
-| [World Bosses](https://github.com/Finland6738/wow-forever-game-design/wiki/World-Bosses) | Elite approaches, territorial encounters, participation and artifact rewards |
-| [NPC invasions and reconstruction](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) | Defend a village, rebuild after defeat and restore NPC services |
-| [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP) | Regional objectives, consent, temporary rewards and faction balance |
-| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Coordinate faction efforts around regional objectives |
-| [Exploration and small-group adventures](https://github.com/Finland6738/wow-forever-game-design/wiki/Exploration-and-Adventures) | Stories, discoveries, class quests, small-group scenarios and Explorer recognition |
-| [Professions and crafting](https://github.com/Finland6738/wow-forever-game-design/wiki/Professions) | Recipes, optional projects, sidegrades and economic boundaries |
-| [Procedural Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons) | Discover portals to generated group adventures |
-| [New Regions](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions) | Expand the world with distinct places and cultures |
+| [World Bosses](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/World-Bosses) | Elite approaches, territorial encounters, participation and artifact rewards |
+| [NPC invasions and reconstruction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions) | Defend a village, rebuild after defeat and restore NPC services |
+| [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World-PvP) | Regional objectives, consent, temporary rewards and faction balance |
+| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) | Coordinate faction efforts around regional objectives |
+| [Exploration and small-group adventures](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Exploration-and-Adventures) | Stories, discoveries, class quests, small-group scenarios and Explorer recognition |
+| [Professions and crafting](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Professions) | Recipes, optional projects, sidegrades and economic boundaries |
+| [Procedural Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Procedural-Dungeons) | Discover portals to generated group adventures |
+| [New Regions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/New-Regions) | Expand the world with distinct places and cultures |
 
 ## Reward cadence without a checklist
 
@@ -43,6 +43,6 @@ Evaluate obligations as players experience them. An activity can be technically 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/03-world-and-professions.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/03-world-and-professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/03-world-and-professions.md)
+> Source: [docs/03-world-and-professions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/03-world-and-professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/03-world-and-professions.md)
 
 </details>

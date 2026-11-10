@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -13,7 +13,7 @@
 
 # Roadmap, evidence and open decisions
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
 ## Use pilots and decision gates
 
@@ -108,13 +108,13 @@ Assess short-term novelty and repeat behavior separately. A high participation r
 
 ## Revision policy
 
-Keep the invariants explicit. When a proposed change weakens one, describe the player benefit, new dependency and evidence that would justify the compromise. Record major decisions in the [change history](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History).
+Keep the invariants explicit. When a proposed change weakens one, describe the player benefit, new dependency and evidence that would justify the compromise. Record major decisions in the [change history](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History).
 
-Publish the repository as the detailed discussion reference. The [forum summary draft](https://github.com/Finland6738/wow-forever-game-design/wiki/Forum-Summary) can introduce the central promise and link here after editorial review. No forum publication is included in this repository setup.
+Publish the repository as the detailed discussion reference. The [forum summary draft](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Forum-Summary) can introduce the central promise and link here after editorial review. No forum publication is included in this repository setup.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/05-roadmap-and-evaluation.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/05-roadmap-and-evaluation.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/05-roadmap-and-evaluation.md)
+> Source: [docs/05-roadmap-and-evaluation.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/05-roadmap-and-evaluation.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/05-roadmap-and-evaluation.md)
 
 </details>

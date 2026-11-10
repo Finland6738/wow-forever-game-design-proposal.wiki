@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -17,7 +17,7 @@
 
 # Class Roles and Specializations
 
-[← Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) · [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) · [Artificer](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) · [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner)
+[← Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) · [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races) · [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) · [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)
 
 ## Selected direction
 
@@ -76,7 +76,7 @@ Inputs need clear target priorities and a readable interface. Avoid requiring a 
 
 ## What constitutes a specialization
 
-A specialization changes the resource decisions, role or delivery enough to sustain a coherent talent tree. A different color of the same attack is a visual variant. A passive modifier may be a talent instead of another tree. The thirteen original mechanical studies are mapped into families in the [class catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#where-the-thirteen-mechanical-studies-belong).
+A specialization changes the resource decisions, role or delivery enough to sustain a coherent talent tree. A different color of the same attack is a visual variant. A passive modifier may be a talent instead of another tree. The thirteen original mechanical studies are mapped into families in the [class catalog](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes#where-the-thirteen-mechanical-studies-belong).
 
 The selected Summoner direction contains **Swarmcaller, Soulbinder and Sporekeeper**. They share accumulating and commanding small beings, but their damage timing and utility choices must differ. The Artificer's Puppet Warden is a tank; a separate Artillery branch cannot retain full tank capability alongside full DPS.
 
@@ -102,11 +102,11 @@ The selected Summoner direction contains **Swarmcaller, Soulbinder and Sporekeep
 ### Open choices to resolve through examples
 
 1. Which protection, control and countermeasure actions make Sporekeeper useful against bosses without becoming a healer or a compulsory pick?
-2. What repair throughput, construction cost and external prevention policy sustain independent dummy HP without free rebuild loops? See the [tank dossier](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer#defense-and-healer-interaction).
+2. What repair throughput, construction cost and external prevention policy sustain independent dummy HP without free rebuild loops? See the [tank dossier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer#defense-and-healer-interaction).
 3. Should the first dummy cap be three or four, and how much deployment/repositioning should a normal pull require?
 4. What duration, cooldown and failure behavior make the extra autonomous puppet powerful without being required for every ordinary tank check?
 5. What maximum swarm size and generation pace feel good without a mandatory pre-pull wait? Start with a small tested cap; no exact number is selected.
-6. What happens to committed swarm units on target death, range loss or a phase transition? The recommended recovery policy is in the [Summoner dossier](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner#orders-recovery-and-target-changes).
+6. What happens to committed swarm units on target death, range loss or a phase transition? The recommended recovery policy is in the [Summoner dossier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner#orders-recovery-and-target-changes).
 7. Which two or three race bodies should receive the first wardrobe mockups, and which class families deserve a complete kit after Artificer and Summoner?
 8. What support leveling path, raid stacking limits and competitive formats preserve a clear role without compulsory composition?
 
@@ -115,6 +115,6 @@ These are continuing design questions, not approval gates for keeping the docume
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/class-roles-and-specializations.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/identity/class-roles-and-specializations.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/identity/class-roles-and-specializations.md)
+> Source: [docs/identity/class-roles-and-specializations.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/identity/class-roles-and-specializations.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/class-roles-and-specializations.md)
 
 </details>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pvp-and-faction-warfare)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#pvp-and-faction-warfare)
 
 <details>
 <summary>On this page</summary>
@@ -17,7 +17,7 @@
 
 # Warfare Models — Factions, Cities and a Bivalent Prototype
 
-[← Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) · [City Rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) · [PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP)
+[← Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) · [City Rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards) · [PvP](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/PvP)
 
 > **Status: design recommendation.** The bivalent architecture below is the preferred prototype after clarifying that the city flag is voluntarily enabled and disabled through an NPC. The full attack/support and capture-resolution rules still require review before this becomes a complete implementation specification.
 
@@ -104,6 +104,6 @@ Retain the city layer if it adds enjoyable choices without making neutral partic
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/warfare-models.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/warfare-models.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/warfare-models.md)
+> Source: [docs/activities/warfare-models.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/warfare-models.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/warfare-models.md)
 
 </details>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pvp-and-faction-warfare)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#pvp-and-faction-warfare)
 
 <details>
 <summary>On this page</summary>
@@ -15,7 +15,7 @@
 
 # Warfare Reputation and Cosmetics
 
-[← Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) · [Model Comparison](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) · [Rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)
+[← Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) · [Model Comparison](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models) · [Rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
 
 ## Selected direction, conditional on city service
 
@@ -70,6 +70,6 @@ Measure switch frequency, loss aversion, time to regain variants, service popula
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/warfare-rewards.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/warfare-rewards.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/warfare-rewards.md)
+> Source: [docs/activities/warfare-rewards.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/warfare-rewards.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/warfare-rewards.md)
 
 </details>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pvp-and-faction-warfare)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#pvp-and-faction-warfare)
 
 <details>
 <summary>On this page</summary>
@@ -10,11 +10,11 @@
 
 # Open-World PvP
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
-Regional player-versus-player objectives, consent, temporary control and faction imbalance. [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) describes coordination around those objectives, while [NPC invasions](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) are cooperative PvE.
+Regional player-versus-player objectives, consent, temporary control and faction imbalance. [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) describes coordination around those objectives, while [NPC invasions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions) are cooperative PvE.
 
-The latest [bivalent prototype](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) preserves ordinary major-faction combat and adds an opt-in city relation inside Warfare areas. Same-major-faction rivals need different city standards and both city flags active; a neutral ally remains outside that relation. City service and cosmetic eligibility are described in [Warfare rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards).
+The latest [bivalent prototype](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models) preserves ordinary major-faction combat and adds an opt-in city relation inside Warfare areas. Same-major-faction rivals need different city standards and both city flags active; a neutral ally remains outside that relation. City service and cosmetic eligibility are described in [Warfare rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards).
 
 ## Regional faction objectives
 
@@ -44,6 +44,6 @@ Measure actual faction participation and control duration, including low-populat
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/open-world-pvp.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/open-world-pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/open-world-pvp.md)
+> Source: [docs/activities/open-world-pvp.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/open-world-pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/open-world-pvp.md)
 
 </details>

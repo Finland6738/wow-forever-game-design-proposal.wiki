@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pve--raids-and-dungeons)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#pve--raids-and-dungeons)
 
 <details>
 <summary>On this page</summary>
@@ -13,11 +13,11 @@
 
 # Challenge Dungeons
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
-Normalized timed five-player dungeons with keyless entry, free retries, medals and records. This page covers the complete Challenge rule set; untimed tactical play belongs to [Heroic Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Heroic-Dungeons).
+Normalized timed five-player dungeons with keyless entry, free retries, medals and records. This page covers the complete Challenge rule set; untimed tactical play belongs to [Heroic Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Heroic-Dungeons).
 
-![Normalize the group, confirm a roster, complete and validate a timed run, then freely reset and improve for medals and standings.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/challenge-loop.svg)
+![Normalize the group, confirm a roster, complete and validate a timed run, then freely reset and improve for medals and standings.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/challenge-loop.svg)
 
 ## Challenge Mode rules
 
@@ -43,7 +43,7 @@ This sacrifices some unrestricted equipment experimentation in exchange for a mo
 
 Specify weapon damage, armor, primary/secondary stats, caps, procs, set effects, enchants, consumables, profession benefits and pets. Disable all contextual raid bonuses and external territorial buffs. Either normalize relevant permanent unlocks to the profile or make their equivalent available within the mode.
 
-The fixed [Rune allowance](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) and permanent [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) must be covered explicitly. Their ordinary-gameplay ownership does not automatically enable them outside the approved competitive profile. Repertoire integration is still under review; no new earned option may silently bypass normalization.
+The fixed [Rune allowance](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) and permanent [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) must be covered explicitly. Their ordinary-gameplay ownership does not automatically enable them outside the approved competitive profile. Repertoire integration is still under review; no new earned option may silently bypass normalization.
 
 If a previously unknown effect appears, use an approved replacement or prevent a ranked start with a clear explanation. Do not silently leave an unreviewed item at full power.
 
@@ -69,7 +69,7 @@ Class composition and subgroup filters may help interpretation, but too many cat
 
 ## Pilot scope and open decisions
 
-Start with a few dungeons that support readable competitive routes, distinct tactical choices and credible completion conditions. Establish fair normalization and run validation before expanding the timed catalog. Long exploratory dungeons can remain excellent [Heroics](https://github.com/Finland6738/wow-forever-game-design/wiki/Heroic-Dungeons) without needing a timed version.
+Start with a few dungeons that support readable competitive routes, distinct tactical choices and credible completion conditions. Establish fair normalization and run validation before expanding the timed catalog. Long exploratory dungeons can remain excellent [Heroics](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Heroic-Dungeons) without needing a timed version.
 
 Open questions include medal thresholds, death penalties, equipment changes during a run, talent locking, profession consumables, reward duplication and ruleset archival cadence. Favor an understandable starting policy and publish it before ranked runs begin.
 
@@ -78,6 +78,6 @@ Measure medal completion, composition diversity, ranked abandonment, restart fri
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/challenge-dungeons.md)
+> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/challenge-dungeons.md)
 
 </details>

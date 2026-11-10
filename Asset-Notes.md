@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -10,30 +10,30 @@
 
 # Images and diagram sources
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal)
 
 All assets are stored in the repository so its pages do not rely on hotlinked images or a private local directory. None is an official Blizzard screenshot, logo or promotional image.
 
 | File | Purpose | Provenance |
 | --- | --- | --- |
-| [a-world-of-parallel-adventures.png](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/images/a-world-of-parallel-adventures.png) | Cover illustrating a lasting world with several adventures | Original AI-generated illustration, built-in ImageGen, 10 November 2026 |
-| [raid-progression.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/raid-progression.svg) | Independent update and difficulty progression | Editable, repository-authored vector diagram |
-| [progression-channels.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/progression-channels.svg) | Equipment, Runes, scoped bonuses, abilities and recognition | Editable, repository-authored vector diagram |
-| [raid-difficulties.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/raid-difficulties.svg) | Separate Normal/Veteran equipment and ability acquisition | Editable, repository-authored vector diagram |
-| [heroic-dungeon.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/heroic-dungeon.svg) | Tactical, untimed five-player Heroic encounters | Editable, repository-authored vector diagram |
-| [challenge-loop.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/challenge-loop.svg) | Normalized timed attempts, validation and free retries | Editable, repository-authored vector diagram |
-| [elite-region.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/elite-region.svg) | Cooperative approach to a territorial World Boss | Editable, repository-authored vector diagram |
-| [warfare-layers.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/warfare-layers.svg) | Ordinary faction PvP, city flags, territorial ownership and service | Editable, repository-authored vector diagram |
-| [settlement-cycle.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/settlement-cycle.svg) | NPC invasion, defense outcome and cooperative village reconstruction | Editable, repository-authored vector diagram |
-| [procedural-expedition.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/procedural-expedition.svg) | World portals, finite generated floors and checkpoint scaling | Editable, repository-authored vector diagram |
-| [recognition-domains.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/recognition-domains.svg) | Participation ranks, competitive standings and city service | Editable, repository-authored vector diagram |
-| [rune-progression.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/rune-progression.svg) | Finite statistics with a fixed lifetime ceiling and no Rune rank | Editable, repository-authored vector diagram |
-| [adventurer-repertoire.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/adventurer-repertoire.svg) | Permanent raid ability collection with one equipped option | Editable, repository-authored vector diagram |
-| [identity-development.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/identity-development.svg) | Established race candidates, neutral origins, class roles and review gates | Editable, repository-authored vector diagram |
-| [artificer-frontline.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/artificer-frontline.svg) | Stationary tank dummies, repair ownership and the extra autonomous puppet | Editable, repository-authored vector diagram |
-| [summoner-branches.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/summoner-branches.svg) | Non-selectable reserve beings and the three selected role/spec identities | Editable, repository-authored vector diagram |
-| [world-activities.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/world-activities.svg) | Professions, exploration and small-group adventures | Editable, repository-authored vector diagram |
-| [power-validation.svg](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/power-validation.svg) | Server-side checks for the effective loadout and ranked profiles | Editable, repository-authored vector diagram |
+| [a-world-of-parallel-adventures.png](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/images/a-world-of-parallel-adventures.png) | Cover illustrating a lasting world with several adventures | Original AI-generated illustration, built-in ImageGen, 10 November 2026 |
+| [raid-progression.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/raid-progression.svg) | Independent update and difficulty progression | Editable, repository-authored vector diagram |
+| [progression-channels.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/progression-channels.svg) | Equipment, Runes, scoped bonuses, abilities and recognition | Editable, repository-authored vector diagram |
+| [raid-difficulties.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/raid-difficulties.svg) | Separate Normal/Veteran equipment and ability acquisition | Editable, repository-authored vector diagram |
+| [heroic-dungeon.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/heroic-dungeon.svg) | Tactical, untimed five-player Heroic encounters | Editable, repository-authored vector diagram |
+| [challenge-loop.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/challenge-loop.svg) | Normalized timed attempts, validation and free retries | Editable, repository-authored vector diagram |
+| [elite-region.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/elite-region.svg) | Cooperative approach to a territorial World Boss | Editable, repository-authored vector diagram |
+| [warfare-layers.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/warfare-layers.svg) | Ordinary faction PvP, city flags, territorial ownership and service | Editable, repository-authored vector diagram |
+| [settlement-cycle.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/settlement-cycle.svg) | NPC invasion, defense outcome and cooperative village reconstruction | Editable, repository-authored vector diagram |
+| [procedural-expedition.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/procedural-expedition.svg) | World portals, finite generated floors and checkpoint scaling | Editable, repository-authored vector diagram |
+| [recognition-domains.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/recognition-domains.svg) | Participation ranks, competitive standings and city service | Editable, repository-authored vector diagram |
+| [rune-progression.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/rune-progression.svg) | Finite statistics with a fixed lifetime ceiling and no Rune rank | Editable, repository-authored vector diagram |
+| [adventurer-repertoire.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/adventurer-repertoire.svg) | Permanent raid ability collection with one equipped option | Editable, repository-authored vector diagram |
+| [identity-development.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/identity-development.svg) | Established race candidates, neutral origins, class roles and review gates | Editable, repository-authored vector diagram |
+| [artificer-frontline.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/artificer-frontline.svg) | Stationary tank dummies, repair ownership and the extra autonomous puppet | Editable, repository-authored vector diagram |
+| [summoner-branches.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/summoner-branches.svg) | Non-selectable reserve beings and the three selected role/spec identities | Editable, repository-authored vector diagram |
+| [world-activities.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/world-activities.svg) | Professions, exploration and small-group adventures | Editable, repository-authored vector diagram |
+| [power-validation.svg](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/power-validation.svg) | Server-side checks for the effective loadout and ranked profiles | Editable, repository-authored vector diagram |
 
 The diagrams use fictional update scopes and conceptual encounter flow. They do not show announced game systems or geography. Each SVG includes a title and description, and consuming Markdown includes alternative text.
 
@@ -64,6 +64,6 @@ Keep images reasonably sized for a documentation repository. Preserve editable s
 <details>
 <summary>Source and editing</summary>
 
-> Source: [assets/README.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/assets/README.md)
+> Source: [assets/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/assets/README.md)
 
 </details>
