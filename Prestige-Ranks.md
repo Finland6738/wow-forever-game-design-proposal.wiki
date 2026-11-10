@@ -18,6 +18,8 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Settlement recognition](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions)
 
+![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/recognition-domains.svg)
+
 ## Recognition without another power system
 
 Keep activity identities distinct: **Adventurer** for instanced PvE participation, **Explorer** for open-world contribution, **Honor** for PvP participation, **Gladiator** for arena competition and **Challenger** for Challenge Dungeon performance. Recognition grants titles, badges and cosmetics, with **no statistics, combat talent points, increased equipment budget or access advantage**.
@@ -125,6 +127,6 @@ Thresholds, repeat windows, completion recognition, discoverable objectives and 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/08-prestige-ranks.md)
+> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/08-prestige-ranks.md)
 
 </details>

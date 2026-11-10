@@ -62,6 +62,6 @@ Use original wording and concise paraphrases. The repository does not reproduce 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/references.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/references.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/references.md)
+> Source: [docs/references.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/references.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/references.md)
 
 </details>

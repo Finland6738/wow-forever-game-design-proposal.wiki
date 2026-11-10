@@ -27,6 +27,8 @@
 
 > This is a behavior specification and an illustrative data model. It is not production code, an API contract, a database migration, or a description of Blizzard's internal systems. Exact budgets, performance costs and engine integration need investigation.
 
+![Server-owned policies validate equipment, finite Runes, contextual scope and one repertoire entry before computing the effective loadout.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/power-validation.svg)
+
 ## Invariants
 
 1. Releasing new content does not automatically raise the approved permanent equipment-power range.
@@ -282,6 +284,6 @@ The largest unresolved risk is effective-power balancing across classes and enco
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/04-technical-framework.md)
+> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/04-technical-framework.md)
 
 </details>

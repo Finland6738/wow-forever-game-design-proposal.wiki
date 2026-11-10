@@ -41,6 +41,6 @@ New regions can introduce stories and cultures without committing a new playable
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/09-regions-races-and-classes.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/09-regions-races-and-classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/09-regions-races-and-classes.md)
+> Source: [docs/09-regions-races-and-classes.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/09-regions-races-and-classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/09-regions-races-and-classes.md)
 
 </details>

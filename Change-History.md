@@ -3,6 +3,7 @@
 <details>
 <summary>On this page</summary>
 
+- [0.6 — 2026-11-10](#06--2026-11-10)
 - [0.5 — 2026-11-10](#05--2026-11-10)
 - [0.4 — 2026-11-10](#04--2026-11-10)
 - [0.3 — 2026-11-10](#03--2026-11-10)
@@ -12,6 +13,13 @@
 </details>
 
 # Change history
+
+## 0.6 — 2026-11-10
+
+- Audited README coverage and added a linked concept map covering raids, the three dungeon formats, World Bosses, Warfare, NPC assaults, recognition, Runes, raid abilities and world development.
+- Added standalone README sections for finite Rune progression, the one-slot Adventurer Repertoire, and professions/exploration/small-group adventures.
+- Added twelve editable SVG diagrams matching the three existing diagrams and reused them in the corresponding wiki source pages.
+- Made the Normal/Veteran raid and Heroic/HC dungeon terminology explicit, alongside the distinction between participation ranks and competitive standings; retained labels for unresolved design details.
 
 ## 0.5 — 2026-11-10
 
@@ -59,6 +67,6 @@ This version describes a design proposal. It does not ship gameplay systems or r
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
+> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
 
 </details>

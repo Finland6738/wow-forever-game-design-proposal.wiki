@@ -81,6 +81,8 @@ A shared progression allowance could reduce double farming, but might also penal
 
 ## Independent Normal and Veteran paths
 
+![Normal and Veteran have separate contextual equipment tracks and each teaches only its own ability; both earned options share a one-slot repertoire.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/raid-difficulties.svg)
+
 Normal targets groups who want to experience the complete raid with basic preparation and coordination. Accessibility requires readable mechanics, understandable feedback and recoverable mistakes. It cannot promise a 100% completion rate for all groups.
 
 Veteran targets organized guilds that want more demanding progression with a manageable mechanic set. The desired feel is deliberate tactical coordination, class identity and meaningful personal responsibility. It should be playable using clear built-in information; external tools must not be assumed to solve intentionally opaque mechanics.
@@ -141,6 +143,6 @@ The [technical acceptance matrix](https://github.com/Finland6738/wow-forever-gam
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/01-progression-and-raids.md)
+> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/01-progression-and-raids.md)
 
 </details>

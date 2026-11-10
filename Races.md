@@ -14,6 +14,8 @@
 
 The complete playable-people concept catalog: six invented working identities, setting and anatomy requirements, and racial-power boundaries. For combat identities, see [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes).
 
+![Regions, six race concepts and eighteen class families with thirteen mechanical studies pass shared setting, feasibility and balance review.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/identity-development.svg)
+
 ## A race-selection policy
 
 The direction favors **new playable peoples and distinctive concepts**, with their own silhouettes, cultures and reasons to participate in this world. Repeated cosmetic variations of an existing people are insufficient.
@@ -40,6 +42,6 @@ Review culture and narrative agency, starting experience, silhouette, armor cove
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/identity/races.md)
+> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/identity/races.md)
 
 </details>

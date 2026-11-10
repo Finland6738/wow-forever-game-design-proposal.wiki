@@ -18,6 +18,8 @@
 
 [← Raids](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids) · [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) · [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes)
 
+![Raid options remain permanently collected, but exactly one active or passive entry is equipped with explicit swap and competitive rules.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/adventurer-repertoire.svg)
+
 ## Selected direction
 
 Raid rewards can include **permanently learned combat abilities usable beyond their source raid**. Players collect those options in an Adventurer Repertoire and equip **one option at a time**. The choice may be an active ability or a passive modifier, never one of each simultaneously.
@@ -86,6 +88,6 @@ Monitor old-raid group formation, dominant mandatory-feeling options, acquisitio
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/systems/adventurer-abilities.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/systems/adventurer-abilities.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/adventurer-abilities.md)
+> Source: [docs/systems/adventurer-abilities.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/systems/adventurer-abilities.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/adventurer-abilities.md)
 
 </details>

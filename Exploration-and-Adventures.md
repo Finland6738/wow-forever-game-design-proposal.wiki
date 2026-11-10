@@ -14,6 +14,8 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World) · [Explorer prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks)
 
+![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/world-activities.svg)
+
 ## Stories, discovery and class identity
 
 Hidden locations, puzzles, reputations, class-specific quests and permanent story chains can expand the world without increasing the level cap. Their rewards should avoid becoming compulsory combat-stat unlocks before raiding.
@@ -39,6 +41,6 @@ Official context describes an account-wide Legacy System. New milestones or coll
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/exploration-and-adventures.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/exploration-and-adventures.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/exploration-and-adventures.md)
+> Source: [docs/activities/exploration-and-adventures.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/exploration-and-adventures.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/exploration-and-adventures.md)
 
 </details>

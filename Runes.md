@@ -18,6 +18,8 @@
 
 [← Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) · [Prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) · [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities)
 
+![Validated activity milestones grant progress to a fixed lifetime Rune ceiling, after which history persists without overflow statistics or a new rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/rune-progression.svg)
+
 ## Selected direction
 
 Runes provide a **finite permanent stat progression with a fixed lifetime ceiling**. Content updates do not add to that ceiling, raise it through a new currency, or reset earned progress. The character remains level 60.
@@ -83,6 +85,6 @@ Measure acquisition time, source diversity, role eligibility, stat breakpoints, 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/systems/runes.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/systems/runes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/runes.md)
+> Source: [docs/systems/runes.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/systems/runes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/runes.md)
 
 </details>

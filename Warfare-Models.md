@@ -104,6 +104,6 @@ Retain the city layer if it adds enjoyable choices without making neutral partic
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/warfare-models.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/warfare-models.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/warfare-models.md)
+> Source: [docs/activities/warfare-models.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/warfare-models.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/warfare-models.md)
 
 </details>

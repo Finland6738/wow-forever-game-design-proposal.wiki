@@ -6,6 +6,7 @@
 - [The proposal in one minute](#the-proposal-in-one-minute)
 - [A world built around playing together](#a-world-built-around-playing-together)
 - [Find a topic](#find-a-topic)
+- [Concept coverage at a glance](#concept-coverage-at-a-glance)
 - [1. Why a permanent level cap needs a permanent power policy](#1-why-a-permanent-level-cap-needs-a-permanent-power-policy)
 - [2. Progression channels with different purposes](#2-progression-channels-with-different-purposes)
 - [3. Raids: a new challenge without a new permanent gear ladder](#3-raids-a-new-challenge-without-a-new-permanent-gear-ladder)
@@ -16,14 +17,17 @@
 - [4. Heroic dungeons: make the leveling catalog matter at 60](#4-heroic-dungeons-make-the-leveling-catalog-matter-at-60)
 - [5. Challenge Modes: practice freely, compete on execution](#5-challenge-modes-practice-freely-compete-on-execution)
 - [6. Elite regions and territorial World Bosses](#6-elite-regions-and-territorial-world-bosses)
-- [7. Territorial conflict, city service and other world activities](#7-territorial-conflict-city-service-and-other-world-activities)
+- [7. Open-world Faction Warfare: factions and city standards](#7-open-world-faction-warfare-factions-and-city-standards)
 - [8. NPC invasions: defend a village or help rebuild it](#8-npc-invasions-defend-a-village-or-help-rebuild-it)
 - [9. Procedural expeditions: unpredictable routes, finite depth](#9-procedural-expeditions-unpredictable-routes-finite-depth)
-- [10. Recognition, competitive standing and Rune history](#10-recognition-competitive-standing-and-rune-history)
-- [11. New regions and original playable identities](#11-new-regions-and-original-playable-identities)
-- [12. A shared technical contract](#12-a-shared-technical-contract)
-- [13. Benefits, costs and alternatives](#13-benefits-costs-and-alternatives)
-- [14. Build evidence before expanding the system](#14-build-evidence-before-expanding-the-system)
+- [10. Rankings and recognition: PvE, world, PvP, arenas and Challenge](#10-rankings-and-recognition-pve-world-pvp-arenas-and-challenge)
+- [11. Runes: finite statistics without another rank ladder](#11-runes-finite-statistics-without-another-rank-ladder)
+- [12. Adventurer Repertoire: permanent raid abilities, one equipped choice](#12-adventurer-repertoire-permanent-raid-abilities-one-equipped-choice)
+- [13. New regions and original playable identities](#13-new-regions-and-original-playable-identities)
+- [14. Professions, exploration and small-group adventures](#14-professions-exploration-and-small-group-adventures)
+- [15. A shared technical contract](#15-a-shared-technical-contract)
+- [16. Benefits, costs and alternatives](#16-benefits-costs-and-alternatives)
+- [17. Build evidence before expanding the system](#17-build-evidence-before-expanding-the-system)
 - [Discuss and contribute](#discuss-and-contribute)
 - [About the author](#about-the-author)
 
@@ -33,9 +37,9 @@
 
 **A community game-design proposal for a fixed long-term power ceiling, lasting raid rewards, city allegiance and a growing world of group adventures.**
 
-![Five adventurers at a crossroads overlooking a forest valley, ruins, a mountain citadel, and a dungeon entrance.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/images/a-world-of-parallel-adventures.png)
+![Five adventurers at a crossroads overlooking a forest valley, ruins, a mountain citadel, and a dungeon entrance.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/images/a-world-of-parallel-adventures.png)
 
-> **Status: design proposal · v0.5 · 10 November 2026.** This is an independent community project, unaffiliated with Blizzard Entertainment. Everything described as a proposed system is a suggestion for discussion, rather than an announced feature or an implementation of the game.
+> **Status: design proposal · v0.6 · 10 November 2026.** This is an independent community project, unaffiliated with Blizzard Entertainment. Everything described as a proposed system is a suggestion for discussion, rather than an announced feature or an implementation of the game.
 
 **[Read the complete GitHub Wiki](https://github.com/Finland6738/wow-forever-game-design/wiki)** · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Questions and discussion](https://github.com/Finland6738/wow-forever-game-design/discussions)
 
@@ -70,6 +74,28 @@ The [Wiki Home](https://github.com/Finland6738/wow-forever-game-design/wiki) and
 
 For technical rules, design philosophy, FAQ, glossary, roadmap and report reviews, see the [complete topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index). To propose an improvement, read [CONTRIBUTING.md](https://github.com/Finland6738/wow-forever-game-design/wiki/Contributing).
 
+## Concept coverage at a glance
+
+Every listed system has a README section and a visual summary, with detailed rules linked in the wiki. These are design proposals; open values and prototypes remain labeled.
+
+Raid difficulties are **Normal / Veteran** in this proposal. **Heroic / HC** names the dungeon mode; it does not mean the character-death Hardcore ruleset.
+
+| Concept | README | Detail and status |
+| --- | --- | --- |
+| Horizontal raid equipment | [§3](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#3-raids-a-new-challenge-without-a-new-permanent-gear-ladder) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids) — Defined concept; acquisition tuning open |
+| Normal and Veteran raids | [§3 · difficulties](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#normal-and-veteran-equipment-tracks-are-independent) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids) — Separate equipment; each difficulty teaches its own ability |
+| Heroic / HC dungeons | [§4](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#4-heroic-dungeons-make-the-leveling-catalog-matter-at-60) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Heroic-Dungeons) — Defined concept; dungeon pilots and tuning open |
+| Challenge dungeons | [§5](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#5-challenge-modes-practice-freely-compete-on-execution) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons) — Normalized, keyless and timed; detailed ranked policies open |
+| Procedural dungeons | [§9](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#9-procedural-expeditions-unpredictable-routes-finite-depth) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons) — 5–20 players and 1–5 floors; generation/scaling pilot |
+| Open-world elite regions and World Bosses | [§6](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#6-elite-regions-and-territorial-world-bosses) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/World-Bosses) — Defined concept; access and population pilot |
+| Open-world PvP and Faction Warfare | [§7](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#7-open-world-faction-warfare-factions-and-city-standards) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) — Bivalent prototype; capture/support details open |
+| NPC-faction assaults and reconstruction | [§8](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#8-npc-invasions-defend-a-village-or-help-rebuild-it) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) — Defined lifecycle; event timing and reward tuning open |
+| PvE, world, PvP, Arena and Challenge recognition | [§10](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#10-rankings-and-recognition-pve-world-pvp-arenas-and-challenge) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) — Domains defined; Arena format/rating remains open |
+| Finite Rune-stat progression | [§11](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#11-runes-finite-statistics-without-another-rank-ladder) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) — Fixed lifetime ceiling selected; numbers and pace open |
+| Permanent raid ability collection | [§12](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#12-adventurer-repertoire-permanent-raid-abilities-one-equipped-choice) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) — One slot selected; production and ranked policies open |
+| Regions, races and classes | [§13](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#13-new-regions-and-original-playable-identities) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions) — Exploratory catalog, not a release roster |
+| Professions, exploration and small-group play | [§14](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#14-professions-exploration-and-small-group-adventures) | [Details](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World) — Defined direction; individual activities require pilots |
+
 ## 1. Why a permanent level cap needs a permanent power policy
 
 A fixed character level does not, by itself, prevent an endless gearing ladder. If every release introduces permanently stronger equipment, effective character power can continue increasing while the level display stays unchanged.
@@ -81,6 +107,8 @@ The aim is to preserve the pleasure of earning a useful drop while making a long
 Blizzard describes Forever as a permanent home with a level 1–60 journey and an account-wide Legacy System. Those are the verified starting points for this discussion. A permanent equipment ceiling and the systems below are **our proposals**, not conclusions about Blizzard's future roadmap. See the [official sources and claim register](https://github.com/Finland6738/wow-forever-game-design/wiki/References).
 
 ## 2. Progression channels with different purposes
+
+![Equipment, finite Runes, scoped raid equipment, a one-slot ability collection and recognition have separate purposes and limits.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/progression-channels.svg)
 
 | Channel | What develops | Boundary |
 | --- | --- | --- |
@@ -98,7 +126,7 @@ A larger repertoire offers useful answers to more encounters. One slot limits si
 
 ## 3. Raids: a new challenge without a new permanent gear ladder
 
-![A permanent level-60 baseline feeds three independent raid updates. Each update contains separate Normal and Veteran contextual equipment progression, with no contextual equipment-power transfer between updates or difficulties.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/diagrams/raid-progression.svg)
+![A permanent level-60 baseline feeds three independent raid updates. Each update contains separate Normal and Veteran contextual equipment progression, with no contextual equipment-power transfer between updates or difficulties.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/raid-progression.svg)
 
 This diagram shows the equipment channel. Permanent Rune development and the one-slot ability repertoire are separate systems.
 
@@ -129,6 +157,8 @@ Shared bonuses create a risk: players may farm the shortest raid before attempti
 
 ### Normal and Veteran equipment tracks are independent
 
+![Normal and Veteran have separate contextual equipment tracks and each teaches only its own ability; both earned options share a one-slot repertoire.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/raid-difficulties.svg)
+
 | Rule | Normal | Veteran |
 | --- | --- | --- |
 | Entry preparation | Accessible permanent baseline | The same accessible permanent baseline |
@@ -151,6 +181,8 @@ Older raids retain their local progression, stories, collections, profession pro
 
 ## 4. Heroic dungeons: make the leveling catalog matter at 60
 
+![An untimed five-player level-60 Heroic uses tactical choices against an illustrative healer, summoner, guardian and scout pack.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/heroic-dungeon.svg)
+
 Add level-60 Heroic versions of existing dungeons, gradually. Preserve the leveling versions and their original purpose.
 
 Heroics use five-player groups, familiar layouts and recognizable encounters, with reworked abilities, carefully placed elite packs and additional boss mechanics. Their challenge comes from target priority, crowd control, interrupts, dispels, positioning, threat and resource management.
@@ -160,6 +192,8 @@ For example, a pack might contain a healer, a summoner, a guardian and a scout. 
 Rewards include accessible permanent baseline gear, alternative builds, profession materials, recipes and collections. There is no endlessly increasing difficulty ladder. The long-term ambition is the wider dungeon catalog; the first release should cover a small, representative selection.
 
 ## 5. Challenge Modes: practice freely, compete on execution
+
+![Normalize the group, confirm a roster, complete and validate a timed run, then freely reset and improve for medals and standings.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/challenge-loop.svg)
 
 Challenge Modes are normalized timed dungeon expeditions built around execution, route planning and repeated practice. They use the proposed access and reward rules below.
 
@@ -181,7 +215,7 @@ Required bosses and explicit encounter objectives prevent trivial bypasses. Majo
 
 ## 6. Elite regions and territorial World Bosses
 
-![An elite region offers outer patrols, two parallel routes through cooperative objectives and guardians, and a central territorial World Boss. Optional exploration branches remain separate from the boss route.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/diagrams/elite-region.svg)
+![An elite region offers outer patrols, two parallel routes through cooperative objectives and guardians, and a central territorial World Boss. Optional exploration branches remain separate from the boss route.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/elite-region.svg)
 
 Create level-60 areas where reaching a World Boss is part of the adventure. Outer patrols and elite camps lead to intermediate objectives, guardians and multiple routes toward a central encounter. Secrets and profession opportunities give the region additional reasons to exist.
 
@@ -189,7 +223,9 @@ Recurring event windows, contribution-based personal eligibility and objectives 
 
 Bosses may reward artifacts, materials and recipes for specialized crafting. A combat modification must consume an existing effect budget and have a reasonable alternative acquisition path. No World Boss-exclusive advantage should be necessary for a raid or Challenge Mode.
 
-## 7. Territorial conflict, city service and other world activities
+## 7. Open-world Faction Warfare: factions and city standards
+
+![Ordinary faction PvP and local opt-in city rivalry are separate relationships; city service, city flag and ordinary PvP state remain distinct.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/warfare-layers.svg)
 
 The core Warfare activity is a group assault on designated camps or small forts: defeat objective guards and a boss, validate participation, and capture the location. Ordinary questgivers and essential city services are not conquest targets.
 
@@ -199,7 +235,7 @@ The preferred bivalent prototype keeps ordinary Horde/Alliance combat and adds v
 
 [Faction Warfare →](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) · [Model comparison →](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) · [City reputation and cosmetics →](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards)
 
-Other activities include short two- or three-player adventures, class quests, puzzles, stories, professions and collections. Their rewards do not require territorial victory for PvE power. More activities should create more choices rather than a longer compulsory daily checklist.
+[Professions, exploration and small-group adventures](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#14-professions-exploration-and-small-group-adventures) have their own overview below. Their rewards do not require territorial victory for PvE power.
 
 [Read the world activities →](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World)
 
@@ -207,7 +243,7 @@ Other activities include short two- or three-player adventures, class quests, pu
 
 Hostile **NPC factions**, separate from Horde and Alliance players, periodically attack settlements. Players defend objectives, protect residents and repel a commander. A successful defense preserves the village. Defeat leaves a damaged site whose local NPCs withdraw, followed by cooperative resource gathering, construction and recruitment to restore them.
 
-![A settlement cycles from peace through an invasion warning and defense. Victory preserves it; defeat opens reconstruction and NPC restoration before peace returns.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/diagrams/settlement-cycle.svg)
+![A settlement cycles from peace through an invasion warning and defense. Victory preserves it; defeat opens reconstruction and NPC restoration before peace returns.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/settlement-cycle.svg)
 
 Reconstruction uses regional supplies and visible communal projects. NPC recruitment restores approved service roles; players cannot duplicate or control public questgivers. Essential displaced services remain accessible from a fallback camp, and NPC-assisted recovery prevents an unattended village from staying broken indefinitely.
 
@@ -217,6 +253,8 @@ Defense and recovery grant civic recognition within **Explorer prestige**, with 
 
 ## 9. Procedural expeditions: unpredictable routes, finite depth
 
+![A world portal admits 5–20 level-60 players to a committed seed with one to five generated floors and checkpoint-bound scaling.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/procedural-expedition.svg)
+
 Portals appearing in the world admit level-60 groups of **5–20 players** into cooperative, untimed expeditions. Authored rooms and corridors assemble into generated layouts; compatible enemy packs, positions and bosses vary as well. Each run commits a depth of **1–5 floors**, with further entrances discovered during play.
 
 Later floors increase challenge within a finite envelope through encounter combinations, bounded health/damage/resistance changes and selected additional abilities. This creates deeper adventures without infinitely scaling levels or a permanent equipment ladder. A finite module library provides variety, rather than a guarantee that every layout is historically unique.
@@ -225,7 +263,9 @@ Group size is committed at floor checkpoints so leaving or dying cannot downscal
 
 [Read generation, scaling and reward options →](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons)
 
-## 10. Recognition, competitive standing and Rune history
+## 10. Rankings and recognition: PvE, world, PvP, arenas and Challenge
+
+![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/recognition-domains.svg)
 
 | Identity | What it communicates |
 | --- | --- |
@@ -244,7 +284,35 @@ Adventurer/Explorer participation tiers use a provisional Wood-to-Legend ladder,
 
 [Recognition rules →](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) · [Arenas →](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas) · [Rune record →](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes)
 
-## 11. New regions and original playable identities
+## 11. Runes: finite statistics without another rank ladder
+
+![Validated activity milestones grant progress to a fixed lifetime Rune ceiling, after which history persists without overflow statistics or a new rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/rune-progression.svg)
+
+Runes provide a bounded numerical journey whose **complete lifetime allowance is fixed in advance**. New content can add objectives and equivalent acquisition routes, but it does not increase that ceiling or reset earned progress. The complete allowance belongs inside the permanent power envelope.
+
+The record shows actual earned statistics, remaining allowance and contributing activities. It does not introduce another competitive or participation rank. Group milestones recognize healing, tanking, control and objectives alongside damage.
+
+At the ceiling, activity history and appropriate existing recognition can continue, without stat overflow. Exact amounts, the permitted stat set, acquisition pace and ranked-mode treatment remain tuning decisions.
+
+[Read the Rune system →](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes)
+
+## 12. Adventurer Repertoire: permanent raid abilities, one equipped choice
+
+![Raid options remain permanently collected, but exactly one active or passive entry is equipped with explicit swap and competitive rules.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/adventurer-repertoire.svg)
+
+Historical raids can teach **permanently useful combat options**. Players collect those entries and equip exactly one active ability or passive modifier. Each difficulty teaches only its own option: a Veteran completion does not also teach Normal.
+
+Older raids intentionally remain sources of desirable build choices. Direct access to a new raid's equipment progression does not mean owning an already complete or optimized ability library. One slot bounds simultaneous options, but their interactions and practical acquisition pressure still need evaluation.
+
+Switching is outside combat under encounter and persistent-effect rules. Cooldowns, summons and delayed effects cannot be stacked or reset by cycling entries. Free switching through a brief preparation action is the recommended prototype; exact cost, duration and permitted checkpoints remain open.
+
+Ordinary external use is part of the selected direction. Competitive Challenge and Arena profiles must separately define eligible options; permanent ownership is not a normalization bypass.
+
+[Read the Repertoire rules →](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities)
+
+## 13. New regions and original playable identities
+
+![Regions, six race concepts and eighteen class families with thirteen mechanical studies pass shared setting, feasibility and balance review.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/identity-development.svg)
 
 Future updates can add lasting regions, cultures, classes and playable peoples while keeping level 60 and the same permanent power range. They do not need to deliver a new race or class every season, and older regions should keep useful stories, activities and rewards.
 
@@ -258,7 +326,21 @@ Each concept needs a unique decision loop, readable role, practical animation/pa
 
 [New Regions →](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions) · [Races →](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) · [Classes →](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes)
 
-## 12. A shared technical contract
+## 14. Professions, exploration and small-group adventures
+
+![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/world-activities.svg)
+
+Professions add reviewed sidegrades, specialized recipes, cosmetic projects and useful variety within the permanent equipment budget. Materials from group activities and the world need reasonable alternatives and monitored supply; territorial victory must not become the only practical source of necessary PvE resources.
+
+Exploration adds secrets, puzzles, class stories and permanent regional discoveries. Explorer recognition follows meaningful authored objectives, rather than repeated dialogue clicks or idle travel loops. Any proposed Legacy integration must respect the same power boundaries.
+
+Two- or three-player adventures offer investigations, defense missions and smaller encounters for groups without a full dungeon party. Their pace and rewards should complement larger cooperative activities. The proposed short-session duration is a hypothesis to test, not a universal fixed requirement.
+
+[Professions →](https://github.com/Finland6738/wow-forever-game-design/wiki/Professions) · [Exploration and small-group adventures →](https://github.com/Finland6738/wow-forever-game-design/wiki/Exploration-and-Adventures)
+
+## 15. A shared technical contract
+
+![Server-owned policies validate equipment, finite Runes, contextual scope and one repertoire entry before computing the effective loadout.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/power-validation.svg)
 
 The technical proposal uses a lasting equipment budget, explicit content scopes, separate difficulty identifiers and versioned normalization profiles. All are conceptual fields; this repository makes no claim about Blizzard's internal architecture.
 
@@ -270,7 +352,7 @@ The same contract covers fixed Rune ceilings, one-slot repertoire state, durable
 
 [Read the conceptual model and acceptance cases →](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
 
-## 13. Benefits, costs and alternatives
+## 16. Benefits, costs and alternatives
 
 | Approach | Main benefit | Main cost or limitation |
 | --- | --- | --- |
@@ -284,7 +366,7 @@ Inventory pressure needs a dedicated bonus collection or archive, clear presets 
 
 The additions introduce further costs: village consequences can disrupt other players, procedural generation needs authored modules and extensive validation, participation ranks can encourage farming or social exclusion, and new classes/races create long-term art and balance commitments. These risks belong in pilot decisions rather than being hidden behind the word “horizontal.”
 
-## 14. Build evidence before expanding the system
+## 17. Build evidence before expanding the system
 
 Start by defining the permanent budget and measuring effective power. Then test a small Heroic selection, one update-wide raid group with independent difficulties, and selected normalized Challenge dungeons. Elite regions and territorial PvP follow as separate pilots.
 
@@ -305,7 +387,7 @@ Use [GitHub Discussions](https://github.com/Finland6738/wow-forever-game-design/
 Three useful starting questions:
 
 1. Would local raid progression feel rewarding if the permanent equipment baseline stayed stable?
-2. What would make older raids worth revisiting without making them prerequisites?
+2. What would make historical ability collection rewarding and access to those raid groups sustainable?
 3. Which optional activities would keep you playing at 60 without regular item-level increases?
 
 The repository holds the detailed proposal. A short forum introduction can link here once the wording is ready; the [current forum draft](https://github.com/Finland6738/wow-forever-game-design/wiki/Forum-Summary) has not been posted.
@@ -323,6 +405,6 @@ World of Warcraft and related names belong to their respective owners. See [asse
 <details>
 <summary>Source and editing</summary>
 
-> Source: [README.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/README.md)
+> Source: [README.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/README.md)
 
 </details>

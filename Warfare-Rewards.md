@@ -70,6 +70,6 @@ Measure switch frequency, loss aversion, time to regain variants, service popula
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/warfare-rewards.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/warfare-rewards.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/warfare-rewards.md)
+> Source: [docs/activities/warfare-rewards.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/warfare-rewards.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/warfare-rewards.md)
 
 </details>

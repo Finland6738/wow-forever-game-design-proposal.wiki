@@ -14,6 +14,8 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World) · [Rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)
 
+![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/world-activities.svg)
+
 ## Purpose
 
 Professions support lasting equipment alternatives, recipe specializations, cosmetic projects, utility items and a living player economy. New content should expand useful choices without issuing a stronger permanent equipment tier every update.
@@ -45,6 +47,6 @@ Progression must not reward producing and destroying trivial items solely to inf
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/professions.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/professions.md)
+> Source: [docs/activities/professions.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/professions.md)
 
 </details>
