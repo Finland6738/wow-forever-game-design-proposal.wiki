@@ -27,7 +27,7 @@ The appeal is a visible shared consequence: players preserve a place they know, 
 
 ## Event lifecycle
 
-![A hostile NPC invasion moves from warning to defense. Victory preserves the settlement; defeat opens resource gathering, rebuilding and NPC restoration. Both paths return to a functioning village.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/assets/diagrams/settlement-cycle.svg)
+![A hostile NPC invasion moves from warning to defense. Victory preserves the settlement; defeat opens resource gathering, rebuilding and NPC restoration. Both paths return to a functioning village.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/diagrams/settlement-cycle.svg)
 
 | State | Player activity | Settlement behavior |
 | --- | --- | --- |
@@ -97,6 +97,6 @@ Expand only if players value the visible consequences without feeling forced to 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/06-invasions-and-reconstruction.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/06-invasions-and-reconstruction.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/06-invasions-and-reconstruction.md)
+> Source: [docs/06-invasions-and-reconstruction.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/06-invasions-and-reconstruction.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/06-invasions-and-reconstruction.md)
 
 </details>

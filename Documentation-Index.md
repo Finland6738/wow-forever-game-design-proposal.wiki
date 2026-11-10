@@ -16,7 +16,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [GitHub Wiki](https://github.com/Finland6738/wow-forever-game-design/wiki)
 
-Choose the activity or character topic you are looking for. Detailed rules live on dedicated pages, while shared implementation and editorial material is grouped under Project Reference.
+Choose an activity or character topic. Pages distinguish selected directions, recommended prototypes and open tuning.
 
 ## PvE — Raids and Dungeons
 
@@ -44,15 +44,20 @@ Choose the activity or character topic you are looking for. Detailed rules live 
 | Topic | What you will find |
 | --- | --- |
 | [PvP Overview](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP) | Find PvP topics and their shared participation and reward boundaries. |
+| [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas) | The arena competition domain, with format and competitive policies still to define. |
 | [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP) | Regional objectives, consent, temporary benefits and faction imbalance. |
-| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Territorial cooperation, current faction objectives and campaign questions under review. |
+| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Guard-and-boss capture with ordinary faction conflict and voluntary local city rivalry. |
+| [Warfare Models and Rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) | Compare faction, city and bivalent designs; targeting, ownership and prototype edge cases. |
+| [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) | Permanent base objects, live city treatments, allegiance changes and reputation penalties. |
 
 ## Character and Progression
 
 | Topic | What you will find |
 | --- | --- |
-| [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) | Permanent preparation, contextual power and non-statistical recognition. |
-| [Adventurer, Explorer and Honor](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | Rank ladders, role-aware credit, scoring prototypes and prestige rewards. |
+| [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) | Equipment, fixed Rune growth, scoped raid bonuses and the permanent ability repertoire. |
+| [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) | Finite permanent stat progression, a fixed lifetime ceiling and history without a new rank. |
+| [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) | Permanently useful historical raid options, one equipped entry and distinct Normal/Veteran unlocks. |
+| [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | Adventurer, Explorer, Honor, Gladiator, Challenger and city-service boundaries. |
 | [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Six playable-people concepts, cultures, anatomy and racial-power rules. |
 | [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | Eighteen class families, thirteen mechanical studies, roles and design gates. |
 | [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition) | Reward matrix, ownership, lockouts, alternatives and economic faucets. |
@@ -67,7 +72,7 @@ Choose the activity or character topic you are looking for. Detailed rules live 
 | [Glossary and Decisions](https://github.com/Finland6738/wow-forever-game-design/wiki/Glossary-And-Decisions) | Terms, selected boundaries, prototypes and open questions. |
 | [Technical Framework](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework) | Conceptual data, validation, transitions and acceptance cases. |
 | [Roadmap and Evaluation](https://github.com/Finland6738/wow-forever-game-design/wiki/Roadmap-And-Evaluation) | Pilot scope, dependencies, measurements and unresolved tuning. |
-| [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) | Unadopted proposals for Rune statistics, Masteries, selectable abilities and province warfare. |
+| [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) | Selected report directions, revised acquisition promises and remaining prototype questions. |
 | [Contributing](https://github.com/Finland6738/wow-forever-game-design/wiki/Contributing) | How to propose and review a change. |
 | [Change History](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History) | Recorded design and documentation changes. |
 | [Sources and Boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/References) | Verified context and the distinction between facts and suggestions. |
@@ -77,13 +82,13 @@ Choose the activity or character topic you are looking for. Detailed rules live 
 
 ## Design Status
 
-Current selected rules remain in force. Incoming reports are reviewed separately; Rune statistics, Masteries, globally usable Adventurer abilities and a province-level campaign are not adopted merely by appearing in that review.
+Fixed-ceiling Runes, the globally useful one-slot repertoire and separate ability acquisition for each raid difficulty are selected directions. The preferred Warfare prototype combines ordinary faction combat and local opt-in city rivalry. Base city-reward objects remain owned; live city variants and a departure reputation penalty are the selected conditional reward direction. Exact amounts, support/capture transitions and competitive profiles remain open.
 
-Changes merged into `main` automatically update the wiki. Its Home and sidebar use the same topic categories defined in the navigation map.
+Changes merged into `main` automatically update the wiki, including its topic categories.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/README.md)
+> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/README.md)
 
 </details>

@@ -97,6 +97,11 @@ Browse by subject, then jump directly to a section.
 - [Shared PvP boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP#shared-pvp-boundaries)
 - [Reward and balance references](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP#reward-and-balance-references)
 
+### [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas)
+
+- [Identity and scope](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas#identity-and-scope)
+- [Competitive boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas#competitive-boundaries)
+
 ### [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP)
 
 - [Regional faction objectives](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP#regional-faction-objectives)
@@ -104,21 +109,68 @@ Browse by subject, then jump directly to a section.
 
 ### [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare)
 
-- [What belongs to this topic](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#what-belongs-to-this-topic)
-- [Current territorial proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#current-territorial-proposal)
-- [Keep NPC invasions distinct](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#keep-npc-invasions-distinct)
-- [Campaign expansion under review](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#campaign-expansion-under-review)
+- [Preferred prototype: ordinary factions with voluntary city rivalry](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#preferred-prototype-ordinary-factions-with-voluntary-city-rivalry)
+- [Capture camps and small forts](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#capture-camps-and-small-forts)
+- [City-service reputation and rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#city-service-reputation-and-rewards)
+- [Warfare flag and ordinary PvP are separate](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#warfare-flag-and-ordinary-pvp-are-separate)
+- [Changing standards and leaving combat](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#changing-standards-and-leaving-combat)
+- [Population, cooperation and farming](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#population-cooperation-and-farming)
+- [Relationship to the earlier report](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare#relationship-to-the-earlier-report)
+
+### [Warfare Models and Rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models)
+
+- [The recommendation](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#the-recommendation)
+- [What the Vanilla reference establishes](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#what-the-vanilla-reference-establishes)
+- [Comparison](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#comparison)
+- [Why the voluntary flag changes the assessment](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#why-the-voluntary-flag-changes-the-assessment)
+- [Resolve relations per pair](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#resolve-relations-per-pair)
+- [A single territorial record with two levels](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#a-single-territorial-record-with-two-levels)
+- [Three independent states](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#three-independent-states)
+- [Cases that must work before expanding](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#cases-that-must-work-before-expanding)
+- [Pilot and decision gate](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#pilot-and-decision-gate)
+
+### [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards)
+
+- [Selected direction, conditional on city service](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards#selected-direction-conditional-on-city-service)
+- [Base ownership and live eligibility](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards#base-ownership-and-live-eligibility)
+- [Switching service is not toggling combat](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards#switching-service-is-not-toggling-combat)
+- [A percentage loss does not guarantee a reset below rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards#a-percentage-loss-does-not-guarantee-a-reset-below-rewards)
+- [Why use a commitment cost carefully?](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards#why-use-a-commitment-cost-carefully)
+- [Art and gameplay boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards#art-and-gameplay-boundaries)
+- [Evaluation](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards#evaluation)
 
 ## Character and Progression
 
 ### [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression)
 
-- [Three complementary layers](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression#three-complementary-layers)
+- [Complementary progression channels](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression#complementary-progression-channels)
 - [Starting and returning](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression#starting-and-returning)
 - [Effective power includes effects](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression#effective-power-includes-effects)
-- [New progression ideas remain under review](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression#new-progression-ideas-remain-under-review)
+- [Selected directions and remaining decisions](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression#selected-directions-and-remaining-decisions)
 
-### [Adventurer, Explorer and Honor](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks)
+### [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes)
+
+- [Selected direction](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#selected-direction)
+- [A finite journey, then a permanent record](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#a-finite-journey-then-a-permanent-record)
+- [Earning progress](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#earning-progress)
+- [Budget and raid preparation](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#budget-and-raid-preparation)
+- [History without another prestige ladder](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#history-without-another-prestige-ladder)
+- [Competitive activities](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#competitive-activities)
+- [Technical and abuse controls](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#technical-and-abuse-controls)
+- [Evaluation](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes#evaluation)
+
+### [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities)
+
+- [Selected direction](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#selected-direction)
+- [The revised access promise](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#the-revised-access-promise)
+- [Working acquisition model](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#working-acquisition-model)
+- [One equipped option](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#one-equipped-option)
+- [Switching outside combat](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#switching-outside-combat)
+- [Global use and competitive profiles](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#global-use-and-competitive-profiles)
+- [Relationship with Masteries and prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#relationship-with-masteries-and-prestige)
+- [Sustaining old raids](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#sustaining-old-raids)
+
+### [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks)
 
 - [Recognition without another power system](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#recognition-without-another-power-system)
 - [Adventurer: a simple starting score](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#adventurer-a-simple-starting-score)
@@ -160,19 +212,19 @@ Browse by subject, then jump directly to a section.
 - [A world built around playing together](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#a-world-built-around-playing-together)
 - [Find a topic](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#find-a-topic)
 - [1. Why a permanent level cap needs a permanent power policy](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#1-why-a-permanent-level-cap-needs-a-permanent-power-policy)
-- [2. Three layers of progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#2-three-layers-of-progression)
+- [2. Progression channels with different purposes](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#2-progression-channels-with-different-purposes)
 - [3. Raids: a new challenge without a new permanent gear ladder](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#3-raids-a-new-challenge-without-a-new-permanent-gear-ladder)
   - [Permanent items, contextual bonuses](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#permanent-items-contextual-bonuses)
   - [Shared across the raids of one update](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#shared-across-the-raids-of-one-update)
-  - [Normal and Veteran are independent](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#normal-and-veteran-are-independent)
+  - [Normal and Veteran equipment tracks are independent](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#normal-and-veteran-equipment-tracks-are-independent)
   - [What happens when Update B arrives?](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#what-happens-when-update-b-arrives)
 - [4. Heroic dungeons: make the leveling catalog matter at 60](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#4-heroic-dungeons-make-the-leveling-catalog-matter-at-60)
 - [5. Challenge Modes: practice freely, compete on execution](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#5-challenge-modes-practice-freely-compete-on-execution)
 - [6. Elite regions and territorial World Bosses](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#6-elite-regions-and-territorial-world-bosses)
-- [7. Territorial PvP and other ways to live in Azeroth](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#7-territorial-pvp-and-other-ways-to-live-in-azeroth)
+- [7. Territorial conflict, city service and other world activities](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#7-territorial-conflict-city-service-and-other-world-activities)
 - [8. NPC invasions: defend a village or help rebuild it](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#8-npc-invasions-defend-a-village-or-help-rebuild-it)
 - [9. Procedural expeditions: unpredictable routes, finite depth](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#9-procedural-expeditions-unpredictable-routes-finite-depth)
-- [10. Prestige without statistics: Adventurer, Explorer and Honor](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#10-prestige-without-statistics-adventurer-explorer-and-honor)
+- [10. Recognition, competitive standing and Rune history](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#10-recognition-competitive-standing-and-rune-history)
 - [11. New regions and original playable identities](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#11-new-regions-and-original-playable-identities)
 - [12. A shared technical contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#12-a-shared-technical-contract)
 - [13. Benefits, costs and alternatives](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal#13-benefits-costs-and-alternatives)
@@ -204,6 +256,8 @@ Browse by subject, then jump directly to a section.
 - [Will an old raid remain useful forever?](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq#will-an-old-raid-remain-useful-forever)
 - [Are participation ranks a skill rating?](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq#are-participation-ranks-a-skill-rating)
 - [Can several ranks or bonuses combine into more permanent power?](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq#can-several-ranks-or-bonuses-combine-into-more-permanent-power)
+- [Do Runes add another rank to maintain?](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq#do-runes-add-another-rank-to-maintain)
+- [Can I switch a raid ability between encounters?](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq#can-i-switch-a-raid-ability-between-encounters)
 - [Are all concept names and numerical values final?](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq#are-all-concept-names-and-numerical-values-final)
 - [Where should a correction be made?](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq#where-should-a-correction-be-made)
 
@@ -226,6 +280,8 @@ Browse by subject, then jump directly to a section.
 - [Settlement state and reconstruction](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#settlement-state-and-reconstruction)
 - [Procedural generation and floor snapshots](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#procedural-generation-and-floor-snapshots)
 - [Prestige provenance and eligibility](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#prestige-provenance-and-eligibility)
+- [Fixed Rune allowances and permanent ability state](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#fixed-rune-allowances-and-permanent-ability-state)
+- [City Warfare and ordinary combat permissions](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#city-warfare-and-ordinary-combat-permissions)
 - [Acceptance matrix](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#acceptance-matrix)
 - [Operational questions](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#operational-questions)
 
@@ -239,12 +295,13 @@ Browse by subject, then jump directly to a section.
 
 ### [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review)
 
-- [Overall assessment](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#overall-assessment)
-- [Compatibility matrix](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#compatibility-matrix)
-- [Rune statistics and the permanent ceiling](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#rune-statistics-and-the-permanent-ceiling)
-- [A larger ability library is not automatically power-neutral](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#a-larger-ability-library-is-not-automatically-power-neutral)
-- [Territorial campaign risks](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#territorial-campaign-risks)
-- [Decisions requested](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#decisions-requested)
+- [Selected directions](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#selected-directions)
+- [The revised progression contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#the-revised-progression-contract)
+- [What the report's seasonal Rune proposal does not establish](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#what-the-reports-seasonal-rune-proposal-does-not-establish)
+- [Why one ability slot still needs balance work](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#why-one-ability-slot-still-needs-balance-work)
+- [Warfare assessment after the flag clarification](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#warfare-assessment-after-the-flag-clarification)
+- [City commitment and cosmetic ownership](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#city-commitment-and-cosmetic-ownership)
+- [Remaining work](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review#remaining-work)
 
 ### [Topic Directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
 
@@ -264,6 +321,7 @@ Browse by subject, then jump directly to a section.
 
 ### [Change History](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History)
 
+- [0.5 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History#05--2026-11-10)
 - [0.4 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History#04--2026-11-10)
 - [0.3 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History#03--2026-11-10)
 - [0.2 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History#02--2026-11-10)

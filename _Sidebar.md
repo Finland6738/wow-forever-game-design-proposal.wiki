@@ -23,13 +23,18 @@
 **PvP and Faction Warfare**
 
 - [PvP Overview](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP)
+- [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas)
 - [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP)
 - [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare)
+- [Warfare Models and Rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models)
+- [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards)
 
 **Character and Progression**
 
 - [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression)
-- [Adventurer, Explorer and Honor](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks)
+- [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes)
+- [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities)
+- [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks)
 - [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races)
 - [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes)
 - [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)

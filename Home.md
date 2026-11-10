@@ -34,15 +34,20 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | Topic | What you will find |
 | --- | --- |
 | [PvP Overview](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP) | Find PvP topics and their shared participation and reward boundaries. |
+| [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas) | The arena competition domain, with format and competitive policies still to define. |
 | [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP) | Regional objectives, consent, temporary benefits and faction imbalance. |
-| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Territorial cooperation, current faction objectives and campaign questions under review. |
+| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Guard-and-boss capture with ordinary faction conflict and voluntary local city rivalry. |
+| [Warfare Models and Rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) | Compare faction, city and bivalent designs; targeting, ownership and prototype edge cases. |
+| [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) | Permanent base objects, live city treatments, allegiance changes and reputation penalties. |
 
 ## Character and Progression
 
 | Topic | What you will find |
 | --- | --- |
-| [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) | Permanent preparation, contextual power and non-statistical recognition. |
-| [Adventurer, Explorer and Honor](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | Rank ladders, role-aware credit, scoring prototypes and prestige rewards. |
+| [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Equipment-and-Progression) | Equipment, fixed Rune growth, scoped raid bonuses and the permanent ability repertoire. |
+| [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) | Finite permanent stat progression, a fixed lifetime ceiling and history without a new rank. |
+| [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) | Permanently useful historical raid options, one equipped entry and distinct Normal/Veteran unlocks. |
+| [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | Adventurer, Explorer, Honor, Gladiator, Challenger and city-service boundaries. |
 | [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Six playable-people concepts, cultures, anatomy and racial-power rules. |
 | [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | Eighteen class families, thirteen mechanical studies, roles and design gates. |
 | [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition) | Reward matrix, ownership, lockouts, alternatives and economic faucets. |
@@ -60,7 +65,7 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | [Glossary and Decisions](https://github.com/Finland6738/wow-forever-game-design/wiki/Glossary-And-Decisions) | Terms, selected boundaries, prototypes and open questions. |
 | [Technical Framework](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework) | Conceptual data, validation, transitions and acceptance cases. |
 | [Roadmap and Evaluation](https://github.com/Finland6738/wow-forever-game-design/wiki/Roadmap-And-Evaluation) | Pilot scope, dependencies, measurements and unresolved tuning. |
-| [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) | Unadopted proposals for Rune statistics, Masteries, selectable abilities and province warfare. |
+| [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) | Selected report directions, revised acquisition promises and remaining prototype questions. |
 | [Topic Directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) | The repository's subject-based documentation index. |
 | [Contributing](https://github.com/Finland6738/wow-forever-game-design/wiki/Contributing) | How to propose and review a change. |
 | [Change History](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History) | Recorded design and documentation changes. |

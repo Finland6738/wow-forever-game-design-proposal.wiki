@@ -18,7 +18,10 @@
 | Topic | Scope |
 | --- | --- |
 | [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP) | Regional objectives, ruleset expectations, consent, temporary benefits and faction imbalance |
-| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Faction coordination, territorial control and the boundary between current objectives and campaign ideas under review |
+| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Camp captures, ordinary faction conflict and voluntary city rivalry |
+| [Warfare model comparison](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) | Pros, costs and the recommended bivalent architecture |
+| [City reputation and cosmetics](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) | Permanent base objects, conditional city variants and the departure penalty |
+| [Arenas](https://github.com/Finland6738/wow-forever-game-design/wiki/Arenas) | The separate Gladiator competitive domain and its open rules |
 | [Honor and prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | The separate PvP recognition identity and its relationship with Adventurer/Explorer |
 
 ## Shared PvP boundaries
@@ -29,6 +32,8 @@ Participation follows the relevant ruleset. Where consent is required, the event
 
 PvP Honor remains separate from PvE kills and settlement defense. Hostile [NPC invasions](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) are cooperative PvE events; they do not themselves activate a new PvP participation state.
 
+City service, its combat flag and ordinary PvP eligibility are separate states. A city flag adds allied-city hostility only locally and when both participants opted in; it does not remove ordinary legal opposing-faction combat. Turning the city flag off is distinct from changing allegiance and its reputation penalty.
+
 ## Reward and balance references
 
 Use the [reward matrix](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition#reward-matrix) for cross-activity boundaries and the [technical framework](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework) for effect validation. New class/racial utility must be evaluated in PvP as well as PvE; damage alone does not measure the value of control or mobility.
@@ -36,6 +41,6 @@ Use the [reward matrix](https://github.com/Finland6738/wow-forever-game-design/w
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/pvp.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/activities/pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/pvp.md)
+> Source: [docs/activities/pvp.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/pvp.md)
 
 </details>

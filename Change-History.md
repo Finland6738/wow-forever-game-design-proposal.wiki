@@ -3,6 +3,7 @@
 <details>
 <summary>On this page</summary>
 
+- [0.5 — 2026-11-10](#05--2026-11-10)
 - [0.4 — 2026-11-10](#04--2026-11-10)
 - [0.3 — 2026-11-10](#03--2026-11-10)
 - [0.2 — 2026-11-10](#02--2026-11-10)
@@ -11,6 +12,16 @@
 </details>
 
 # Change history
+
+## 0.5 — 2026-11-10
+
+- Selected fixed-lifetime Rune statistics with activity history and no additional Rune rank.
+- Added the permanent one-slot Adventurer Repertoire as a useful historical raid reward; clarified that direct equipment access does not promise a complete optimized ability library.
+- Selected separate Normal/Veteran ability acquisition: each clear teaches only its own option.
+- Distinguished participation recognition, Arena Gladiator standing, Challenge Challenger standings, city service and Rune history.
+- Developed a preferred bivalent Warfare prototype: ordinary major-faction combat plus NPC-enabled local city rivalry, with both rival city flags required.
+- Recorded the conditional city reward direction: permanent base objects, service-qualified city treatments and reputation loss when changing city; numerical penalty and final capture/support details remain open.
+- Added comparison, reward-policy, Rune, ability and Arena pages and reconciled shared rules, FAQ, technical acceptance cases and navigation.
 
 ## 0.4 — 2026-11-10
 
@@ -48,6 +59,6 @@ This version describes a design proposal. It does not ship gameplay systems or r
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
+> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
 
 </details>

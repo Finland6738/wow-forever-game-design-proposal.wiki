@@ -31,6 +31,8 @@ The design is a normalized dungeon run measured against clear time targets. Clas
 
 There are no infinitely scaling levels, rotating affixes, key depletion or weekly raid-equivalent equipment rewards. Adding another difficulty treadmill would contradict the purpose of this activity.
 
+**Challenger** identifies this activity's performance domain: validated completion times and rankings, not an extra kill-score progression. Medal thresholds and any title/standing criteria need their own published rules. It is distinct from Adventurer participation and arena Gladiator standing.
+
 ## Normalize effective power, not just item level
 
 For the competitive pilot, provide accessible approved equipment templates with role-appropriate stat distributions and bounded effect choices. Owned items can map to those same profiles, but an old raid item must not unlock a stronger Challenge option unavailable to a new competitor.
@@ -38,6 +40,8 @@ For the competitive pilot, provide accessible approved equipment templates with 
 This sacrifices some unrestricted equipment experimentation in exchange for a more credible competition environment. Preserve choices in stat profiles, talents and approved effects where balance permits. Templates do not make classes identical, and class diversity still requires monitoring.
 
 Specify weapon damage, armor, primary/secondary stats, caps, procs, set effects, enchants, consumables, profession benefits and pets. Disable all contextual raid bonuses and external territorial buffs. Either normalize relevant permanent unlocks to the profile or make their equivalent available within the mode.
+
+The fixed [Rune allowance](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) and permanent [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) must be covered explicitly. Their ordinary-gameplay ownership does not automatically enable them outside the approved competitive profile. Repertoire integration is still under review; no new earned option may silently bypass normalization.
 
 If a previously unknown effect appears, use an approved replacement or prevent a ranked start with a clear explanation. Do not silently leave an unreviewed item at full power.
 
@@ -72,6 +76,6 @@ Measure medal completion, composition diversity, ranked abandonment, restart fri
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/challenge-dungeons.md)
+> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/challenge-dungeons.md)
 
 </details>

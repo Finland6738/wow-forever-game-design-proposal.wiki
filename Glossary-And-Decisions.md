@@ -40,6 +40,13 @@
 | Honor | The separate PvP recognition identity, not redefined by this proposal |
 | Prestige | Recognition and collections earned under stated rules, without permanent combat power |
 | Mastery | Demonstrated execution or accomplishment, distinct from an accumulated activity total |
+| Rune allowance | The fixed lifetime numerical budget earned through reviewed activity; no seasonal increases |
+| Rune record | A history and stat-progress display, not a new prestige or competitive rank |
+| Adventurer Repertoire | Permanently learned raid options, with one active or passive entry equipped at a time |
+| Gladiator | The separate arena-competition recognition domain; detailed format remains open |
+| Challenger | The timed Challenge Dungeon performance domain, distinct from participation tiers |
+| City standard | One active Warfare allegiance inside the character's existing major faction |
+| City service | Warfare-specific reputation and cosmetic recognition; separate from ordinary reputation and combat ratings |
 | Claim ledger | Authoritative records preventing duplicate rewards for the same entitlement |
 | Idempotent operation | Repeating a request returns the intended result without repeating its side effects |
 | Source of truth | Repository Markdown from which the published wiki is generated |
@@ -55,7 +62,7 @@
 | D01 | Keep level 60 and avoid automatic permanent-budget increases with new content | Commitment | [Progression contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#design-contract) |
 | D02 | Permanent items remain usable; additional raid effects have explicit scopes | Commitment | [Raid item model](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#a-worked-example) |
 | D03 | Approved sibling raids share one update/difficulty track with independent entry paths | Commitment | [Shared scope](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#update-wide-scope-without-a-mandatory-sibling-raid) |
-| D04 | Normal and Veteran do not exchange required power or acquisition currency | Commitment | [Difficulties](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#independent-normal-and-veteran-paths) |
+| D04 | Normal and Veteran contextual equipment/currency stay separate; each teaches only its own global repertoire ability | Commitment, clarified in v0.5 | [Difficulties](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#independent-normal-and-veteran-paths) |
 | D05 | Challenge attempts are keyless, normalized and freely repeatable | Commitment | [Challenge rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons#challenge-mode-rules) |
 | D06 | World rewards cannot become exclusive raid prerequisites | Commitment | [Crafting boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/World-Bosses#world-boss-artifacts-and-crafting) |
 | D07 | Settlement loss opens communal recovery with essential-service continuity | Commitment | [Recovery](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions#reconstruction-and-service-continuity) |
@@ -66,14 +73,20 @@
 | D12 | Cooperative play anchors meaningful endgame achievement; prestige remains earned | Commitment | [Social design](https://github.com/Finland6738/wow-forever-game-design/wiki/Social-Design-And-Earned-Prestige) |
 | D13 | Loot cadence, shared allowances, rates, caps and economic tuning require pilots | Open | [Reward policies](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition) |
 | D14 | Exact rank thresholds, repeat windows and public presentation require evaluation | Open | [Prestige evaluation](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#evaluation-and-unresolved-choices) |
-| D15 | Class/race working names are exploratory and do not define a release roster | Prototype | [Concept catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions) |
+| D15 | Class/race working names are exploratory and do not define a release roster | Prototype | [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) · [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) |
 | D16 | Repository edits automatically publish the wiki after validation | Commitment | [Wiki maintenance](https://github.com/Finland6738/wow-forever-game-design/wiki/Wiki-Maintenance) |
+| D17 | Runes can grant finite statistics within a fixed lifetime envelope, without another rank ladder | Selected direction | [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) |
+| D18 | A desired historical raid ability may remain source-exclusive and useful outside its raid; one repertoire option is equipped | Selected direction, revises earlier blanket equivalence | [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) |
+| D19 | Veteran does not automatically teach the Normal ability | Commitment | [Ability acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities#working-acquisition-model) |
+| D20 | City rivalry allows allied-major-faction opponents only in Warfare areas with both city flags active; ordinary PvP remains separate | Selected constraint of the preferred bivalent prototype | [Warfare models](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) |
+| D21 | With city service retained, base cosmetics stay owned, city variants need eligible service and switching city loses reputation | Selected direction; amount/thresholds open | [City rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) |
+| D22 | Toggling city combat and changing the city served are distinct operations | Recommended separation for the prototype | [Warfare states](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#three-independent-states) |
 
 Keep IDs stable when clarifying a decision. A substantial reversal should explain the affected player experience, trade-off and evidence, with a change-history entry. Unsettled numbers must not quietly become fixed rules merely because a wiki page describes them.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/13-glossary-and-decisions.md)
+> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/13-glossary-and-decisions.md)
 
 </details>

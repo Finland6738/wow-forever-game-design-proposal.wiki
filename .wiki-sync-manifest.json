@@ -1,7 +1,9 @@
 {
   "version": 1,
-  "source_commit": "4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9",
+  "source_commit": "a4b4adf2bd407d65a82dd19c735474b82cdbb721",
   "pages": [
+    "Adventurer-Abilities.md",
+    "Arenas.md",
     "Asset-Notes.md",
     "Challenge-Dungeons.md",
     "Change-History.md",
@@ -32,9 +34,12 @@
     "Reports-Under-Review.md",
     "Rewards-and-Acquisition.md",
     "Roadmap-And-Evaluation.md",
+    "Runes.md",
     "Social-Design-And-Earned-Prestige.md",
     "Technical-Framework.md",
     "Topic-Index.md",
+    "Warfare-Models.md",
+    "Warfare-Rewards.md",
     "Wiki-Maintenance.md",
     "World-Bosses.md",
     "_Footer.md",

@@ -3,10 +3,13 @@
 <details>
 <summary>On this page</summary>
 
-- [What belongs to this topic](#what-belongs-to-this-topic)
-- [Current territorial proposal](#current-territorial-proposal)
-- [Keep NPC invasions distinct](#keep-npc-invasions-distinct)
-- [Campaign expansion under review](#campaign-expansion-under-review)
+- [Preferred prototype: ordinary factions with voluntary city rivalry](#preferred-prototype-ordinary-factions-with-voluntary-city-rivalry)
+- [Capture camps and small forts](#capture-camps-and-small-forts)
+- [City-service reputation and rewards](#city-service-reputation-and-rewards)
+- [Warfare flag and ordinary PvP are separate](#warfare-flag-and-ordinary-pvp-are-separate)
+- [Changing standards and leaving combat](#changing-standards-and-leaving-combat)
+- [Population, cooperation and farming](#population-cooperation-and-farming)
+- [Relationship to the earlier report](#relationship-to-the-earlier-report)
 
 </details>
 
@@ -14,37 +17,85 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP) · [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP)
 
-## What belongs to this topic
+## Preferred prototype: ordinary factions with voluntary city rivalry
 
-Faction Warfare covers the collective side of territorial conflict: players coordinate to capture, defend or support regional faction objectives. [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP) covers the individual event rules, consent and combat setting. The two pages describe related parts of one design, rather than separate stacking reward tracks.
+The recommended model is bivalent: ordinary Horde/Alliance combat remains the foundation, and an NPC-enabled city flag adds voluntary rivalry only inside Warfare areas. The system resolves each pair of characters; it does not globally switch modes when someone changes their flag. See the [full comparison and prototype](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models).
 
-## Current territorial proposal
+Players pledge service to an eligible **city or community within their existing major faction**. A Horde character can choose an eligible Horde standard regardless of race, and an Alliance character can choose an eligible Alliance standard. Cross-faction enrollment is not part of this direction.
 
-The current concept uses regional outposts, military positions, supply routes and contested resources. Temporary control provides local services, reputation opportunities, gathering alternatives or activity-scoped tactical benefits. The suggested 30–60-minute benefit window remains a tuning hypothesis.
+An NPC in the city manages enrollment and the active standard. Illustrative requested choices include Orgrimmar, Thunder Bluff, Undercity, Sen'jin Village and an eligible Skyborne community. The final sponsor registry, including Alliance choices, needs setting review; no unverified city name or complete roster is assumed.
 
-Coordination should matter across several objectives, with useful tasks for smaller groups as well as organized guilds. Temporary control and recurring contests are intended to reduce permanent domination; they do not prove that population imbalance is solved.
+City service changes whose banner a player advances in Warfare. It does not change their race, class or ordinary Horde/Alliance membership.
 
-| Concern | Current boundary |
+## Capture camps and small forts
+
+The core activity is a group assault on a designated Warfare camp or small fort. Participants defeat its objective guards and boss, then the server resolves a valid capture. The bivalent proposal distinguishes major-faction ownership and city stewardship, rather than assigning two contradictory owners. This favors a compact regional encounter rather than requiring the report's entire province/supply infrastructure.
+
+| Stage | Intended behavior | Open detail |
+| --- | --- | --- |
+| Enrollment | Select an eligible city through an NPC | Switching commitment and cooldown policy |
+| Assault | Defeat the camp's designated guards and boss | Encounter tuning, population range and contested credit |
+| Validation | Check the objective set, participation and eligible standard | Mixed-standard parties and simultaneous claims |
+| Capture | Resolve the declared major-faction capture or city-stewardship change | Control duration, mixed participation, recurring windows and atomic claim rules |
+| Recognition | Grant valid participants city-service reputation | Rates, diminishing returns and reward thresholds |
+
+Only designated objective NPCs belong to this capture mechanism. Ordinary city guards, questgivers, vendors and essential travel services do not become destroyable capture targets. [NPC invasion recovery](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) remains a separate system.
+
+Guard and boss completion must be authoritative and tied to one capture occurrence. A final hit alone must not decide every participant's reward or allow a banner switch at the last second to steal the capture. The exact winning-claim policy remains to be specified.
+
+## City-service reputation and rewards
+
+Warfare uses its own city-service reputation and rank presentation, separate from ordinary reputation levels, PvP Honor, arena standing and Adventurer/Explorer participation. It records service to a selected standard rather than a universal skill rating.
+
+| Reward | Intended expression | Boundary |
+| --- | --- | --- |
+| Standard or banner | A city-themed banner appearance, including an eligible off-hand treatment | Cosmetic presentation must not create additional weapon stats or misrepresent the active combat flag |
+| Cloak | City insignia and visual identity | No stronger armor or hidden proc |
+| Mount | A distinct themed mount or treatment for each eligible sponsor | No increased combat capability or exclusive travel advantage |
+| Service recognition | City-themed titles or collection milestones | No raid buff, Rune-cap increase or required PvE material |
+
+The selected reward direction, conditional on retaining city service, keeps base objects permanently owned while city crests/variants require eligible current service. Changing city loses some reputation with the departed city; the amount and thresholds remain open. The [reward policy](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) separates ownership, live appearance eligibility and reputation loss.
+
+## Warfare flag and ordinary PvP are separate
+
+The Warfare flag declares an active city standard and eligibility for that combat relationship. It is **not the same flag as ordinary PvP**. The city-enrollment and flag concepts apply across rulesets, while ordinary world-PvP rules remain a separate source of combat legality.
+
+| Situation | Current interpretation |
 | --- | --- |
-| Territory becomes a raid prerequisite | No required PvE combat advantage or exclusive essential material |
-| One faction owns everything indefinitely | Recurring objectives, temporary control and evaluated underrepresented-faction support |
-| High-level conflict blocks leveling | Avoid essential routes and low-level quest services |
-| A guild monopolizes every reward | Recognize meaningful participation, not only ownership or the final blow |
-| Several faction rewards stack into permanent power | Use the common permanent budget and activity-specific effect rules |
+| Two different city standards, both Warfare-flagged | Can be city rivals, including within the same major faction, only inside the Warfare area |
+| Same active city standard | The Warfare channel does not make them enemies |
+| A player lacks the Warfare flag | They do not become a Warfare target merely by choosing a city or approaching a camp |
+| Ordinary opposing-faction PvP is already legal on the ruleset | A Warfare flag does not grant immunity or remove that ordinary combat relationship |
+| A Normal-ruleset player has only a Warfare flag | Do not automatically treat them as universally ordinary-PvP-flagged; apply the explicit Warfare relation |
+| A PvP-ruleset player is outside ordinary PvP protection | Opposing-faction combat remains possible under those rules, even when one participant has no Warfare pledge |
 
-## Keep NPC invasions distinct
+Ordinary faction hostility and voluntary city Warfare must be evaluated explicitly. No statement here promises that opting out of Warfare makes a character safe from ordinary combat on a PvP ruleset.
 
-[NPC invasions and reconstruction](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) concern hostile NPC factions attacking settlements. Defenders cooperate against NPCs and may rebuild the village afterward. Those events are not territorial battles between player factions and do not feed PvP Honor automatically.
+Same-major-faction rivalry is restricted to Warfare areas with both city flags active. One city-neutral ally is not a city target. Support/healing participation and the detailed capture state still require explicit rules; the [prototype](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#resolve-relations-per-pair) records the relationship matrix and edge cases.
 
-## Campaign expansion under review
+## Changing standards and leaving combat
 
-The incoming report proposes Provinces, adjacent fronts, Supplies, outposts, fortress sieges, personal Faction Points and dedicated participation rules. These are being evaluated and are **not yet adopted as current rules**.
+Only one city standard is active for a character at a time. The NPC manages city service and the separate on/off combat flag. Disabling combat participation is not changing city: the recommendation is no reputation loss merely for leaving the mode to play with friends or raid.
 
-The [report review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) records conflicts and open decisions, including protected areas on PvP rulesets, strategic snowballing, supply farming and reward separation. That review should be resolved before this page describes a province campaign as an accepted feature.
+Changing the served city is the commitment action that loses reputation under the chosen city-service direction. The final penalty, timing and safe-state requirements remain open. Base rewards stay owned and city treatments follow live eligibility; toggling a flag must not erase a collection.
+
+Flag removal, logout, city changes and crossing an area boundary must not provide an instant escape from an active fight or reset capture/reward eligibility. Timers, safe-state requirements and contest ownership need an explicit published policy.
+
+## Population, cooperation and farming
+
+Recognize valid tanking, healing, control and objective participation, rather than only damage or the final blow. Avoid making the most efficient strategy one character repeatedly clearing an undefended trivial target.
+
+Recurring capture opportunities, participation-aware credit and reviewed reward rates should reduce monopolization and repeated capture trading. They do not alone solve population imbalance. Same-faction rivalries, if selected, also require rules for allied guilds trading objectives, alternate-character manipulation and access at low-population hours.
+
+The pilot should use a small number of designated camps, known guard/boss sets and a limited city roster. Measure group formation, city choice, capture distribution, repeat-farming patterns, ordinary-PvP interference and recognition by role.
+
+## Relationship to the earlier report
+
+The province/supply/fortress proposal remains a separate expansion candidate. It is not a prerequisite for this capture design. The [report review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) records selected directions and remaining decisions; [Warfare Models](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) explains the recommendation and its limits.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/faction-warfare.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/activities/faction-warfare.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/faction-warfare.md)
+> Source: [docs/activities/faction-warfare.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/faction-warfare.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/faction-warfare.md)
 
 </details>

@@ -16,10 +16,10 @@ All assets are stored in the repository so its pages do not rely on hotlinked im
 
 | File | Purpose | Provenance |
 | --- | --- | --- |
-| [a-world-of-parallel-adventures.png](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/assets/images/a-world-of-parallel-adventures.png) | Cover illustrating a lasting world with several adventures | Original AI-generated illustration, built-in ImageGen, 10 November 2026 |
-| [raid-progression.svg](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/assets/diagrams/raid-progression.svg) | Independent update and difficulty progression | Editable, repository-authored vector diagram |
-| [elite-region.svg](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/assets/diagrams/elite-region.svg) | Cooperative approach to a territorial World Boss | Editable, repository-authored vector diagram |
-| [settlement-cycle.svg](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/assets/diagrams/settlement-cycle.svg) | NPC invasion, defense outcome and cooperative village reconstruction | Editable, repository-authored vector diagram |
+| [a-world-of-parallel-adventures.png](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/images/a-world-of-parallel-adventures.png) | Cover illustrating a lasting world with several adventures | Original AI-generated illustration, built-in ImageGen, 10 November 2026 |
+| [raid-progression.svg](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/diagrams/raid-progression.svg) | Independent update and difficulty progression | Editable, repository-authored vector diagram |
+| [elite-region.svg](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/diagrams/elite-region.svg) | Cooperative approach to a territorial World Boss | Editable, repository-authored vector diagram |
+| [settlement-cycle.svg](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/diagrams/settlement-cycle.svg) | NPC invasion, defense outcome and cooperative village reconstruction | Editable, repository-authored vector diagram |
 
 The diagrams use fictional update scopes and conceptual encounter flow. They do not show announced game systems or geography. Each SVG includes a title and description, and consuming Markdown includes alternative text.
 
@@ -48,6 +48,6 @@ Keep images reasonably sized for a documentation repository. Preserve editable s
 <details>
 <summary>Source and editing</summary>
 
-> Source: [assets/README.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/assets/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/assets/README.md)
+> Source: [assets/README.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/assets/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/assets/README.md)
 
 </details>

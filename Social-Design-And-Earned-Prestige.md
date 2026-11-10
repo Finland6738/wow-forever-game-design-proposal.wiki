@@ -48,7 +48,7 @@ Simple rules do not require easy outcomes. A clearly telegraphed mechanic can st
 
 An accessible equipment baseline removes an inherited gearing barrier. It does not grant a boss kill, guarantee full completion or entitle every character to every prestigious reward.
 
-Normal provides a manageable commitment for reasonably prepared groups. Veteran asks for stronger execution and organization. Both have their own contextual progression; neither is the other's gearing prerequisite. Groups choose the challenge that suits them and earn its outcomes.
+Normal provides a manageable commitment for reasonably prepared groups. Veteran asks for stronger execution and organization. Both have their own contextual equipment progression; neither supplies the other's required gear currency. Permanent repertoire abilities are different: each difficulty teaches only its own, so collecting both intentionally involves both completions.
 
 | Reward type | What earns it | Why the boundary matters |
 | --- | --- | --- |
@@ -67,6 +67,8 @@ Players may choose to devote many evenings to one activity. The game should supp
 
 Avoid universal weekly currencies, compulsory solo errands before raids and cross-difficulty double farming. Equally, do not make a prestige badge a hidden access requirement or a new class an obligatory group slot.
 
+The double-farming concern applies to equipment preparation. Returning for an exclusive historical ability, or completing both difficulties to collect both options, is now a deliberate progression goal. That choice accepts some optimization pressure; group availability and acquisition effort need evaluation rather than a blanket claim that every path is interchangeable.
+
 Social friction requires judgment. Forming a group can be part of the experience; unexplained travel failures, opaque prerequisites and resource-losing retries add little social value. Preserve meaningful dependence on people while reducing preventable administrative barriers.
 
 ## Questions for every new feature
@@ -83,6 +85,6 @@ These principles guide design review. They do not replace playtests, player disa
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/10-social-design-and-earned-prestige.md)
+> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/10-social-design-and-earned-prestige.md)
 
 </details>

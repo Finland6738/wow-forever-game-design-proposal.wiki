@@ -14,6 +14,8 @@
 
 Regional player-versus-player objectives, consent, temporary control and faction imbalance. [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) describes coordination around those objectives, while [NPC invasions](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) are cooperative PvE.
 
+The latest [bivalent prototype](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) preserves ordinary major-faction combat and adds an opt-in city relation inside Warfare areas. Same-major-faction rivals need different city standards and both city flags active; a neutral ally remains outside that relation. City service and cosmetic eligibility are described in [Warfare rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards).
+
 ## Regional faction objectives
 
 Bring faction conflict back into the geography through recurring regional objectives. The following examples are illustrative design prompts:
@@ -42,6 +44,6 @@ Measure actual faction participation and control duration, including low-populat
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/open-world-pvp.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/activities/open-world-pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/open-world-pvp.md)
+> Source: [docs/activities/open-world-pvp.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/activities/open-world-pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/open-world-pvp.md)
 
 </details>

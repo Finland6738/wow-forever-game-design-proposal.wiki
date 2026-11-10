@@ -3,10 +3,10 @@
 <details>
 <summary>On this page</summary>
 
-- [Three complementary layers](#three-complementary-layers)
+- [Complementary progression channels](#complementary-progression-channels)
 - [Starting and returning](#starting-and-returning)
 - [Effective power includes effects](#effective-power-includes-effects)
-- [New progression ideas remain under review](#new-progression-ideas-remain-under-review)
+- [Selected directions and remaining decisions](#selected-directions-and-remaining-decisions)
 
 </details>
 
@@ -14,12 +14,14 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Raids](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids) · [Rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)
 
-## Three complementary layers
+## Complementary progression channels
 
 | Layer | What players develop | Boundary |
 | --- | --- | --- |
 | Permanent preparation | A finite path to an adequate baseline, then stat profiles and sidegrades | New updates do not automatically raise the permanent power range |
 | Contextual raid progression | Capped effects in the approved update and difficulty | No transfer to future updates, another difficulty or normalized competition |
+| Runes | Finite permanent stat development and activity history | A fixed lifetime ceiling; no seasonal increases or Rune ranking |
+| Adventurer Repertoire | Permanently learned raid abilities with practical build value | One equipped option; a larger library is not a guarantee of equal effective power |
 | Collections, prestige and mastery | Identity, participation history and earned accomplishments | No hidden statistics, yield advantage or activity-entry privilege |
 
 ## Starting and returning
@@ -28,19 +30,21 @@ Accessible quests, dungeons, professions and reviewed world rewards provide reas
 
 The [raid contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#design-contract) explains the full baseline rule. [Player journeys](https://github.com/Finland6738/wow-forever-game-design/wiki/Player-Journeys-And-Faq) show how it works for new characters, returning raiders and Veteran-only groups.
 
+The revised promise concerns direct equipment access, not an immediately complete ability library. A player may revisit a specific historical raid to learn a useful ability for an optimized build. [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) records that intentional progression goal. [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) provide a separate finite numerical journey already included in the permanent power envelope.
+
 ## Effective power includes effects
 
 Item level alone does not establish equivalence. Stats, weapon behavior, procs, enchants, consumables, pets and interactions affect real capability. Contextual effects require authoritative scope checks, effect-family rules and capped budgets.
 
 See the [technical framework](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework) for state transitions and acceptance cases. [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons) use accessible approved profiles so legacy item farming does not become their hidden preparation track.
 
-## New progression ideas remain under review
+## Selected directions and remaining decisions
 
-The attached reports propose Maestrie, Rune statistics and a permanent selectable ability repertoire. Their power, acquisition and context rules have not been adopted. The [review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) records the decisions needed before they can change this page's contract.
+Fixed-ceiling Rune progression and the globally useful one-slot raid repertoire are selected directions. Each difficulty teaches only its own repertoire option. Exact Rune tuning, reward eligibility/production scope and competitive normalization remain open. A separate Mastery-XP tree is not adopted automatically. The [review](https://github.com/Finland6738/wow-forever-game-design/wiki/Reports-Under-Review) tracks the remaining decisions.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/systems/equipment-and-progression.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/systems/equipment-and-progression.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/equipment-and-progression.md)
+> Source: [docs/systems/equipment-and-progression.md](https://github.com/Finland6738/wow-forever-game-design/blob/a4b4adf2bd407d65a82dd19c735474b82cdbb721/docs/systems/equipment-and-progression.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/systems/equipment-and-progression.md)
 
 </details>
