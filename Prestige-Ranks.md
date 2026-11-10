@@ -1,4 +1,4 @@
-> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/08-prestige-ranks.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -16,7 +16,7 @@
 
 # Adventurer, Explorer and Honor prestige
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Settlement recognition](https://github.com/Finland6738/wow-forever-game-design/wiki/Invasions-And-Reconstruction)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Settlement recognition](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions)
 
 ## Recognition without another power system
 
@@ -114,3 +114,10 @@ Avoid an XP buff or profession throughput perk that quietly converts rank into p
 Test whether all roles receive comparable eligibility, whether old content becomes an optimized points farm, and whether ranks create unwanted group exclusion. Inspect time-to-tier across activities, recognition of world support tasks, repeat-rule false positives and the clarity of the display.
 
 Thresholds, repeat windows, completion recognition, discoverable objectives and account presentation remain open. A combat contribution model cannot be declared fair from its formula alone; inspect ordinary logs, edge cases and player feedback before awarding permanent progression at scale.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/08-prestige-ranks.md)
+
+</details>

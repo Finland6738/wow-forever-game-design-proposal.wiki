@@ -1,4 +1,4 @@
-> Source: [docs/11-rewards-and-acquisition.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/11-rewards-and-acquisition.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/11-rewards-and-acquisition.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
@@ -83,3 +83,10 @@ Persist authoritative entitlements before confirming completion. If recovery req
 Cosmetic does not mean automatic. A title, medal or appearance can represent a demanding objective without granting permanent combat power. Collections also need clear criteria and understandable progress; extreme rarity alone does not establish meaningful prestige.
 
 When correcting an unintended powerful effect, preserve ownership and collections where possible and communicate the functional change. A permanent budget can require balance corrections without making each content update a planned gear replacement cycle.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/11-rewards-and-acquisition.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/11-rewards-and-acquisition.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/11-rewards-and-acquisition.md)
+
+</details>

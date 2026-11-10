@@ -1,4 +1,4 @@
-> Source: [docs/forum-summary.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/forum-summary.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/forum-summary.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -46,3 +46,10 @@ This is an independent proposal, not an announced Blizzard feature or a claim ab
 **Full proposal, diagrams and technical details:** [WoW: Forever game-design repository](https://github.com/Finland6738/wow-forever-game-design)
 
 Would local raid progression feel rewarding with stable permanent power? What would keep old raids worth visiting without making them mandatory? Which level-60 activities would you choose if regular item-level increases were no longer the main incentive?
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/forum-summary.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/forum-summary.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/forum-summary.md)
+
+</details>

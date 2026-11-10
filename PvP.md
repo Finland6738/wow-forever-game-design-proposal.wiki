@@ -1,0 +1,41 @@
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvP and Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pvp-and-faction-warfare)
+
+<details>
+<summary>On this page</summary>
+
+- [Choose a PvP topic](#choose-a-pvp-topic)
+- [Shared PvP boundaries](#shared-pvp-boundaries)
+- [Reward and balance references](#reward-and-balance-references)
+
+</details>
+
+# PvP
+
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
+
+## Choose a PvP topic
+
+| Topic | Scope |
+| --- | --- |
+| [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP) | Regional objectives, ruleset expectations, consent, temporary benefits and faction imbalance |
+| [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design/wiki/Faction-Warfare) | Faction coordination, territorial control and the boundary between current objectives and campaign ideas under review |
+| [Honor and prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | The separate PvP recognition identity and its relationship with Adventurer/Explorer |
+
+## Shared PvP boundaries
+
+Territorial objectives should create meaningful group conflict without becoming a preparation tax for raids or Challenge Dungeons. Regional combat benefits do not transfer into those activities. Necessary PvE materials must have reasonable alternatives to faction-controlled sources.
+
+Participation follows the relevant ruleset. Where consent is required, the event must communicate entry and exit clearly. High-level objectives should avoid essential leveling routes and should not reward farming low-level or non-participating characters.
+
+PvP Honor remains separate from PvE kills and settlement defense. Hostile [NPC invasions](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) are cooperative PvE events; they do not themselves activate a new PvP participation state.
+
+## Reward and balance references
+
+Use the [reward matrix](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition#reward-matrix) for cross-activity boundaries and the [technical framework](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework) for effect validation. New class/racial utility must be evaluated in PvP as well as PvE; damage alone does not measure the value of control or mobility.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/activities/pvp.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/activities/pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/pvp.md)
+
+</details>

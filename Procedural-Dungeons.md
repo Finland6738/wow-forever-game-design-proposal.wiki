@@ -1,4 +1,4 @@
-> Source: [docs/07-procedural-expeditions.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/07-procedural-expeditions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/07-procedural-expeditions.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pve--raids-and-dungeons)
 
 <details>
 <summary>On this page</summary>
@@ -13,9 +13,9 @@
 
 </details>
 
-# Procedural expeditions for groups of 5–20
+# Procedural Dungeons
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Dungeon modes](https://github.com/Finland6738/wow-forever-game-design/wiki/Dungeons-And-Challenges) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Dungeon modes](https://github.com/Finland6738/wow-forever-game-design/wiki/Dungeons) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
 
 ## Explore an uncertain route together
 
@@ -103,3 +103,10 @@ Technical abuse controls may limit malicious instance creation, but should not i
 Open choices include portal frequency, floor duration, reward balance, tile themes, group replacement policy details, retreat behavior and whether deeper entrances require explicit party confirmation. Progress can be saved at checkpoints if supported, with a published instance lifetime and clear expiry notice.
 
 Pilot one environment family, a small encounter pool and limited depth first. Validate generation across many seeds and representative group sizes before enabling the full five-floor envelope. Record invalid-seed rates, navigation failures, composition failures, reward output, reroll frequency and completion by depth and group size.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/07-procedural-expeditions.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/07-procedural-expeditions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/07-procedural-expeditions.md)
+
+</details>

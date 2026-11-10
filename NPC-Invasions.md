@@ -1,4 +1,4 @@
-> Source: [docs/06-invasions-and-reconstruction.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/06-invasions-and-reconstruction.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/06-invasions-and-reconstruction.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#open-world)
 
 <details>
 <summary>On this page</summary>
@@ -13,7 +13,7 @@
 
 </details>
 
-# NPC invasions, settlement defense and reconstruction
+# NPC Invasions and Reconstruction
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Explorer prestige](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
 
@@ -27,7 +27,7 @@ The appeal is a visible shared consequence: players preserve a place they know, 
 
 ## Event lifecycle
 
-![A hostile NPC invasion moves from warning to defense. Victory preserves the settlement; defeat opens resource gathering, rebuilding and NPC restoration. Both paths return to a functioning village.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/aa96d459e4ab5e41c232681f99151bfe1a57f76b/assets/diagrams/settlement-cycle.svg)
+![A hostile NPC invasion moves from warning to defense. Victory preserves the settlement; defeat opens resource gathering, rebuilding and NPC restoration. Both paths return to a functioning village.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/assets/diagrams/settlement-cycle.svg)
 
 | State | Player activity | Settlement behavior |
 | --- | --- | --- |
@@ -93,3 +93,10 @@ World-state scope across layers needs engine investigation. The proposal does no
 Start with one hostile NPC faction, one settlement, one invasion pattern and a few reconstruction projects. Measure participation by role, unwanted leveling disruption, service availability, time to recovery, defense-versus-failure reward efficiency and state consistency after restarts.
 
 Expand only if players value the visible consequences without feeling forced to perform maintenance. The defense, supply, reconstruction and recruitment stages form one self-contained cooperative design.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/06-invasions-and-reconstruction.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/06-invasions-and-reconstruction.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/06-invasions-and-reconstruction.md)
+
+</details>

@@ -1,4 +1,4 @@
-> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/14-wiki-maintenance.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -28,6 +28,7 @@ The pipeline validates source links and section anchors, runs generator tests, r
 - Every Markdown document under `docs/`, including newly added and nested pages.
 - Root Markdown guidance and the asset notes.
 - A generated Home page, a detailed topic index, a sidebar and a source-revision footer.
+- Dedicated activity and identity pages, grouped into PvE, Open World, PvP/Faction Warfare, Character/Progression and Project Reference.
 - Per-page section navigation, rewritten wiki links and repository-hosted illustrations.
 
 The generator converts relative document links to wiki links while keeping code examples intact. Images refer to the exact source revision, so a published page and its illustrated state remain consistent. Links to scripts or other non-page files point back to the repository.
@@ -44,7 +45,9 @@ No separate manual wiki edit is needed. Direct edits to generated pages are repl
 
 ## Addition, rename and removal
 
-New source documents are discovered automatically. Page names derive from their paths, with a small set of stable overrides for the proposal and indexes. Conflicting generated names fail validation rather than overwriting a page.
+New source documents are discovered automatically. [wiki/navigation.json](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/wiki/navigation.json) assigns topic labels, categories, descriptions and stable page names such as `Raids`, `Races` and `Classes`. Topics not yet assigned to a category remain visible under Additional Topics. Default names derive from source paths; conflicting names fail validation rather than overwriting a page.
+
+When moving content between topic sources, update incoming section links as part of the same change. Category configuration and source links are validated before publication. Project Reference can be collapsed so technical material does not obscure activity navigation.
 
 A manifest records which wiki files the generator owns. Removed or renamed source pages remove only their previously managed output; unrelated wiki pages are left alone. Broken references to a removed source block publication until corrected.
 
@@ -67,3 +70,10 @@ Publishing runs only for the repository's `main` branch or a manual run targetin
 | A previous source revision is restored | Its validated content can be republished through the same workflow; wiki history remains available |
 
 The workflow also supports manual dispatch from its Actions page. Automatic synchronization depends on a functioning GitHub Actions run; a failed check must not be described as a successful update.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/14-wiki-maintenance.md)
+
+</details>

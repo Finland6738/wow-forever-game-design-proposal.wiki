@@ -1,4 +1,4 @@
-> Source: [docs/references.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/references.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/references.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -47,10 +47,17 @@ Four-to-eight-week raid progression, 30–60-minute territorial benefits and sho
 
 The level ×1/×2/×5 prestige formula is a user-proposed prototype, not a validated performance model. The 5–20-player range and 1–5-floor envelope are requested design parameters; exact scaling, reward rates and feasibility remain unproven. Generated module assemblies can repeat, so the design does not promise a globally unique layout for every run.
 
-The [concept catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/Regions-Races-And-Classes) uses invented working names and self-contained mechanical descriptions. They are proposals requiring identity, setting and feasibility review. Claims such as “no class has ever done this” or “the most requested class” are not treated as verified facts.
+The [concept catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions) uses invented working names and self-contained mechanical descriptions. They are proposals requiring identity, setting and feasibility review. Claims such as “no class has ever done this” or “the most requested class” are not treated as verified facts.
 
 ## Source handling
 
 Prefer direct official links for claims about announced game behavior. When a source changes, update the affected claim and this register. Secondary reports and unsourced statements in earlier brainstorming are not treated as verified facts.
 
 Use original wording and concise paraphrases. The repository does not reproduce official articles, screenshots or promotional art. Its cover is generated concept art, and its diagrams describe hypothetical systems; see [asset provenance](https://github.com/Finland6738/wow-forever-game-design/wiki/Asset-Notes).
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/references.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/references.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/references.md)
+
+</details>

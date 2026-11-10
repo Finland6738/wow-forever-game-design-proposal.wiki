@@ -1,4 +1,4 @@
-> Source: [CONTRIBUTING.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/CONTRIBUTING.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CONTRIBUTING.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -50,3 +50,10 @@ Do not upload account information, private conversations or artwork without appr
 - Explain validation honestly: document checks do not establish game balance or engine feasibility.
 
 For substantial changes, use a `codex/` branch or another descriptive contributor branch and a focused pull request. The lightweight publishing script handles wiki generation; ordinary prose remains directly editable Markdown.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [CONTRIBUTING.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/CONTRIBUTING.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CONTRIBUTING.md)
+
+</details>

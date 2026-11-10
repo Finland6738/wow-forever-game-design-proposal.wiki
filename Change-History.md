@@ -1,8 +1,9 @@
-> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
 
+- [0.4 — 2026-11-10](#04--2026-11-10)
 - [0.3 — 2026-11-10](#03--2026-11-10)
 - [0.2 — 2026-11-10](#02--2026-11-10)
 - [0.1 — 2026-11-10](#01--2026-11-10)
@@ -10,6 +11,14 @@
 </details>
 
 # Change history
+
+## 0.4 — 2026-11-10
+
+- Reorganized the wiki around activities and reader interests, with categorized Home, sidebar and detailed topic index.
+- Split dedicated pages for World Bosses, Heroic Dungeons, Challenge Dungeons, Open-World PvP, Races and Classes; retained concise overview pages and corrected incoming section links.
+- Added clear entry pages for PvP, Faction Warfare, professions, exploration and equipment/progression.
+- Added a configurable navigation map with stable page names, automatic discovery of unlisted pages and validation of moved or missing topics.
+- Recorded a separate review of the incoming endgame, Rune, Adventurer-ability and province-campaign reports. Those new mechanics remain unadopted pending design decisions.
 
 ## 0.3 — 2026-11-10
 
@@ -35,3 +44,10 @@
 - Added original cover art, editable explanatory diagrams, contribution guidance and an unpublished forum summary draft.
 
 This version describes a design proposal. It does not ship gameplay systems or represent an official roadmap.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
+
+</details>

@@ -1,11 +1,8 @@
-> Source: [docs/09-regions-races-and-classes.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/09-regions-races-and-classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/09-regions-races-and-classes.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Character and Progression](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#character-and-progression)
 
 <details>
 <summary>On this page</summary>
 
-- [Expand the world without importing a new power ladder](#expand-the-world-without-importing-a-new-power-ladder)
-- [Regions that add new kinds of play](#regions-that-add-new-kinds-of-play)
-- [A race-selection policy](#a-race-selection-policy)
 - [A class-selection policy](#a-class-selection-policy)
 - [Class concept catalog](#class-concept-catalog)
 - [Thirteen mechanical studies from the broader brainstorming](#thirteen-mechanical-studies-from-the-broader-brainstorming)
@@ -14,44 +11,11 @@
 
 </details>
 
-# New regions, peoples and class identities
+# Classes
 
-[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Progression contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Progression-And-Raids)
+[← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Topic directory](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index)
 
-## Expand the world without importing a new power ladder
-
-Future content updates can add regions, cultures, stories, dungeon environments and original playable identities while retaining level 60 and the permanent equipment budget. New areas should stand beside older content rather than functioning as the next mandatory level band.
-
-“Season” describes a content-release cadence here. It does not imply character wipes, disappearing regions, expiring rank totals or a promise to deliver a new race and class every season. New playable identities have substantial art, animation, narrative, itemization and balance costs.
-
-Keep the proposal's creative preference explicit: a grounded, sometimes ominous fantasy aesthetic, recognizable silhouettes, local cultures and adventures that belong in Forever's world. This is the project's desired direction, not an objective claim that other aesthetics are invalid or inconsistent with all Warcraft lore.
-
-## Regions that add new kinds of play
-
-Each proposed region should have a reason to exist beyond more daily quests. A region might combine a permanent story, an elite frontier, a settlement-defense cycle, expedition portal themes, profession projects, secrets or regional PvP where appropriate.
-
-Use a selection of those systems rather than inserting every activity into every map. Connect geography, resources and enemy factions coherently. Preserve routes and useful rewards in older regions, and provide non-raid baseline preparation without requiring a tour of every new continent.
-
-New regions also create maintenance commitments: pathing, quest continuity, event population, gathering supply, group formation and travel access. A growing map is valuable only if it remains usable and socially active.
-
-## A race-selection policy
-
-The direction favors **new playable peoples and distinctive concepts**, with their own silhouettes, cultures and reasons to participate in this world. Repeated cosmetic variations of an existing people are insufficient.
-
-The following invented working names describe exploratory proposals. They are not established lore, announced races or a promise that a particular anatomy is technically feasible. Setting, roster, timeline and narrative fit must be reviewed before any selection.
-
-| Exploratory candidate | Creative opportunity | Questions before a playable prototype |
-| --- | --- | --- |
-| Gravemarch | Broad-built stone-country clans with a formidable communal identity | Scale, doors, armor fitting, animation and an independent cultural treatment |
-| Brineveil | Serpentine coastal people with an aquatic identity and distinct movement | Land traversal, mounts, armor, collision, camera and a viable starting story |
-| Stonewake | Towering mountain people with a presence shaped by regional mythology | Practical playable scale without losing identity; indoor encounters and equipment |
-| Thornmaw | Jackal-like frontier people with a rough, recognizable silhouette | Language, social structure, faction relationships and depth beyond a hostile camp |
-| Briarhide | Bristled thornland communities with distinctive materials and beliefs | Cultural agency, anatomy, animation and a coherent relationship with local regions |
-| Veilbound | Shrouded magical people with a mysterious identity and unusual visual language | Origin story, introduction to the setting, armor expression and readable silhouettes |
-
-These are candidates, not confirmed eligibility decisions or an approved release roster. No faction alignment, racial abilities or race/class combinations are committed. Each needs a culture, starting experience, social context and equipment coverage rather than only a model swap.
-
-Racial mechanics must fit the same power policy. New options cannot be stronger permanent stat packages that make a race change the practical preparation step for a new raid. Avoid exclusive encounter-critical utility and rate their impact across PvE, PvP and Challenge profiles.
+The complete class catalog: 18 exploratory families, 13 mechanical studies, group-role constraints and development gates. For playable peoples and racial mechanics, see [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races).
 
 ## A class-selection policy
 
@@ -96,16 +60,16 @@ These **original mechanical studies** explore specific decisions that might beco
 | --- | --- | --- |
 | Two-form predator with combo spending | A Gloamstalker study with guarded and predatory forms | Player-controlled combat stance; real-world day/night cannot determine raid power; establish a distinct transformation loop |
 | Music with an expendable swarm | A Blightchorister study combining phrases and bounded spectral vermin | Entity budget and readable control; investigate as a Veilcantor/Pactbinder branch rather than a compulsory separate class |
-| Companion empowers the next ability | A Emberbond Sentinel study choosing the next offensive or defensive enhancement | Clear priming and consumption; the companion cannot add an unbudgeted second character |
+| Companion empowers the next ability | An Emberbond Sentinel study choosing the next offensive or defensive enhancement | Clear priming and consumption; the companion cannot add an unbudgeted second character |
 | Apply and consume a cold state | A Rimecaller study of crowd shaping and delayed detonation | Strong specialization candidate; a shared frost theme does not by itself justify another class |
-| Enchanted weapon charges and rare interventions | A Oathwish Duelist study with a finite encounter resource | No currency generation, unlimited resurrection or bypass of encounter failure rules |
-| Mobile posture versus stationary remote casting | A Undertide Chanter study with a controlled focus and deliberate repositioning | Encounter accessibility, line of sight and safe disengagement; no indefinite invulnerable remote play |
+| Enchanted weapon charges and rare interventions | An Oathwish Duelist study with a finite encounter resource | No currency generation, unlimited resurrection or bypass of encounter failure rules |
+| Mobile posture versus stationary remote casting | An Undertide Chanter study with a controlled focus and deliberate repositioning | Encounter accessibility, line of sight and safe disengagement; no indefinite invulnerable remote play |
 | Deploy, repair and reposition automata | A Cogwarden branch centered on active device management | Bounded creations and support-role credit; no unrestricted swarm or collision griefing |
 | Defensive stance versus risky offense | A Stillguard study of resolve, counters and deliberate openings | Tune output and incoming damage together; risky offense must not make the healer subsidize an uncontrolled bonus |
 | Generated blood with optional health spending | A Sanguivane resource study | Bounded self-cost, no sacrifice into unavoidable death, no overhealing-to-infinite-resource conversion |
 | Parries and partnered follow-ups | A paired-duelist study using timed response windows | Function independently; a specific second player or class cannot be mandatory |
 | Ammunition and a deliberate precision shot | A Flintdancer branch emphasizing reload and release timing | Server-authoritative timing with latency tolerance; no frame-perfect requirement for ordinary play |
-| School selection followed by a rune-enhanced spell | An Runewake Scholar or Sigilforger study | Manageable input complexity and class identity; investigate a specialization before adding a whole class |
+| School selection followed by a rune-enhanced spell | A Runewake Scholar or Sigilforger study | Manageable input complexity and class identity; investigate a specialization before adding a whole class |
 | Mounted/dismounted play with shared companion damage | A Saddlewarden/Briarstrider study | Bounded damage transfer, clear companion recovery, pathing and viable indoor play |
 
 These studies are a record of alternatives, not 13 additional approved classes. They may merge, become talents, remain NPC encounter mechanics or be rejected after testing. The class catalog and the studies must not be added together as a release count.
@@ -128,3 +92,10 @@ Test class kits against permanent baseline profiles, Normal/Veteran contextual e
 6. Expand only if the concept offers durable play value rather than a novelty model or stronger racial/class package.
 
 Playable unlocks, if any, must not depend on high prestige rank, prior raid completion or winning territorial PvP. Preserve accessible leveling and baseline preparation. Existing characters and classes should remain complete choices as the world expands.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/identity/classes.md)
+
+</details>

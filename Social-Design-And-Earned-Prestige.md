@@ -1,4 +1,4 @@
-> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/10-social-design-and-earned-prestige.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -79,3 +79,10 @@ Social friction requires judgment. Forming a group can be part of the experience
 6. Does the feature strengthen a lasting place, group or relationship?
 
 These principles guide design review. They do not replace playtests, player disagreement or the need to measure whether the resulting social experience is enjoyable.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/10-social-design-and-earned-prestige.md)
+
+</details>

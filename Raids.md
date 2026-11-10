@@ -1,4 +1,4 @@
-> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/01-progression-and-raids.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [PvE — Raids and Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#pve--raids-and-dungeons)
 
 <details>
 <summary>On this page</summary>
@@ -15,7 +15,7 @@
 
 </details>
 
-# Permanent progression and independent raids
+# Raids
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework)
 
@@ -25,7 +25,7 @@ The permanent equipment-power range does not increase merely because a new conte
 
 This allows a finite initial gearing journey. It does not require every level-60 character to have identical stats or immediately enter every encounter without preparation. Accessible quests, dungeons, world activities and crafting provide routes to the agreed baseline. Those routes stay available as the game grows.
 
-The [prestige ranks](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks), [settlement events](https://github.com/Finland6738/wow-forever-game-design/wiki/Invasions-And-Reconstruction) and [procedural expeditions](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Expeditions) add optional activities and recognition. They do not grant higher permanent budgets, cross-difficulty bonuses or prerequisites for a newly released raid.
+The [prestige ranks](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks), [settlement events](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions) and [procedural expeditions](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons) add optional activities and recognition. They do not grant higher permanent budgets, cross-difficulty bonuses or prerequisites for a newly released raid.
 
 The baseline must include more than visible item level: weapon damage, armor, primary and secondary stats, proc effects, enchantments, consumables, relevant profession benefits and any combat-relevant permanent unlocks all affect effective power. A theoretical budget requires encounter and class testing to become a credible balance target.
 
@@ -135,3 +135,10 @@ No reward model guarantees that every old raid retains enough players. Evaluate 
 - Can a player understand an inactive effect and recover their loadout without excessive inventory work?
 
 The [technical acceptance matrix](https://github.com/Finland6738/wow-forever-game-design/wiki/Technical-Framework#acceptance-matrix) turns these questions into concrete cases. The [evaluation plan](https://github.com/Finland6738/wow-forever-game-design/wiki/Roadmap-And-Evaluation) includes the social behavior that a rules engine alone cannot prove.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/01-progression-and-raids.md)
+
+</details>

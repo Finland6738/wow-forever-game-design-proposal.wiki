@@ -1,4 +1,4 @@
-> Source: [docs/05-roadmap-and-evaluation.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/05-roadmap-and-evaluation.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/05-roadmap-and-evaluation.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -97,3 +97,10 @@ Assess short-term novelty and repeat behavior separately. A high participation r
 Keep the invariants explicit. When a proposed change weakens one, describe the player benefit, new dependency and evidence that would justify the compromise. Record major decisions in the [change history](https://github.com/Finland6738/wow-forever-game-design/wiki/Change-History).
 
 Publish the repository as the detailed discussion reference. The [forum summary draft](https://github.com/Finland6738/wow-forever-game-design/wiki/Forum-Summary) can introduce the central promise and link here after editorial review. No forum publication is included in this repository setup.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/05-roadmap-and-evaluation.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/05-roadmap-and-evaluation.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/05-roadmap-and-evaluation.md)
+
+</details>

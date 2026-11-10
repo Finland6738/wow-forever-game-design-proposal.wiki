@@ -1,4 +1,4 @@
-> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/13-glossary-and-decisions.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -52,21 +52,28 @@
 
 | ID | Decision | Status | Detail |
 | --- | --- | --- | --- |
-| D01 | Keep level 60 and avoid automatic permanent-budget increases with new content | Commitment | [Progression contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Progression-And-Raids#design-contract) |
-| D02 | Permanent items remain usable; additional raid effects have explicit scopes | Commitment | [Raid item model](https://github.com/Finland6738/wow-forever-game-design/wiki/Progression-And-Raids#a-worked-example) |
-| D03 | Approved sibling raids share one update/difficulty track with independent entry paths | Commitment | [Shared scope](https://github.com/Finland6738/wow-forever-game-design/wiki/Progression-And-Raids#update-wide-scope-without-a-mandatory-sibling-raid) |
-| D04 | Normal and Veteran do not exchange required power or acquisition currency | Commitment | [Difficulties](https://github.com/Finland6738/wow-forever-game-design/wiki/Progression-And-Raids#independent-normal-and-veteran-paths) |
-| D05 | Challenge attempts are keyless, normalized and freely repeatable | Commitment | [Challenge rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Dungeons-And-Challenges#challenge-mode-rules) |
-| D06 | World rewards cannot become exclusive raid prerequisites | Commitment | [Crafting boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/World-And-Professions#world-boss-artifacts-and-crafting) |
-| D07 | Settlement loss opens communal recovery with essential-service continuity | Commitment | [Recovery](https://github.com/Finland6738/wow-forever-game-design/wiki/Invasions-And-Reconstruction#reconstruction-and-service-continuity) |
-| D08 | Expeditions target 5–20 players and a committed 1–5-floor envelope | Requested prototype | [Expedition access](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Expeditions#entry-and-expedition-identity) |
+| D01 | Keep level 60 and avoid automatic permanent-budget increases with new content | Commitment | [Progression contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#design-contract) |
+| D02 | Permanent items remain usable; additional raid effects have explicit scopes | Commitment | [Raid item model](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#a-worked-example) |
+| D03 | Approved sibling raids share one update/difficulty track with independent entry paths | Commitment | [Shared scope](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#update-wide-scope-without-a-mandatory-sibling-raid) |
+| D04 | Normal and Veteran do not exchange required power or acquisition currency | Commitment | [Difficulties](https://github.com/Finland6738/wow-forever-game-design/wiki/Raids#independent-normal-and-veteran-paths) |
+| D05 | Challenge attempts are keyless, normalized and freely repeatable | Commitment | [Challenge rules](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons#challenge-mode-rules) |
+| D06 | World rewards cannot become exclusive raid prerequisites | Commitment | [Crafting boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/World-Bosses#world-boss-artifacts-and-crafting) |
+| D07 | Settlement loss opens communal recovery with essential-service continuity | Commitment | [Recovery](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions#reconstruction-and-service-continuity) |
+| D08 | Expeditions target 5–20 players and a committed 1–5-floor envelope | Requested prototype | [Expedition access](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons#entry-and-expedition-identity) |
 | D09 | Prestige is separate from statistics, economic throughput and skill ratings | Commitment | [Prestige boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#rewards-and-progression-boundaries) |
 | D10 | Kill scoring starts from native level ×1/×2/×5 before eligibility/repeat rules | Prototype | [Scoring](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#adventurer-a-simple-starting-score) |
-| D11 | New identities need distinct culture/loops and the same power policy | Commitment | [Identity gates](https://github.com/Finland6738/wow-forever-game-design/wiki/Regions-Races-And-Classes#development-gates) |
+| D11 | New identities need distinct culture/loops and the same power policy | Commitment | [Identity gates](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#development-gates) |
 | D12 | Cooperative play anchors meaningful endgame achievement; prestige remains earned | Commitment | [Social design](https://github.com/Finland6738/wow-forever-game-design/wiki/Social-Design-And-Earned-Prestige) |
-| D13 | Loot cadence, shared allowances, rates, caps and economic tuning require pilots | Open | [Reward policies](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-And-Acquisition) |
+| D13 | Loot cadence, shared allowances, rates, caps and economic tuning require pilots | Open | [Reward policies](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition) |
 | D14 | Exact rank thresholds, repeat windows and public presentation require evaluation | Open | [Prestige evaluation](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#evaluation-and-unresolved-choices) |
-| D15 | Class/race working names are exploratory and do not define a release roster | Prototype | [Concept catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/Regions-Races-And-Classes) |
+| D15 | Class/race working names are exploratory and do not define a release roster | Prototype | [Concept catalog](https://github.com/Finland6738/wow-forever-game-design/wiki/New-Regions) |
 | D16 | Repository edits automatically publish the wiki after validation | Commitment | [Wiki maintenance](https://github.com/Finland6738/wow-forever-game-design/wiki/Wiki-Maintenance) |
 
 Keep IDs stable when clarifying a decision. A substantial reversal should explain the affected player experience, trade-off and evidence, with a change-history entry. Unsettled numbers must not quietly become fixed rules merely because a wiki page describes them.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/13-glossary-and-decisions.md)
+
+</details>

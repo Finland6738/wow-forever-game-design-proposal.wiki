@@ -1,4 +1,4 @@
-> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/04-technical-framework.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -166,7 +166,7 @@ An archive or preset system stores references to owned effects. It should not cr
 
 ## Settlement state and reconstruction
 
-Bind a settlement cycle to a canonical event ID within an explicit world/ruleset scope. State transitions follow the [invasion lifecycle](https://github.com/Finland6738/wow-forever-game-design/wiki/Invasions-And-Reconstruction); related world copies consume a versioned authoritative snapshot rather than independently creating reward-bearing destructions.
+Bind a settlement cycle to a canonical event ID within an explicit world/ruleset scope. State transitions follow the [invasion lifecycle](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions); related world copies consume a versioned authoritative snapshot rather than independently creating reward-bearing destructions.
 
 Validate a resource delivery as one transaction: check project state and accepted quantity, consume only that quantity, advance project progress and record the contribution ID. Retried requests cannot consume resources twice or grant duplicate progress. Completed projects reject or return overflow under a published policy.
 
@@ -242,3 +242,10 @@ Before implementation, investigate validation cost under large events, cache cor
 Major balance corrections should preserve earned collections and use a communicated migration policy for changed contextual effects. A stable long-term budget can still need correction when a combination exceeds its intent; publish why it changes and how affected players can choose an equivalent option.
 
 The largest unresolved risk is effective-power balancing across classes and encounter types. Numeric ceilings and identifiers provide boundaries, while gameplay evidence determines whether those boundaries deliver the promised experience.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/04-technical-framework.md)
+
+</details>

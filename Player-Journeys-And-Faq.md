@@ -1,4 +1,4 @@
-> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design/blob/aa96d459e4ab5e41c232681f99151bfe1a57f76b/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/12-player-journeys-and-faq.md)
+[Wiki home](https://github.com/Finland6738/wow-forever-game-design/wiki/Home) / [Project Reference](https://github.com/Finland6738/wow-forever-game-design/wiki/Home#project-reference)
 
 <details>
 <summary>On this page</summary>
@@ -98,3 +98,10 @@ No. Invented working names identify proposed peoples, classes and mechanical stu
 ## Where should a correction be made?
 
 Edit the relevant Markdown in the main repository and submit the change through the normal review process. A merge into `main` updates the wiki automatically. The wiki is the reading view; [wiki maintenance](https://github.com/Finland6738/wow-forever-game-design/wiki/Wiki-Maintenance) describes synchronization, validation and recovery.
+
+<details>
+<summary>Source and editing</summary>
+
+> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design/blob/4b418e8862d9ba3b2b31f71ad9b8e3c7d1ca92f9/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/12-player-journeys-and-faq.md)
+
+</details>
