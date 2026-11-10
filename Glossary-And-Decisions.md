@@ -95,12 +95,15 @@
 | D28 | Summoner contains Swarmcaller and Soulbinder DPS trees and Sporekeeper pure support | Selected three-tree direction; kit/numbers require testing | [Summoner trees](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner) |
 | D29 | Each candidate class has three Vanilla-style talent trees; hybrid allocation is evaluated at the approved level-60 point budget | Selected structure; individual proposed kits require evaluation | [Implementation contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#class-and-talent-tree-contract) |
 | D30 | Moon Predator alternates through an automatic internal combat cycle, independent of world day/night | Selected constraint; phase timing/reset parameters open | [Moon Predator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#moon-predator) |
+| D31 | Work from 51 talent points at level 60 and a 31-point capstone; test hybrid allocations | Selected proposal reference; target-game integration and node grids unvalidated | [Talent contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#class-and-talent-tree-contract) |
+| D32 | Ordinary support groups trade a little speed for control/safety while both five-player lineups remain viable | Selected goal; tolerance and competitive treatment open | [Group compositions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#five-player-compositions) |
+| D33 | Loss of the last tank dummy permits brief owner emergency defense and paid reconstruction | Selected behavior; input, timings and costs open | [Artificer recovery](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer#failure-recovery-pvp-and-group-access) |
 
 Keep IDs stable when clarifying a decision. A substantial reversal should explain the affected player experience, trade-off and evidence, with a change-history entry. Unsettled numbers must not quietly become fixed rules merely because a wiki page describes them.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/13-glossary-and-decisions.md)
+> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/13-glossary-and-decisions.md)
 
 </details>

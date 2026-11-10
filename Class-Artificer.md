@@ -26,7 +26,7 @@
 
 [← Class catalog](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) · [Roles and specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) · [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)
 
-![The healer heals the player and group; the Artificer repairs independently healthy stationary defenders and summons an extra temporary autonomous puppet.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/4cfd61d79896bef934e1017de6dddbb83d421b53/assets/diagrams/artificer-frontline.svg)
+![The healer heals the player and group; the Artificer repairs independently healthy stationary defenders and summons an extra temporary autonomous puppet.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/artificer-frontline.svg)
 
 **Tree structure:** Puppet Warden (tank), Artillery (ranged DPS) and Field Engineer (pure support). The tank's core constraints are author-selected; the two additional kits below are proposed implementation specifications. Apply the [Vanilla-style talent and evidence contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) before claiming complete tree or hybrid balance.
 
@@ -139,6 +139,10 @@ On expiry or destruction, announce the transition, stop new autonomous taunts an
 
 A disabled dummy reduces coverage and demands a repair/rebuild decision. A fully broken formation needs a bounded fallback long enough to respond, not indefinite invulnerability. Dismissal must not clear hostile attention, remove a dangerous debuff for free or recover a full reserve instantly.
 
+**Selected last-dummy response:** a brief emergency defensive window for the Artificer, followed by reconstruction at a real resource/time cost. Emergency Bracing is the working action for this response. Duration, cooldown, activation input, mitigation and reconstruction costs remain open. Destroying or dismissing devices cannot repeatedly refresh the emergency window or grant free full-health defenders.
+
+The prototype must show how earned attention reaches the exposed owner, how the player gains or preserves the resource needed to rebuild, and how a replacement resumes defense. Recovery cannot depend solely on a generation action available only to a surviving device. This does not guarantee recovery from every exhausted-resource mistake.
+
 In PvP, opponents can pressure the exposed Artificer, deny a repair position and move outside defender coverage. Device targetability, destructibility, control immunity and AoE treatment need a dedicated policy; do not inherit the Summoner swarm's non-selectable/no-HP rule. Dummies cannot grief allies by blocking narrow doors or permanently breaking line of sight.
 
 In a five-player dungeon the specialization occupies **one tank slot**. Other players should not need to operate its devices. Healing, tank participation and objective credit are attributed to the owner once, under the same policies as other classes.
@@ -210,6 +214,6 @@ Before full implementation, specify node ranks, prerequisites, unlock depths, re
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes/artificer.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/identity/classes/artificer.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/artificer.md)
+> Source: [docs/identity/classes/artificer.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/identity/classes/artificer.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/artificer.md)
 
 </details>

@@ -115,6 +115,7 @@ Choose an activity or character topic. Pages distinguish selected directions, re
 | [Glossary and Decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Glossary-And-Decisions) | Terms, selected boundaries, prototypes and open questions. |
 | [Technical Framework](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework) | Conceptual data, validation, transitions and acceptance cases. |
 | [Roadmap and Evaluation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation) | Pilot scope, dependencies, measurements and unresolved tuning. |
+| [Design Readiness Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review) | Critical gaps, 51/31 talent reference, support trade-off and paid Artificer recovery. |
 | [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review) | Selected report directions, revised acquisition promises and remaining prototype questions. |
 | [Contributing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Contributing) | How to propose and review a change. |
 | [Change History](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History) | Recorded design and documentation changes. |
@@ -132,6 +133,6 @@ Changes merged into `main` automatically update the wiki, including its topic ca
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
+> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
 
 </details>

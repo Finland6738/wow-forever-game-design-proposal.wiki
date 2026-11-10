@@ -17,7 +17,7 @@
 
 The catalog contains **eighteen candidate classes and three talent trees per class**, for **54 tree specifications**. Every family has an individual dossier. The table is a navigation and comparison tool; the full role, resource, state, baseline-action, talent-anchor and acceptance specifications live in those pages.
 
-![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/4cfd61d79896bef934e1017de6dddbb83d421b53/assets/diagrams/identity-development.svg)
+![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/identity-development.svg)
 
 ## How to read the class proposals
 
@@ -26,6 +26,8 @@ Tank, healer, DPS and pure support are distinct group responsibilities. Melee/ra
 English archetype names identify the proposals. The three-tree structure is selected; most individual kits remain proposed designs. Summoner's three identities and the Artificer tank's core constraints have been selected by the author. The catalog is a candidate pool, not an eighteen-class release commitment.
 
 These are Vanilla-style talent trees: hybrid allocation must be evaluated at the approved level-60 point budget. Listing three trees does not prove their full kits are mutually exclusive. The [implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) defines evidence levels and the required talent-allocation handoff.
+
+The selected proposal reference is **51 points at level 60 and a 31-point capstone**. Test 31/20/0, 30/21/0, 21/21/9 and 17/17/17; actual node grids and target-game integration remain open. The [readiness review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review) prioritizes incomplete kits and differentiation work.
 
 ## Class and role matrix
 
@@ -85,6 +87,6 @@ Document resource pace, state recovery, input load, owner vulnerability, role co
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes.md)
+> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes.md)
 
 </details>

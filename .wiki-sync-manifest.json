@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "source_commit": "4cfd61d79896bef934e1017de6dddbb83d421b53",
+  "source_commit": "5333e54d94385eff28846deace5f1610d92eca0d",
   "pages": [
     "Adventurer-Abilities.md",
     "Archetype-And-Mechanic-Coverage.md",
@@ -29,6 +29,7 @@
     "Class-Witch.md",
     "Classes.md",
     "Contributing.md",
+    "Design-Readiness-Review.md",
     "Documentation-Index.md",
     "Dungeons.md",
     "Equipment-and-Progression.md",

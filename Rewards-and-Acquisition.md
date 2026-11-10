@@ -96,6 +96,6 @@ When correcting an unintended powerful effect, preserve ownership and collection
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/11-rewards-and-acquisition.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/11-rewards-and-acquisition.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/11-rewards-and-acquisition.md)
+> Source: [docs/11-rewards-and-acquisition.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/11-rewards-and-acquisition.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/11-rewards-and-acquisition.md)
 
 </details>

@@ -116,6 +116,7 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | [Glossary and Decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Glossary-And-Decisions) | Terms, selected boundaries, prototypes and open questions. |
 | [Technical Framework](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework) | Conceptual data, validation, transitions and acceptance cases. |
 | [Roadmap and Evaluation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation) | Pilot scope, dependencies, measurements and unresolved tuning. |
+| [Design Readiness Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review) | Critical gaps, working talent budget, support trade-off and paid Artificer recovery. |
 | [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review) | Selected report directions, revised acquisition promises and remaining prototype questions. |
 | [Topic Directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) | The repository's subject-based documentation index. |
 | [Contributing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Contributing) | How to propose and review a change. |

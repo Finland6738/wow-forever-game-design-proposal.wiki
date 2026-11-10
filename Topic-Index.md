@@ -733,6 +733,15 @@ Browse by subject, then jump directly to a section.
 - [Open design questions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation#open-design-questions)
 - [Revision policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation#revision-policy)
 
+### [Design Readiness Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review)
+
+- [Assessment](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review#assessment)
+- [Working constraints selected during this review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review#working-constraints-selected-during-this-review)
+- [Prioritized gaps](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review#prioritized-gaps)
+- [Differentiation test](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review#differentiation-test)
+- [Recommended next sequence](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review#recommended-next-sequence)
+- [Questions for subsequent review rounds](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review#questions-for-subsequent-review-rounds)
+
 ### [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review)
 
 - [Selected directions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#selected-directions)
@@ -764,6 +773,7 @@ Browse by subject, then jump directly to a section.
 
 ### [Change History](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History)
 
+- [0.10 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#010--2026-11-10)
 - [0.9 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#09--2026-11-10)
 - [0.8 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#08--2026-11-10)
 - [0.7 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#07--2026-11-10)

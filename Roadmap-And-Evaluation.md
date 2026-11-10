@@ -83,6 +83,8 @@ Assess short-term novelty and repeat behavior separately. A high participation r
 
 ## Open design questions
 
+The [critical readiness review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review) prioritizes these gaps and records the selected 51/31 talent reference, ordinary support speed/safety trade-off and last-dummy emergency recovery. Full node grids, numerical tolerances and measured engine behavior remain open.
+
 | Decision | Starting direction | What must be resolved |
 | --- | --- | --- |
 | Permanent baseline | Finite non-raid preparation with several routes | Role-specific profiles and the definition of adequate entry preparation |
@@ -115,6 +117,6 @@ Publish the repository as the detailed discussion reference. The [forum summary 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/05-roadmap-and-evaluation.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/05-roadmap-and-evaluation.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/05-roadmap-and-evaluation.md)
+> Source: [docs/05-roadmap-and-evaluation.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/05-roadmap-and-evaluation.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/05-roadmap-and-evaluation.md)
 
 </details>

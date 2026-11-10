@@ -3,6 +3,7 @@
 <details>
 <summary>On this page</summary>
 
+- [0.10 — 2026-11-10](#010--2026-11-10)
 - [0.9 — 2026-11-10](#09--2026-11-10)
 - [0.8 — 2026-11-10](#08--2026-11-10)
 - [0.7 — 2026-11-10](#07--2026-11-10)
@@ -16,6 +17,14 @@
 </details>
 
 # Change history
+
+## 0.10 — 2026-11-10
+
+- Added a critical readiness review separating broad topic coverage from incomplete kits, talent grids, class differentiation and unperformed engine/asset validation.
+- Selected a working talent reference of 51 points at level 60 with 31-point capstones, explicitly requiring hybrid-build review and confirmation against the target game.
+- Selected a slightly slower but safer/more controlled ordinary support lineup, while retaining both viable five-player compositions; exact tolerance and competitive treatment remain open.
+- Selected short owner emergency defense when the last tank dummy is lost, with reconstruction at a real cost and no repeated free reset.
+- Prioritized complete Artificer and support implementation slices, competitive progression profiles, mixed-city claim rules and measured race wardrobe tests.
 
 ## 0.9 — 2026-11-10
 
@@ -98,6 +107,6 @@ This version describes a design proposal. It does not ship gameplay systems or r
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CHANGELOG.md)
+> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CHANGELOG.md)
 
 </details>

@@ -14,7 +14,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World) · [Explorer prestige](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks)
 
-![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/4cfd61d79896bef934e1017de6dddbb83d421b53/assets/diagrams/world-activities.svg)
+![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/world-activities.svg)
 
 ## Stories, discovery and class identity
 
@@ -41,6 +41,6 @@ Official context describes an account-wide Legacy System. New milestones or coll
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/exploration-and-adventures.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/activities/exploration-and-adventures.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/exploration-and-adventures.md)
+> Source: [docs/activities/exploration-and-adventures.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/activities/exploration-and-adventures.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/exploration-and-adventures.md)
 
 </details>

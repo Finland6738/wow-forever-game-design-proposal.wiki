@@ -91,6 +91,7 @@
 - [Glossary and Decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Glossary-And-Decisions)
 - [Technical Framework](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework)
 - [Roadmap and Evaluation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation)
+- [Design Readiness Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review)
 - [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review)
 - [Topic Directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 - [Contributing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Contributing)

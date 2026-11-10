@@ -41,6 +41,6 @@ Use the [reward matrix](https://github.com/Finland6738/wow-forever-game-design-p
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/pvp.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/activities/pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/pvp.md)
+> Source: [docs/activities/pvp.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/activities/pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/pvp.md)
 
 </details>
