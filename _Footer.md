@@ -1,0 +1,1 @@
+Generated from [source revision `aa96d459e4ab`](https://github.com/Finland6738/wow-forever-game-design/commit/aa96d459e4ab5e41c232681f99151bfe1a57f76b). Edit the [repository](https://github.com/Finland6738/wow-forever-game-design) to update the concept. Independent community design proposal.

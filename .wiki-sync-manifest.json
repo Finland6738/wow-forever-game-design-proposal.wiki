@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "source_commit": "aa96d459e4ab5e41c232681f99151bfe1a57f76b",
+  "pages": [
+    "Asset-Notes.md",
+    "Change-History.md",
+    "Contributing.md",
+    "Documentation-Index.md",
+    "Dungeons-And-Challenges.md",
+    "Forum-Summary.md",
+    "Glossary-And-Decisions.md",
+    "Home.md",
+    "Invasions-And-Reconstruction.md",
+    "Player-Journeys-And-Faq.md",
+    "Prestige-Ranks.md",
+    "Procedural-Expeditions.md",
+    "Progression-And-Raids.md",
+    "Proposal.md",
+    "References.md",
+    "Regions-Races-And-Classes.md",
+    "Rewards-And-Acquisition.md",
+    "Roadmap-And-Evaluation.md",
+    "Social-Design-And-Earned-Prestige.md",
+    "Technical-Framework.md",
+    "Topic-Index.md",
+    "Wiki-Maintenance.md",
+    "World-And-Professions.md",
+    "_Footer.md",
+    "_Sidebar.md"
+  ]
+}
