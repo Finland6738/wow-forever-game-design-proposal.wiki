@@ -133,6 +133,6 @@ Changes merged into `main` automatically update the wiki, including its topic ca
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
+> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
 
 </details>

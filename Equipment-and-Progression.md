@@ -14,7 +14,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Raids](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raids) · [Rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
 
-![Equipment, finite Runes, scoped raid equipment, a one-slot ability collection and recognition have separate purposes and limits.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/progression-channels.svg)
+![Equipment, finite Runes, scoped raid equipment, a one-slot ability collection and recognition have separate purposes and limits.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/progression-channels.svg)
 
 ## Complementary progression channels
 
@@ -47,6 +47,6 @@ Fixed-ceiling Rune progression and the globally useful one-slot raid repertoire 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/systems/equipment-and-progression.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/systems/equipment-and-progression.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/systems/equipment-and-progression.md)
+> Source: [docs/systems/equipment-and-progression.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/systems/equipment-and-progression.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/systems/equipment-and-progression.md)
 
 </details>

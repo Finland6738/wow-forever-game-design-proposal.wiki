@@ -3,7 +3,8 @@
 - [Complete proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal)
 - [All topics](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Topic-Index)
 
-**PvE — Raids and Dungeons**
+<details>
+<summary>PvE — Raids and Dungeons</summary>
 
 - [Raids](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raids)
 - [World Bosses](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/World-Bosses)
@@ -12,7 +13,10 @@
 - [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons)
 - [Procedural Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Procedural-Dungeons)
 
-**Open World**
+</details>
+
+<details>
+<summary>Open World</summary>
 
 - [Open World](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World)
 - [NPC Invasions and Reconstruction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions)
@@ -20,7 +24,10 @@
 - [Professions and Crafting](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Professions)
 - [New Regions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/New-Regions)
 
-**PvP and Faction Warfare**
+</details>
+
+<details>
+<summary>PvP and Faction Warfare</summary>
 
 - [PvP Overview](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/PvP)
 - [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas)
@@ -29,7 +36,10 @@
 - [Warfare Models and Rules](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models)
 - [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards)
 
-**Character and Progression**
+</details>
+
+<details>
+<summary>Character and Progression</summary>
 
 - [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression)
 - [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes)
@@ -41,6 +51,8 @@
 - [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
 - [Identity Implementation Standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard)
 - [Archetype and Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage)
+
+</details>
 
 <details>
 <summary>Class Dossiers</summary>

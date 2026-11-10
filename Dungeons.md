@@ -28,6 +28,6 @@ For implementation constraints, see the [technical framework](https://github.com
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/02-dungeons-and-challenges.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/02-dungeons-and-challenges.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/02-dungeons-and-challenges.md)
+> Source: [docs/02-dungeons-and-challenges.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/02-dungeons-and-challenges.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/02-dungeons-and-challenges.md)
 
 </details>

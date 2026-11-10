@@ -29,7 +29,7 @@
 
 Start with **ten peoples already represented in Vanilla, The Burning Crusade or Wrath of the Lich King**. Their existing NPC appearance is the visual reference, rather than an invented replacement name. Six original concepts remain below as secondary alternatives. None is an announced playable addition.
 
-![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/identity-development.svg)
+![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/identity-development.svg)
 
 ## Selection policy and historical scope
 
@@ -155,6 +155,6 @@ No race requires prestige rank, prior raid completion or territorial victory to 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races.md)
+> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races.md)
 
 </details>

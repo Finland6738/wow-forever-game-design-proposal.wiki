@@ -17,7 +17,7 @@
 
 The catalog contains **eighteen candidate classes and three talent trees per class**, for **54 tree specifications**. Every family has an individual dossier. The table is a navigation and comparison tool; the full role, resource, state, baseline-action, talent-anchor and acceptance specifications live in those pages.
 
-![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/identity-development.svg)
+![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/identity-development.svg)
 
 ## How to read the class proposals
 
@@ -87,6 +87,6 @@ Document resource pace, state recovery, input load, owner vulnerability, role co
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes.md)
+> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes.md)
 
 </details>

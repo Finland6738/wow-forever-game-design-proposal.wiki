@@ -23,7 +23,7 @@
 
 **Implementation contract:** three Vanilla-style talent trees with one family resource/commitment budget. The [implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) defines the point-grid, hybrid-allocation and evidence work still required.
 
-![Ranged actions gather non-selectable beings without HP; Swarmcaller and Soulbinder provide ranged DPS, while Sporekeeper provides pure support.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/summoner-branches.svg)
+![Ranged actions gather non-selectable beings without HP; Swarmcaller and Soulbinder provide ranged DPS, while Sporekeeper provides pure support.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/summoner-branches.svg)
 
 ## Shared class identity
 
@@ -165,6 +165,6 @@ Measure reserve pacing, active inputs, target-change friction, direct-versus-com
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes/summoner.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/identity/classes/summoner.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/summoner.md)
+> Source: [docs/identity/classes/summoner.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/classes/summoner.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/summoner.md)
 
 </details>

@@ -10,6 +10,9 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 
 ## PvE — Raids and Dungeons
 
+<details>
+<summary>Show topics</summary>
+
 | Topic | What you will find |
 | --- | --- |
 | [Raids](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raids) | Entry, Normal and Veteran, scoped gear, loot and old-raid relevance. |
@@ -19,7 +22,12 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons) | Normalized timed runs, free retries, medals and leaderboard rules. |
 | [Procedural Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Procedural-Dungeons) | World portals, groups of 5–20, generated routes and 1–5 finite floors. |
 
+</details>
+
 ## Open World
+
+<details>
+<summary>Show topics</summary>
 
 | Topic | What you will find |
 | --- | --- |
@@ -29,7 +37,12 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | [Professions and Crafting](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Professions) | Recipes, sidegrades, optional projects, materials and economic limits. |
 | [New Regions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/New-Regions) | Geography, regional identity, new places and long-term world growth. |
 
+</details>
+
 ## PvP and Faction Warfare
+
+<details>
+<summary>Show topics</summary>
 
 | Topic | What you will find |
 | --- | --- |
@@ -40,7 +53,12 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | [Warfare Models and Rules](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models) | Compare faction, city and bivalent designs; targeting, ownership and prototype edge cases. |
 | [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards) | Permanent base objects, live city treatments, allegiance changes and reputation penalties. |
 
+</details>
+
 ## Character and Progression
+
+<details>
+<summary>Show topics</summary>
 
 | Topic | What you will find |
 | --- | --- |
@@ -54,6 +72,8 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition) | Reward matrix, ownership, lockouts, alternatives and economic faucets. |
 | [Identity Implementation Standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) | Ability/state handoff, talent allocation, hybrid review, race asset proof and readiness evidence. |
 | [Archetype and Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage) | Trace thirteen mechanical studies and the supplied archetypes into explicit class trees. |
+
+</details>
 
 ## Class Dossiers
 

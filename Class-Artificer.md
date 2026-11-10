@@ -26,7 +26,7 @@
 
 [← Class catalog](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) · [Roles and specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) · [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)
 
-![The healer heals the player and group; the Artificer repairs independently healthy stationary defenders and summons an extra temporary autonomous puppet.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5333e54d94385eff28846deace5f1610d92eca0d/assets/diagrams/artificer-frontline.svg)
+![The healer heals the player and group; the Artificer repairs independently healthy stationary defenders and summons an extra temporary autonomous puppet.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/artificer-frontline.svg)
 
 **Tree structure:** Puppet Warden (tank), Artillery (ranged DPS) and Field Engineer (pure support). The tank's core constraints are author-selected; the two additional kits below are proposed implementation specifications. Apply the [Vanilla-style talent and evidence contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) before claiming complete tree or hybrid balance.
 
@@ -214,6 +214,6 @@ Before full implementation, specify node ranks, prerequisites, unlock depths, re
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes/artificer.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/identity/classes/artificer.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/artificer.md)
+> Source: [docs/identity/classes/artificer.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/classes/artificer.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/artificer.md)
 
 </details>

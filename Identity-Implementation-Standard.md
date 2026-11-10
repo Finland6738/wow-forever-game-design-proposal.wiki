@@ -84,6 +84,6 @@ Publish the outcome, unresolved defects and the next decision. This makes a doss
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/implementation-standard.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5333e54d94385eff28846deace5f1610d92eca0d/docs/identity/implementation-standard.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/implementation-standard.md)
+> Source: [docs/identity/implementation-standard.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/implementation-standard.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/implementation-standard.md)
 
 </details>
