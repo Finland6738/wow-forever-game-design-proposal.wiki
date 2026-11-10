@@ -9,6 +9,7 @@
 - [Parameter and talent handoff](#parameter-and-talent-handoff)
 - [Race and equipment handoff](#race-and-equipment-handoff)
 - [Evaluation package](#evaluation-package)
+- [Current progression, composition and silhouette gates](#current-progression-composition-and-silhouette-gates)
 
 </details>
 
@@ -81,9 +82,17 @@ For races, capture the same wardrobe on a baseline playable body and the candida
 
 Publish the outcome, unresolved defects and the next decision. This makes a dossier a useful implementation handoff while keeping its evidence level honest.
 
+## Current progression, composition and silhouette gates
+
+The 51-point/31-point-capstone class-tree reference is separate from the one-slot final-boss raid Repertoire. Ordinary class abilities remain normal class tools. Reward talents activate only in matching-difficulty raids; no reward talent is active in open world, any dungeon or PvP. Rune milestones add choices/history, never accumulated stats or cast-count power. The retained raid-entry preset has one lasting permanent budget across new seasons.
+
+Support trades speed for control/safety; no 15–25% numerical target is adopted. Validate both five-player compositions against the same encounters. Group challenges require multiple valid tool combinations without one mandatory specific class; identities need not become identical.
+
+Race equipment keeps ordinary slots and item effects. Wrists, cloaks and gloves may be hidden or visibly adapted; footwear needs anatomy-specific review. Head and weapon presentation must preserve recognizable gear and combat readability. Test silhouette, animations, effects and nameplate information together: gear alone cannot guarantee class recognition. These selected exceptions qualify earlier full-wardrobe ambitions; no asset audit has yet demonstrated them.
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/implementation-standard.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/implementation-standard.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/implementation-standard.md)
+> Source: [docs/identity/implementation-standard.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/implementation-standard.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/implementation-standard.md)
 
 </details>

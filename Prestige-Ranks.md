@@ -11,6 +11,7 @@
 - [Rank ladder and presentation](#rank-ladder-and-presentation)
 - [Rewards and progression boundaries](#rewards-and-progression-boundaries)
 - [Evaluation and unresolved choices](#evaluation-and-unresolved-choices)
+- [Historical and community recognition](#historical-and-community-recognition)
 
 </details>
 
@@ -18,7 +19,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Settlement recognition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/NPC-Invasions)
 
-![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/recognition-domains.svg)
+![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/assets/diagrams/recognition-domains.svg)
 
 ## Recognition without another power system
 
@@ -37,7 +38,7 @@ The requested system resembles a persistent participation record. It must not be
 
 Honor is kept conceptually distinct here; its current mechanics are not redefined or assumed to match a competitive rating. “Roleplay honor” from settlement defense becomes Explorer civic commendations, avoiding two unrelated currencies called Honor.
 
-[Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) are a separate fixed-ceiling numerical system with a history record, not another rank. [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) form a combat-choice collection; the similar name does not make them rewards from the Adventurer participation score. [City service](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) records a specific allegiance rather than adding another general-purpose participation ladder.
+[Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) record completion milestones and targeted unlocks, without numerical stat growth or another rank. [Adventurer raid talents](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) are a separate one-slot collection active only in matching-difficulty raids, not a reward from Adventurer participation score. [City service](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) records a specific allegiance rather than another general-purpose ladder.
 
 ## Adventurer: a simple starting score
 
@@ -124,9 +125,13 @@ Test whether all roles receive comparable eligibility, whether old content becom
 
 Thresholds, repeat windows, completion recognition, discoverable objectives and account presentation remain open. A combat contribution model cannot be declared fair from its formula alone; inspect ordinary logs, edge cases and player feedback before awarding permanent progression at scale.
 
+## Historical and community recognition
+
+Recognize long-term contribution through historical titles, city decorations, winner monuments, accomplishment registers and earned exclusive visual variants. Reward variety, demonstrated mastery and meaningful community work. No daily task circuit or compulsory power grind is required; monuments need transparent criteria, persistence and display-capacity rules. Competitive seasonal standing can change without erasing the historical record.
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/08-prestige-ranks.md)
+> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/08-prestige-ranks.md)
 
 </details>

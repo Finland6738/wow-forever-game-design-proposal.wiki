@@ -29,7 +29,7 @@ The [prestige ranks](https://github.com/Finland6738/wow-forever-game-design-prop
 
 The baseline must include more than visible item level: weapon damage, armor, primary and secondary stats, proc effects, enchantments, consumables, relevant profession benefits and any combat-relevant permanent unlocks all affect effective power. A theoretical budget requires encounter and class testing to become a credible balance target.
 
-The permanent envelope now includes [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) with a fixed lifetime ceiling. The separate [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) also lets players learn useful abilities from historical raids and equip one beyond its source raid. Direct entry does not promise an identical optimized ability library: old raids can remain practical collection goals without a sequential item-level ladder.
+At level 60 an accessible transition earns the lasting [raid-entry preset](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset), the default budget for each new raid season. [Rune milestones](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) grant no statistics. Final-boss [raid talents](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) are permanently owned choices, active only in matching-difficulty raids. Old raids remain useful without a sequential item-level climb.
 
 ## Why use permanent gear with contextual bonuses?
 
@@ -81,17 +81,17 @@ A shared progression allowance could reduce double farming, but might also penal
 
 ## Independent Normal and Veteran paths
 
-![Normal and Veteran have separate contextual equipment tracks and each teaches only its own ability; both earned options share a one-slot repertoire.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/raid-difficulties.svg)
+![Normal and Veteran have separate contextual equipment tracks and each teaches only its own ability; both earned options share a one-slot repertoire.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/assets/diagrams/raid-difficulties.svg)
 
 Normal targets groups who want to experience the complete raid with basic preparation and coordination. Accessibility requires readable mechanics, understandable feedback and recoverable mistakes. It cannot promise a 100% completion rate for all groups.
 
 Veteran targets organized guilds that want more demanding progression with a manageable mechanic set. The desired feel is deliberate tactical coordination, class identity and meaningful personal responsibility. It should be playable using clear built-in information; external tools must not be assumed to solve intentionally opaque mechanics.
 
-The four-to-eight-week progression goal is a cohort-based tuning hypothesis. It depends on player skill, attendance, raid size and schedule. Avoid enforced calendar gates intended solely to make the raid last that long.
+The selected reference is **1–2 months of mechanical progression** for the appropriately prepared target guild, without forced waiting or usage grinding. Normal aims to be approachable for roughly 70% of the relevant raiding-guild cohort, Veteran for roughly 30%. These are design accessibility/progression targets, not measured clear rates, mutually exclusive populations or entry quotas. Define the cohort and completion milestone in testing. The author cites Ulduar hard modes as a historical upper difficulty reference; this is a qualitative compass, not proven encounter equivalence. Avoid excessive mechanical clutter.
 
 Normal and Veteran begin from the same permanent baseline and maintain separate contextual budgets. Veteran may have more involved local equipment combinations and additional prestige rewards. Its stronger or more specialized local effects do not escape into Normal or future updates.
 
-Equipment-track independence also applies to less obvious item/currency sources. Global repertoire rewards are a separate channel: each difficulty teaches only its own ability, and collecting both requires both completions.
+Equipment-track independence also applies to less obvious item/currency sources. Raid-only repertoire rewards are a separate channel: each difficulty teaches only its own ability, and collecting both requires both completions.
 
 | Potential leak | Required policy |
 | --- | --- |
@@ -143,6 +143,6 @@ The [technical acceptance matrix](https://github.com/Finland6738/wow-forever-gam
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/01-progression-and-raids.md)
+> Source: [docs/01-progression-and-raids.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/01-progression-and-raids.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/01-progression-and-raids.md)
 
 </details>

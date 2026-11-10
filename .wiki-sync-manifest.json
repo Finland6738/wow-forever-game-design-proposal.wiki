@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "source_commit": "5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426",
+  "source_commit": "21dd4e4d63ccb366a5a0078406ad5740ae9d8093",
   "pages": [
     "Adventurer-Abilities.md",
     "Archetype-And-Mechanic-Coverage.md",
@@ -29,6 +29,7 @@
     "Class-Witch.md",
     "Classes.md",
     "Contributing.md",
+    "Current-Contract-Review.md",
     "Design-Readiness-Review.md",
     "Documentation-Index.md",
     "Dungeons.md",
@@ -37,6 +38,7 @@
     "Faction-Warfare.md",
     "Forum-Summary.md",
     "Glossary-And-Decisions.md",
+    "Group-Tools-And-Class-Identity.md",
     "Heroic-Dungeons.md",
     "Home.md",
     "Identity-Implementation-Standard.md",
@@ -61,6 +63,7 @@
     "Race-Quilboar.md",
     "Race-Tuskarr.md",
     "Races.md",
+    "Raid-Entry-Preset.md",
     "Raids.md",
     "References.md",
     "Reports-Under-Review.md",

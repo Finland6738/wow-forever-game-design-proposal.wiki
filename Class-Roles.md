@@ -12,6 +12,7 @@
 - [Questions for the next design review](#questions-for-the-next-design-review)
   - [Decisions recorded from the author](#decisions-recorded-from-the-author)
   - [Open choices to resolve through examples](#open-choices-to-resolve-through-examples)
+- [Class identity and alternative solutions](#class-identity-and-alternative-solutions)
 
 </details>
 
@@ -47,7 +48,7 @@ Both of these compositions must be viable in ordinary five-player content:
 
 There is **no sixth player slot and no compulsory support slot**. Viable means a reasonably prepared group can finish the intended encounters, not that every composition must have identical speed, safety or tactics. A support lineup may gain control and recovery room while losing direct damage. If boss checks make that loss insurmountable, the role or encounter has failed the test.
 
-**Selected ordinary-play trade-off:** the support lineup is generally a little slower, with more control and safety. This is an intended aggregate trade-off, not a rule forcing every individual run to be slower. Exact tolerance remains open. Timed Challenge and Arena treatment require separate evaluation; no hidden encounter-health reduction compensates for the selected lineup.
+**Selected ordinary-play trade-off:** the support lineup is generally a little slower, with more control and safety. This is an intended aggregate trade-off, not a rule forcing every individual run to be slower. Exact tolerance remains open. The discussed 15–25% time/wipe figures are not adopted targets; buffs, debuffs and control should make execution smoother while the direct-damage slot is sacrificed. Timed Challenge and Arena treatment require separate evaluation; no hidden encounter-health reduction compensates for the selected lineup.
 
 The same dungeon should not arbitrarily lower boss health when a support joins: that hides whether the role works and creates roster-change exploits. Test both groups against the same ordinary encounter. A future difficulty-specific rule requires a separate explicit decision.
 
@@ -119,9 +120,13 @@ The selected Summoner direction contains **Swarmcaller, Soulbinder and Sporekeep
 
 These are continuing design questions, not approval gates for keeping the documentation current. Numerical suggestions remain prototypes until tested and discussed.
 
+## Class identity and alternative solutions
+
+The author selected multiple valid group solutions, without requiring a specific class for an encounter. This does not give every class every tool. See [concrete examples](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Group-Tools-And-Class-Identity).
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/class-roles-and-specializations.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/class-roles-and-specializations.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/class-roles-and-specializations.md)
+> Source: [docs/identity/class-roles-and-specializations.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/class-roles-and-specializations.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/class-roles-and-specializations.md)
 
 </details>

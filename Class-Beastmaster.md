@@ -15,6 +15,7 @@
 - [Implementation parameters and interface](#implementation-parameters-and-interface)
 - [Acceptance scenes](#acceptance-scenes)
 - [Implementation handoff and open decisions](#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](#shared-progression-boundary)
 
 </details>
 
@@ -108,7 +109,7 @@ Target death, owner death, encounter reset, dispel and reconnect must use publis
 
 Packleader is melee damage, Wildbond is ranged damage and Trailwarden is pure support. Mounted/dismounted damage transfer is assigned to Cavalier/Beast Rider; this family focuses on pack assignments instead.
 
-Apply permanent equipment, finite Runes and the one-slot Adventurer Repertoire through the same effective-power review. Normal/Veteran contextual bonuses stay in scope. Owned effects inherit the approved normalized profile, and valid control/protection/objective contribution receives owner-level credit without multiplying player shares.
+Apply permanent equipment, milestone Rune unlocks and the one-slot Adventurer Repertoire through the same effective-power review. Normal/Veteran contextual bonuses stay in scope. Owned effects inherit the approved normalized profile, and valid control/protection/objective contribution receives owner-level credit without multiplying player shares.
 
 ## Implementation parameters and interface
 
@@ -131,9 +132,13 @@ The first deliverable is the shared resource/state loop plus the three baseline 
 
 The final point grid, coefficients, equipment restrictions, animation/effect costs, race/class matrix and competitive policies remain open. Review measured output, survival, resource pressure, input load, readability and group access before promoting this specification to a validated implementation candidate. The [standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) defines the evidence gate.
 
+## Shared progression boundary
+
+These are ordinary class talent-tree abilities, usable according to their own combat rules. The separate final-boss Adventurer Repertoire reward slot works only in matching-difficulty raids (Normal to Normal, Veteran to Veteran), never in dungeons, open world or PvP. Rune milestone records grant no cumulative combat statistics. Apply the [shared implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) to this kit and its hybrids.
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes/beastmaster.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/classes/beastmaster.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/beastmaster.md)
+> Source: [docs/identity/classes/beastmaster.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/classes/beastmaster.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/beastmaster.md)
 
 </details>

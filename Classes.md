@@ -17,7 +17,7 @@
 
 The catalog contains **eighteen candidate classes and three talent trees per class**, for **54 tree specifications**. Every family has an individual dossier. The table is a navigation and comparison tool; the full role, resource, state, baseline-action, talent-anchor and acceptance specifications live in those pages.
 
-![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/identity-development.svg)
+![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/assets/diagrams/identity-development.svg)
 
 ## How to read the class proposals
 
@@ -73,20 +73,20 @@ The latest attachment repeats the first nine studies; four additional studies we
 | Blood resource and transformation | [Hemomancer / Nightform](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer#nightform) | Bounded health substitution/upkeep; no infinite drain or unrestricted flight |
 | Parries and partnered follow-ups | [Warden / Duelist](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#duelist) | Independent viability; teammate timing optional and no duplicated payload |
 | Ammunition and precision release | [Gunslinger / Sharpshooter](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger#sharpshooter) | Latency-tolerant timing and explicit reload cancellation |
-| School selection and enhanced spell | [Runemaster / Rune Scholar](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#rune-scholar) | One class-sigil enhancement; separate from permanent Rune statistics |
+| School selection and enhanced spell | [Runemaster / Rune Scholar](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#rune-scholar) | One class-sigil enhancement; separate from completion-based Rune milestones |
 | Mounted/foot companion and damage transfer | [Cavalier / Beast Rider](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier#beast-rider) | Capped debt, indoor fallback and no free reset by mounting |
 
 ## Shared balance and development gates
 
 Every class dossier defines its three trees; most require author review of the proposed kit choices before implementation validation. Establish one complete representative loop first, then compare the other trees and hybrid allocations. Shared themes are allowed; identical decisions with different colors are insufficient.
 
-Permanent equipment, fixed Rune development, scoped raid effects, the one-slot repertoire, owned entities and support effects belong in one effective-power review. A class or racial package cannot become a mandatory party member or an exception to normalization. See [roles](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) and the [implementation evidence gate](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#evaluation-package).
+Permanent equipment, milestone-based Rune unlocks, scoped raid effects, the one-slot repertoire, owned entities and support effects belong in one effective-power review. A class or racial package cannot become a mandatory party member or an exception to normalization. See [roles](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) and the [implementation evidence gate](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#evaluation-package).
 
 Document resource pace, state recovery, input load, owner vulnerability, role contribution, animation/equipment coverage, performance and counterplay. A professional handoff identifies what is specified and what needs evidence; it does not claim engine or production readiness from prose alone.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes.md)
+> Source: [docs/identity/classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes.md)
 
 </details>

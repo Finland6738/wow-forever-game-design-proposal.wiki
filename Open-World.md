@@ -43,6 +43,6 @@ Evaluate obligations as players experience them. An activity can be technically 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/03-world-and-professions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/03-world-and-professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/03-world-and-professions.md)
+> Source: [docs/03-world-and-professions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/03-world-and-professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/03-world-and-professions.md)
 
 </details>

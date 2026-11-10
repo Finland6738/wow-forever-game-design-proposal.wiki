@@ -65,6 +65,6 @@ For substantial changes, use a `codex/` branch or another descriptive contributo
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CONTRIBUTING.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/CONTRIBUTING.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CONTRIBUTING.md)
+> Source: [CONTRIBUTING.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/CONTRIBUTING.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CONTRIBUTING.md)
 
 </details>

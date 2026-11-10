@@ -18,6 +18,8 @@
 
 Review date: **10 November 2026**. This review records remaining work and three newly selected working constraints. It does not adopt every proposed class kit or assert engine validation.
 
+> **Historical review snapshot:** the v0.11 clarification supersedes finite-stat Runes, globally active raid rewards and the one-route city-change assumption. Use the [current clarification](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review) and canonical system pages. Remaining evidence gaps still apply.
+
 ## Assessment
 
 Topic coverage is broad: eighteen class dossiers, 54 tree outlines, ten established race dossiers and the main endgame systems have reading paths. Implementation detail remains uneven. Most tree outlines define three baseline actions and talent directions rather than a complete playable toolkit and allocated talent grid.
@@ -86,6 +88,6 @@ These questions are design choices and evidence requests. Unanswered items remai
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/proposals/design-readiness-review.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/proposals/design-readiness-review.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/proposals/design-readiness-review.md)
+> Source: [docs/proposals/design-readiness-review.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/proposals/design-readiness-review.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/proposals/design-readiness-review.md)
 
 </details>

@@ -44,6 +44,6 @@ Measure actual faction participation and control duration, including low-populat
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/open-world-pvp.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/activities/open-world-pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/open-world-pvp.md)
+> Source: [docs/activities/open-world-pvp.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/activities/open-world-pvp.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/open-world-pvp.md)
 
 </details>

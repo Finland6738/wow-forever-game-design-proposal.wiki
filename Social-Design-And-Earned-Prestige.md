@@ -85,6 +85,6 @@ These principles guide design review. They do not replace playtests, player disa
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/10-social-design-and-earned-prestige.md)
+> Source: [docs/10-social-design-and-earned-prestige.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/10-social-design-and-earned-prestige.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/10-social-design-and-earned-prestige.md)
 
 </details>

@@ -14,6 +14,7 @@
 - [Orders, recovery and target changes](#orders-recovery-and-target-changes)
 - [Technical presentation and readability](#technical-presentation-and-readability)
 - [Prototype acceptance scenes](#prototype-acceptance-scenes)
+- [Shared progression boundary](#shared-progression-boundary)
 
 </details>
 
@@ -23,7 +24,7 @@
 
 **Implementation contract:** three Vanilla-style talent trees with one family resource/commitment budget. The [implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) defines the point-grid, hybrid-allocation and evidence work still required.
 
-![Ranged actions gather non-selectable beings without HP; Swarmcaller and Soulbinder provide ranged DPS, while Sporekeeper provides pure support.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/summoner-branches.svg)
+![Ranged actions gather non-selectable beings without HP; Swarmcaller and Soulbinder provide ranged DPS, while Sporekeeper provides pure support.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/assets/diagrams/summoner-branches.svg)
 
 ## Shared class identity
 
@@ -145,7 +146,7 @@ Separate the gameplay reserve and ordered effects from decorative followers. A s
 
 Show gathered reserve, committed groups, selected target and impending release clearly. Give opponents a readable major attack signal without covering a raid in twenty nameplates per caster. Summons do not create collision walls or independent objective bodies merely because they are visible.
 
-Apply approved equipment, finite Rune, repertoire and normalization rules once through the owner. No copied attack should multiply a proc, a participation claim or a scoped raid effect once per decorative insect. Entity counts cannot bypass the power envelope.
+Apply approved equipment, milestone Rune, repertoire and normalization rules once through the owner. No copied attack should multiply a proc, a participation claim or a scoped raid effect once per decorative insect. Entity counts cannot bypass the power envelope.
 
 ## Prototype acceptance scenes
 
@@ -162,9 +163,13 @@ Apply approved equipment, finite Rune, repertoire and normalization rules once t
 
 Measure reserve pacing, active inputs, target-change friction, direct-versus-companion output, PvP response windows and visual density. A shared accumulation mechanic alone does not prove that three branches are fun or balanced.
 
+## Shared progression boundary
+
+These are ordinary class talent-tree abilities, usable according to their own combat rules. The separate final-boss Adventurer Repertoire reward slot works only in matching-difficulty raids (Normal to Normal, Veteran to Veteran), never in dungeons, open world or PvP. Rune milestone records grant no cumulative combat statistics. Apply the [shared implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) to this kit and its hybrids.
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/classes/summoner.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/classes/summoner.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/summoner.md)
+> Source: [docs/identity/classes/summoner.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/classes/summoner.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/classes/summoner.md)
 
 </details>

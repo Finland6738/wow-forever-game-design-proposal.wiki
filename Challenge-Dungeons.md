@@ -8,6 +8,7 @@
 - [Party changes, disconnects and resets](#party-changes-disconnects-and-resets)
 - [Leaderboard integrity and longevity](#leaderboard-integrity-and-longevity)
 - [Pilot scope and open decisions](#pilot-scope-and-open-decisions)
+- [Group-led start and historical reference](#group-led-start-and-historical-reference)
 
 </details>
 
@@ -17,7 +18,7 @@
 
 Normalized timed five-player dungeons with keyless entry, free retries, medals and records. This page covers the complete Challenge rule set; untimed tactical play belongs to [Heroic Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Heroic-Dungeons).
 
-![Normalize the group, confirm a roster, complete and validate a timed run, then freely reset and improve for medals and standings.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/challenge-loop.svg)
+![Normalize the group, confirm a roster, complete and validate a timed run, then freely reset and improve for medals and standings.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/assets/diagrams/challenge-loop.svg)
 
 ## Challenge Mode rules
 
@@ -43,7 +44,7 @@ This sacrifices some unrestricted equipment experimentation in exchange for a mo
 
 Specify weapon damage, armor, primary/secondary stats, caps, procs, set effects, enchants, consumables, profession benefits and pets. Disable all contextual raid bonuses and external territorial buffs. Either normalize relevant permanent unlocks to the profile or make their equivalent available within the mode.
 
-The fixed [Rune allowance](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) and permanent [Adventurer Repertoire](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) must be covered explicitly. Their ordinary-gameplay ownership does not automatically enable them outside the approved competitive profile. Repertoire integration is still under review; no new earned option may silently bypass normalization.
+[Rune milestones](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) grant no numerical power. Final-boss [raid talents](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) are inactive in Challenge, not conditionally inherited from the player's raid library. Ordinary class talents, equipment and effects still use the approved profile.
 
 If a previously unknown effect appears, use an approved replacement or prevent a ranked start with a clear explanation. Do not silently leave an unreviewed item at full power.
 
@@ -75,9 +76,13 @@ Open questions include medal thresholds, death penalties, equipment changes duri
 
 Measure medal completion, composition diversity, ranked abandonment, restart friction, exploit frequency and whether players feel compelled to farm unrelated content before participating.
 
+## Group-led start and historical reference
+
+The selected experience is to form a five-player group, travel to the dungeon, confirm readiness/start, reset freely between attempts and inspect medals, personal bests and leaderboards. The author names Pandaria Challenge Modes as the reference. Blizzard describes the historical group/console/timer/medal/leaderboard structure in its [official overview](https://news.blizzard.com/en-gb/article/24221824/scenarios-challenge-modes-in-mists-of-pandaria-classic). The proposal keeps its own keyless, free-retry and full-effect normalization rules; it does not import historical gear rewards or assume every original reset detail is reproduced.
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/challenge-dungeons.md)
+> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/activities/challenge-dungeons.md)
 
 </details>

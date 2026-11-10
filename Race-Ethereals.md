@@ -11,6 +11,7 @@
 - [Customization and cultural direction](#customization-and-cultural-direction)
 - [Acceptance scenes](#acceptance-scenes)
 - [Evaluation handoff](#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](#selected-silhouette-and-equipment-exception-policy)
 
 </details>
 
@@ -26,7 +27,7 @@
 
 **Fantasy:** an energy-bound traveler whose wrappings, equipment and controlled luminosity remain recognizable from the early model. The goal is not to turn every item into an unrelated bandage costume.
 
-**Equipment proposal:** retain standard slots. Test chest, leg and robe surfaces against the translucent body, then stable anchors for shoulders, helmets, gloves, boots, weapons and a cloak. A full suit must remain visible without erasing the wrapped-energy silhouette. Lighting and spell effects must not make the character unreadable to opponents.
+**Equipment proposal:** retain standard slots. Test chest, leg and robe surfaces against the translucent body, then stable anchors for shoulders, helmets, gloves, boots, weapons and a cloak. The suit must remain recognizable without erasing the wrapped-energy silhouette, with the documented wrist/cloak/glove exceptions below. Lighting and spell effects must not make the character unreadable to opponents.
 
 **Story proposal:** a small expedition or trading delegation establishes local relationships. Its arrival route and membership need writing; this does not assign the whole Consortium to a faction.
 
@@ -85,9 +86,13 @@ The character-art team owns mesh/rig/attachment evidence; animation owns player-
 
 Before advancing, provide the asset audit, defect list, supported body options, approved armor exceptions, race/class matrix, starting-experience dependencies and test captures. The dossier is ready to guide that evaluation; production readiness requires the evidence defined in the [implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard).
 
+## Selected silhouette and equipment exception policy
+
+Wrist items, cloaks and gloves may be hidden or anatomically varied where needed; document every exception. Footwear is audited per anatomy and has no blanket invisibility approval. Head and weapon presentation are key audit requirements: preserve readable headgear/weapon identity, casting source and the wider class signals in PvP. Gear silhouette alone cannot prove class recognition, so test poses, effects, movement and authoritative nameplate/faction cues too. These requirements revise any earlier all-items-visible assumption; they do not erase slot effects or item ownership.
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/races/ethereals.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/races/ethereals.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races/ethereals.md)
+> Source: [docs/identity/races/ethereals.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/races/ethereals.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races/ethereals.md)
 
 </details>

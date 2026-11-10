@@ -51,6 +51,8 @@
 - [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
 - [Identity Implementation Standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard)
 - [Archetype and Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage)
+- [Raid Entry Preset](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset)
+- [Group Tools and Class Identity](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Group-Tools-And-Class-Identity)
 
 </details>
 
@@ -112,5 +114,6 @@
 - [Wiki Maintenance](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Wiki-Maintenance)
 - [Asset Notes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Asset-Notes)
 - [Forum Summary Draft](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Forum-Summary)
+- [Current Twelve-Point Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review)
 
 </details>

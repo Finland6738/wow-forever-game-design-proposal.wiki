@@ -43,7 +43,7 @@ These are adaptations into a persistent group MMO with the selected power and ro
 | --- | --- | --- | --- |
 | M10 — Parries and partnered follow-ups | [Warden / Duelist](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#duelist) | Prepare a response, counter and choose the follow-up moment | No mandatory named partner class. A teammate may trigger the same bounded seal payload; the tree remains viable independently |
 | M11 — Ammunition and deliberate precision release | [Gunslinger / Sharpshooter](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger#sharpshooter) | Spend ammunition, aim, release and recover through reload/reposition | Latency-tolerant timing; an imperfect release retains useful output. Reload cancellation cannot duplicate ammunition |
-| M12 — School choice then an enhanced spell | [Runemaster / Rune Scholar](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#rune-scholar) | Choose a school and consume a prepared class-sigil enhancement | Nature/Arcane/Holy palette is proposed for review. No full three-role kit, redundant input requirement or connection to permanent Rune-stat growth |
+| M12 — School choice then an enhanced spell | [Runemaster / Rune Scholar](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#rune-scholar) | Choose a school and consume a prepared class-sigil enhancement | Nature/Arcane/Holy palette is proposed for review. No full three-role kit, redundant input requirement or connection to the completion-based Rune milestone record |
 | M13 — Mounted/foot companion play with transferred damage | [Cavalier / Beast Rider](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier#beast-rider) | Decide when to ride, separate and regroup while managing companion risk | Capped damage debt, viable indoor fallback and no free full recovery through mounting. Beastmaster retains pack assignments instead of duplicating this tree |
 
 ## Tabletop-style archetype coverage
@@ -75,6 +75,6 @@ This register makes coverage reviewable. It cannot turn an untested concept into
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/mechanic-coverage.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/mechanic-coverage.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/mechanic-coverage.md)
+> Source: [docs/identity/mechanic-coverage.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/mechanic-coverage.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/mechanic-coverage.md)
 
 </details>

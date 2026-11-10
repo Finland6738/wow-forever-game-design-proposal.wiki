@@ -40,6 +40,7 @@ Browse by subject, then jump directly to a section.
 - [Party changes, disconnects and resets](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons#party-changes-disconnects-and-resets)
 - [Leaderboard integrity and longevity](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons#leaderboard-integrity-and-longevity)
 - [Pilot scope and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons#pilot-scope-and-open-decisions)
+- [Group-led start and historical reference](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Challenge-Dungeons#group-led-start-and-historical-reference)
 
 ### [Procedural Dungeons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Procedural-Dungeons)
 
@@ -100,7 +101,10 @@ Browse by subject, then jump directly to a section.
 ### [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas)
 
 - [Identity and scope](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas#identity-and-scope)
-- [Competitive boundaries](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas#competitive-boundaries)
+- [Queue topology](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas#queue-topology)
+- [Rating and visible progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas#rating-and-visible-progression)
+- [Matchmaking, integrity and recovery](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas#matchmaking-integrity-and-recovery)
+- [Combat boundaries](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas#combat-boundaries)
 
 ### [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World-PvP)
 
@@ -111,6 +115,7 @@ Browse by subject, then jump directly to a section.
 
 - [Preferred prototype: ordinary factions with voluntary city rivalry](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare#preferred-prototype-ordinary-factions-with-voluntary-city-rivalry)
 - [Capture camps and small forts](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare#capture-camps-and-small-forts)
+- [Ownership and visual transformation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare#ownership-and-visual-transformation)
 - [City-service reputation and rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare#city-service-reputation-and-rewards)
 - [Warfare flag and ordinary PvP are separate](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare#warfare-flag-and-ordinary-pvp-are-separate)
 - [Changing standards and leaving combat](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare#changing-standards-and-leaving-combat)
@@ -131,12 +136,10 @@ Browse by subject, then jump directly to a section.
 
 ### [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards)
 
-- [Selected direction, conditional on city service](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#selected-direction-conditional-on-city-service)
+- [Selected direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#selected-direction)
+- [Two city-change routes chosen by the player](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#two-city-change-routes-chosen-by-the-player)
+- [Quarantine boundaries and anti-abuse](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#quarantine-boundaries-and-anti-abuse)
 - [Base ownership and live eligibility](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#base-ownership-and-live-eligibility)
-- [Switching service is not toggling combat](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#switching-service-is-not-toggling-combat)
-- [A percentage loss does not guarantee a reset below rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#a-percentage-loss-does-not-guarantee-a-reset-below-rewards)
-- [Why use a commitment cost carefully?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#why-use-a-commitment-cost-carefully)
-- [Art and gameplay boundaries](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#art-and-gameplay-boundaries)
 - [Evaluation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards#evaluation)
 
 ## Character and Progression
@@ -145,30 +148,26 @@ Browse by subject, then jump directly to a section.
 
 - [Complementary progression channels](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression#complementary-progression-channels)
 - [Starting and returning](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression#starting-and-returning)
-- [Effective power includes effects](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression#effective-power-includes-effects)
-- [Selected directions and remaining decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression#selected-directions-and-remaining-decisions)
+- [Effective power and local progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression#effective-power-and-local-progression)
 
 ### [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes)
 
 - [Selected direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#selected-direction)
-- [A finite journey, then a permanent record](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#a-finite-journey-then-a-permanent-record)
-- [Earning progress](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#earning-progress)
-- [Budget and raid preparation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#budget-and-raid-preparation)
-- [History without another prestige ladder](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#history-without-another-prestige-ladder)
-- [Competitive activities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#competitive-activities)
-- [Technical and abuse controls](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#technical-and-abuse-controls)
-- [Evaluation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#evaluation)
+- [Milestones and targeted rewards](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#milestones-and-targeted-rewards)
+- [Eligibility and anti-farming](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#eligibility-and-anti-farming)
+- [Power and competitive boundaries](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#power-and-competitive-boundaries)
+- [Interface and evaluation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes#interface-and-evaluation)
 
 ### [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities)
 
 - [Selected direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#selected-direction)
-- [The revised access promise](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#the-revised-access-promise)
 - [Working acquisition model](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#working-acquisition-model)
+- [The revised access promise](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#the-revised-access-promise)
 - [One equipped option](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#one-equipped-option)
 - [Switching outside combat](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#switching-outside-combat)
-- [Global use and competitive profiles](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#global-use-and-competitive-profiles)
-- [Relationship with Masteries and prestige](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#relationship-with-masteries-and-prestige)
+- [World, dungeons and competition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#world-dungeons-and-competition)
 - [Sustaining old raids](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#sustaining-old-raids)
+- [Acceptance cases](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities#acceptance-cases)
 
 ### [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks)
 
@@ -180,6 +179,7 @@ Browse by subject, then jump directly to a section.
 - [Rank ladder and presentation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks#rank-ladder-and-presentation)
 - [Rewards and progression boundaries](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks#rewards-and-progression-boundaries)
 - [Evaluation and unresolved choices](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks#evaluation-and-unresolved-choices)
+- [Historical and community recognition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks#historical-and-community-recognition)
 
 ### [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races)
 
@@ -220,6 +220,7 @@ Browse by subject, then jump directly to a section.
 - [Questions for the next design review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#questions-for-the-next-design-review)
   - [Decisions recorded from the author](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#decisions-recorded-from-the-author)
   - [Open choices to resolve through examples](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#open-choices-to-resolve-through-examples)
+- [Class identity and alternative solutions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles#class-identity-and-alternative-solutions)
 
 ### [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
 
@@ -239,6 +240,7 @@ Browse by subject, then jump directly to a section.
 - [Parameter and talent handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#parameter-and-talent-handoff)
 - [Race and equipment handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#race-and-equipment-handoff)
 - [Evaluation package](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#evaluation-package)
+- [Current progression, composition and silhouette gates](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#current-progression-composition-and-silhouette-gates)
 
 ### [Archetype and Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage)
 
@@ -247,6 +249,19 @@ Browse by subject, then jump directly to a section.
 - [Four additional studies from the earlier brief](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage#four-additional-studies-from-the-earlier-brief)
 - [Tabletop-style archetype coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage#tabletop-style-archetype-coverage)
 - [Handoff gaps that remain explicit](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage#handoff-gaps-that-remain-explicit)
+
+### [Raid Entry Preset](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset)
+
+- [A finite transition after level 60](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset#a-finite-transition-after-level-60)
+- [Ownership and new seasons](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset#ownership-and-new-seasons)
+- [Presentation and controls](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset#presentation-and-controls)
+- [Acceptance cases](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset#acceptance-cases)
+
+### [Group Tools and Class Identity](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Group-Tools-And-Class-Identity)
+
+- [What the design question means](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Group-Tools-And-Class-Identity#what-the-design-question-means)
+- [Concrete examples](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Group-Tools-And-Class-Identity#concrete-examples)
+- [What still needs specification](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Group-Tools-And-Class-Identity#what-still-needs-specification)
 
 ## Class Dossiers
 
@@ -264,6 +279,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Bard#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Bard#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Bard#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Bard#shared-progression-boundary)
 
 ### [Alchemist](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Alchemist)
 
@@ -279,6 +295,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Alchemist#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Alchemist#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Alchemist#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Alchemist#shared-progression-boundary)
 
 ### [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)
 
@@ -293,6 +310,7 @@ Browse by subject, then jump directly to a section.
 - [Orders, recovery and target changes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner#orders-recovery-and-target-changes)
 - [Technical presentation and readability](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner#technical-presentation-and-readability)
 - [Prototype acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner#prototype-acceptance-scenes)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner#shared-progression-boundary)
 
 ### [Inquisitor](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Inquisitor)
 
@@ -308,6 +326,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Inquisitor#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Inquisitor#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Inquisitor#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Inquisitor#shared-progression-boundary)
 
 ### [Oracle](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Oracle)
 
@@ -323,6 +342,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Oracle#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Oracle#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Oracle#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Oracle#shared-progression-boundary)
 
 ### [Witch](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Witch)
 
@@ -338,6 +358,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Witch#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Witch#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Witch#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Witch#shared-progression-boundary)
 
 ### [Investigator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Investigator)
 
@@ -353,6 +374,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Investigator#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Investigator#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Investigator#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Investigator#shared-progression-boundary)
 
 ### [Spellblade](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Spellblade)
 
@@ -368,6 +390,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Spellblade#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Spellblade#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Spellblade#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Spellblade#shared-progression-boundary)
 
 ### [Gunslinger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger)
 
@@ -383,6 +406,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger#shared-progression-boundary)
 
 ### [Cavalier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier)
 
@@ -398,6 +422,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier#shared-progression-boundary)
 
 ### [Necromancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Necromancer)
 
@@ -413,6 +438,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Necromancer#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Necromancer#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Necromancer#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Necromancer#shared-progression-boundary)
 
 ### [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer)
 
@@ -432,6 +458,7 @@ Browse by subject, then jump directly to a section.
   - [Artillery](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer#artillery)
   - [Field Engineer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer#field-engineer)
 - [Shared deployment and mixed-tree allocation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer#shared-deployment-and-mixed-tree-allocation)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer#shared-progression-boundary)
 
 ### [Warden](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden)
 
@@ -447,6 +474,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#shared-progression-boundary)
 
 ### [Dark Ranger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Dark-Ranger)
 
@@ -462,6 +490,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Dark-Ranger#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Dark-Ranger#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Dark-Ranger#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Dark-Ranger#shared-progression-boundary)
 
 ### [Runemaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster)
 
@@ -477,6 +506,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster#shared-progression-boundary)
 
 ### [Beastmaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Beastmaster)
 
@@ -492,6 +522,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Beastmaster#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Beastmaster#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Beastmaster#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Beastmaster#shared-progression-boundary)
 
 ### [Hemomancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer)
 
@@ -507,6 +538,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer#shared-progression-boundary)
 
 ### [Martial Adept](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Martial-Adept)
 
@@ -522,6 +554,7 @@ Browse by subject, then jump directly to a section.
 - [Implementation parameters and interface](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Martial-Adept#implementation-parameters-and-interface)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Martial-Adept#acceptance-scenes)
 - [Implementation handoff and open decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Martial-Adept#implementation-handoff-and-open-decisions)
+- [Shared progression boundary](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Martial-Adept#shared-progression-boundary)
 
 ## Race Dossiers
 
@@ -535,6 +568,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ethereals#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ethereals#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ethereals#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ethereals#selected-silhouette-and-equipment-exception-policy)
 
 ### [Ogres](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ogres)
 
@@ -546,6 +580,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ogres#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ogres#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ogres#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ogres#selected-silhouette-and-equipment-exception-policy)
 
 ### [Naga](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Naga)
 
@@ -557,6 +592,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Naga#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Naga#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Naga#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Naga#selected-silhouette-and-equipment-exception-policy)
 
 ### [Classic Worgen](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Classic-Worgen)
 
@@ -568,6 +604,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Classic-Worgen#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Classic-Worgen#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Classic-Worgen#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Classic-Worgen#selected-silhouette-and-equipment-exception-policy)
 
 ### [Quilboar / Razormane](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Quilboar)
 
@@ -579,6 +616,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Quilboar#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Quilboar#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Quilboar#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Quilboar#selected-silhouette-and-equipment-exception-policy)
 
 ### [Kobolds](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Kobolds)
 
@@ -590,6 +628,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Kobolds#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Kobolds#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Kobolds#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Kobolds#selected-silhouette-and-equipment-exception-policy)
 
 ### [Gnolls](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Gnolls)
 
@@ -601,6 +640,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Gnolls#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Gnolls#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Gnolls#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Gnolls#selected-silhouette-and-equipment-exception-policy)
 
 ### [Furbolgs](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Furbolgs)
 
@@ -612,6 +652,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Furbolgs#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Furbolgs#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Furbolgs#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Furbolgs#selected-silhouette-and-equipment-exception-policy)
 
 ### [Arakkoa](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Arakkoa)
 
@@ -623,6 +664,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Arakkoa#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Arakkoa#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Arakkoa#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Arakkoa#selected-silhouette-and-equipment-exception-policy)
 
 ### [Tuskarr](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Tuskarr)
 
@@ -634,6 +676,7 @@ Browse by subject, then jump directly to a section.
 - [Customization and cultural direction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Tuskarr#customization-and-cultural-direction)
 - [Acceptance scenes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Tuskarr#acceptance-scenes)
 - [Evaluation handoff](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Tuskarr#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Tuskarr#selected-silhouette-and-equipment-exception-policy)
 
 ## Project Reference
 
@@ -657,8 +700,8 @@ Browse by subject, then jump directly to a section.
 - [8. NPC invasions: defend a village or help rebuild it](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#8-npc-invasions-defend-a-village-or-help-rebuild-it)
 - [9. Procedural expeditions: unpredictable routes, finite depth](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#9-procedural-expeditions-unpredictable-routes-finite-depth)
 - [10. Rankings and recognition: PvE, world, PvP, arenas and Challenge](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#10-rankings-and-recognition-pve-world-pvp-arenas-and-challenge)
-- [11. Runes: finite statistics without another rank ladder](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#11-runes-finite-statistics-without-another-rank-ladder)
-- [12. Adventurer Repertoire: permanent raid abilities, one equipped choice](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#12-adventurer-repertoire-permanent-raid-abilities-one-equipped-choice)
+- [11. Runes: milestones and choices without stat accumulation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#11-runes-milestones-and-choices-without-stat-accumulation)
+- [12. Adventurer Repertoire: one matching-difficulty raid talent](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#12-adventurer-repertoire-one-matching-difficulty-raid-talent)
 - [13. New regions, playable races and class specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#13-new-regions-playable-races-and-class-specializations)
 - [14. Professions, exploration and small-group adventures](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#14-professions-exploration-and-small-group-adventures)
 - [15. A shared technical contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal#15-a-shared-technical-contract)
@@ -693,6 +736,8 @@ Browse by subject, then jump directly to a section.
 - [Can several ranks or bonuses combine into more permanent power?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#can-several-ranks-or-bonuses-combine-into-more-permanent-power)
 - [Do Runes add another rank to maintain?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#do-runes-add-another-rank-to-maintain)
 - [Can I switch a raid ability between encounters?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#can-i-switch-a-raid-ability-between-encounters)
+- [Where do collected raid talents work?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#where-do-collected-raid-talents-work)
+- [Can I change Warfare city to join friends?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#can-i-change-warfare-city-to-join-friends)
 - [Are all concept names and numerical values final?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#are-all-concept-names-and-numerical-values-final)
 - [Were the supplied mechanical studies preserved?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#were-the-supplied-mechanical-studies-preserved)
 - [Can friends choose different new races and still join one faction?](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Player-Journeys-And-Faq#can-friends-choose-different-new-races-and-still-join-one-faction)
@@ -719,8 +764,9 @@ Browse by subject, then jump directly to a section.
 - [Settlement state and reconstruction](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#settlement-state-and-reconstruction)
 - [Procedural generation and floor snapshots](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#procedural-generation-and-floor-snapshots)
 - [Prestige provenance and eligibility](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#prestige-provenance-and-eligibility)
-- [Fixed Rune allowances and permanent ability state](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#fixed-rune-allowances-and-permanent-ability-state)
+- [Milestone ownership, entry presets and raid-only talent state](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#milestone-ownership-entry-presets-and-raid-only-talent-state)
 - [City Warfare and ordinary combat permissions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#city-warfare-and-ordinary-combat-permissions)
+- [Capture appearance and competitive profiles](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#capture-appearance-and-competitive-profiles)
 - [Playable identities, construct tanks and support](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#playable-identities-construct-tanks-and-support)
 - [Acceptance matrix](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#acceptance-matrix)
 - [Operational questions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework#operational-questions)
@@ -744,13 +790,10 @@ Browse by subject, then jump directly to a section.
 
 ### [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review)
 
-- [Selected directions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#selected-directions)
-- [The revised progression contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#the-revised-progression-contract)
-- [What the report's seasonal Rune proposal does not establish](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#what-the-reports-seasonal-rune-proposal-does-not-establish)
-- [Why one ability slot still needs balance work](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#why-one-ability-slot-still-needs-balance-work)
-- [Warfare assessment after the flag clarification](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#warfare-assessment-after-the-flag-clarification)
-- [City commitment and cosmetic ownership](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#city-commitment-and-cosmetic-ownership)
-- [Remaining work](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#remaining-work)
+- [Rejected and deferred mechanisms](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#rejected-and-deferred-mechanisms)
+- [Historical raids and collection pressure](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#historical-raids-and-collection-pressure)
+- [Warfare commitment and social play](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#warfare-commitment-and-social-play)
+- [Evidence gate](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review#evidence-gate)
 
 ### [Topic Directory](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index)
 
@@ -773,6 +816,7 @@ Browse by subject, then jump directly to a section.
 
 ### [Change History](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History)
 
+- [0.11 — 2026-11-11](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#011--2026-11-11)
 - [0.10 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#010--2026-11-10)
 - [0.9 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#09--2026-11-10)
 - [0.8 — 2026-11-10](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History#08--2026-11-10)
@@ -787,6 +831,7 @@ Browse by subject, then jump directly to a section.
 ### [Sources and Boundaries](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/References)
 
 - [Verified context](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/References#verified-context)
+- [Requested historical system references](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/References#requested-historical-system-references)
 - [Proposal and interpretation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/References#proposal-and-interpretation)
 - [Historical race references and technical limits](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/References#historical-race-references-and-technical-limits)
 - [Source handling](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/References#source-handling)
@@ -810,3 +855,19 @@ Browse by subject, then jump directly to a section.
 ### [Forum Summary Draft](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Forum-Summary)
 
 - [A Sustainable Level-60 Endgame: Independent Raids and More Ways to Play](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Forum-Summary#a-sustainable-level-60-endgame-independent-raids-and-more-ways-to-play)
+
+### [Current Twelve-Point Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review)
+
+- [Step 1 — Director: preserve the level-60 promise](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-1--director-preserve-the-level-60-promise)
+- [Step 2 — Systems: completion-based Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-2--systems-completion-based-runes)
+- [Step 3 — Endgame: a raid-only talent library](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-3--endgame-a-raid-only-talent-library)
+- [Step 4 — Combat and balance: support earns its place](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-4--combat-and-balance-support-earns-its-place)
+- [Step 5 — Raid difficulty and progression duration](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-5--raid-difficulty-and-progression-duration)
+- [Step 6 — Class design: Artificer tank](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-6--class-design-artificer-tank)
+- [Step 7 — Encounter design: several solutions, distinct classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-7--encounter-design-several-solutions-distinct-classes)
+- [Step 8 — World and narrative: visible territorial ownership](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-8--world-and-narrative-visible-territorial-ownership)
+- [Step 9 — Competition: Challenge and Arena](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-9--competition-challenge-and-arena)
+- [Step 10 — Race design: equipment and recognition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-10--race-design-equipment-and-recognition)
+- [Step 11 — Social and economy: two city-switch routes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-11--social-and-economy-two-city-switch-routes)
+- [Step 12 — Live operations: reward history and community](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#step-12--live-operations-reward-history-and-community)
+- [Evidence before implementation approval](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review#evidence-before-implementation-approval)

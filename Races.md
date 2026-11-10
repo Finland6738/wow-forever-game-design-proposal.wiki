@@ -29,7 +29,7 @@
 
 Start with **ten peoples already represented in Vanilla, The Burning Crusade or Wrath of the Lich King**. Their existing NPC appearance is the visual reference, rather than an invented replacement name. Six original concepts remain below as secondary alternatives. None is an announced playable addition.
 
-![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/assets/diagrams/identity-development.svg)
+![Established race candidates and original alternatives pass setting, equipment, animation and balance review alongside class and regional concepts.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/assets/diagrams/identity-development.svg)
 
 ## Selection policy and historical scope
 
@@ -119,7 +119,7 @@ Each established candidate has a dedicated implementation-evaluation page. The s
 | Player actions | Combat, casting, movement, death, recovery, emotes, sitting and interaction | Animation coverage in a working prototype |
 | World interaction | Doors, stairs, lifts, transports, mounts, camera and combat positioning | Small interiors, crowded combat and traversal scene |
 
-Use a test wardrobe: close/open helmets, large shoulders, chest-and-leg armor, long robe, cape, gloves, boots, shield, staff, two-handed and ranged weapons. Repeat for relevant armor types and body presentations. Any hidden or adapted item needs an explicit decision; do not advertise complete compatibility from a dressed NPC screenshot.
+Use a test wardrobe: close/open helmets, large shoulders, chest-and-leg armor, long robe, cape, gloves, boots, shield, staff, two-handed and ranged weapons. Repeat for relevant armor types and body presentations. Wrist items, cloaks and gloves may be hidden or varied with documented exceptions. Footwear needs an anatomy-specific decision; head and weapon readability are key requirements. Test overall class recognition in PvP, not appearance alone; do not advertise complete compatibility from a dressed NPC screenshot.
 
 No automatic flight, extra weapon attacks, phasing or encounter immunity comes from a model. Racial abilities use the same permanent budget and competitive policies as the existing roster.
 
@@ -155,6 +155,6 @@ No race requires prestige rank, prior raid completion or territorial victory to 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races.md)
+> Source: [docs/identity/races.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/races.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races.md)
 
 </details>

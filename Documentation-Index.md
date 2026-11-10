@@ -46,19 +46,19 @@ Choose an activity or character topic. Pages distinguish selected directions, re
 | Topic | What you will find |
 | --- | --- |
 | [PvP Overview](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/PvP) | Find PvP topics and their shared participation and reward boundaries. |
-| [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas) | The arena competition domain, with format and competitive policies still to define. |
+| [Arenas and Gladiator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Arenas) | Five strict solo/premade queue profiles, hidden MMR, visible standing and open tuning. |
 | [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Open-World-PvP) | Regional objectives, consent, temporary benefits and faction imbalance. |
 | [Faction Warfare](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Faction-Warfare) | Guard-and-boss capture with ordinary faction conflict and voluntary local city rivalry. |
 | [Warfare Models and Rules](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Models) | Compare faction, city and bivalent designs; targeting, ownership and prototype edge cases. |
-| [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards) | Permanent base objects, live city treatments, allegiance changes and reputation penalties. |
+| [Warfare Reputation and Cosmetics](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Warfare-Rewards) | Permanent base objects, service-qualified city variants and two player-selected city-switch routes. |
 
 ## Character and Progression
 
 | Topic | What you will find |
 | --- | --- |
-| [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression) | Equipment, fixed Rune growth, scoped raid bonuses and the permanent ability repertoire. |
-| [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) | Finite permanent stat progression, a fixed lifetime ceiling and history without a new rank. |
-| [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) | Permanently useful historical raid options, one equipped entry and distinct Normal/Veteran unlocks. |
+| [Equipment and Progression](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Equipment-and-Progression) | Stable entry equipment, completion-based Runes, scoped bonuses and raid-only talent choices. |
+| [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) | Completion milestones and targeted unlocks, without statistical accumulation or another rank. |
+| [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) | Final-boss talent collection: one slot, Normal only in Normal raids and Veteran only in Veteran raids. |
 | [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks) | Adventurer, Explorer, Honor, Gladiator, Challenger and city-service boundaries. |
 | [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races) | Ten individual race dossiers, original alternatives, neutral origins and visible armor fitting. |
 | [Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) | Eighteen individual class dossiers, 54 tree specifications and a role/equipment matrix. |
@@ -66,6 +66,9 @@ Choose an activity or character topic. Pages distinguish selected directions, re
 | [Identity Implementation Standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) | State/ability handoff, talent allocation, hybrid review and evidence gates. |
 | [Archetype and Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage) | Latest nine studies, four earlier studies and their explicit class/tree homes. |
 | [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition) | Reward matrix, ownership, lockouts, alternatives and economic faucets. |
+
+| [Raid Entry Preset](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Raid-Entry-Preset) | Finite post-60 preparation; lasting default equipment budget for new seasons. |
+| [Group Tools and Class Identity](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Group-Tools-And-Class-Identity) | Several valid encounter solutions without a mandatory specific class. |
 
 ## Class Dossiers
 
@@ -115,7 +118,8 @@ Choose an activity or character topic. Pages distinguish selected directions, re
 | [Glossary and Decisions](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Glossary-And-Decisions) | Terms, selected boundaries, prototypes and open questions. |
 | [Technical Framework](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework) | Conceptual data, validation, transitions and acceptance cases. |
 | [Roadmap and Evaluation](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Roadmap-And-Evaluation) | Pilot scope, dependencies, measurements and unresolved tuning. |
-| [Design Readiness Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review) | Critical gaps, 51/31 talent reference, support trade-off and paid Artificer recovery. |
+| [Design Readiness Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Design-Readiness-Review) | Historical readiness snapshot; current Rune, raid-talent and switching decisions are superseded by v0.11. |
+| [Current Twelve-Point Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Current-Contract-Review) | Selected v0.11 rules, superseded assumptions and evidence gates. |
 | [Reports Under Review](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Reports-Under-Review) | Selected report directions, revised acquisition promises and remaining prototype questions. |
 | [Contributing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Contributing) | How to propose and review a change. |
 | [Change History](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History) | Recorded design and documentation changes. |
@@ -126,13 +130,13 @@ Choose an activity or character topic. Pages distinguish selected directions, re
 
 ## Design Status
 
-Fixed-ceiling Runes, the globally useful one-slot repertoire and separate ability acquisition for each raid difficulty are selected directions. The preferred Warfare prototype combines ordinary faction combat and local opt-in city rivalry. Base city-reward objects remain owned; live city variants and a departure reputation penalty are the selected conditional reward direction. Exact amounts, support/capture transitions and competitive profiles remain open.
+Runes now record completion-based unlocks without accumulated statistics. Final-boss talents use one slot active only in matching-difficulty raids. A finite post-60 route earns the stable default raid-entry preset. Bivalent Warfare retains city variants and offers either preserved standing with territorial quarantine or 50% departure-standing loss without a new quarantine. Support trades speed for safety/control with numbers open. See the current twelve-point review for selected decisions and remaining tests.
 
 Changes merged into `main` automatically update the wiki, including its topic categories.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
+> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
 
 </details>

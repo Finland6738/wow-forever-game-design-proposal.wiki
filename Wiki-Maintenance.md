@@ -28,11 +28,11 @@ The pipeline validates source links and section anchors, runs generator tests, r
 
 The same workflow has a separate announcement job that runs only after successful wiki publication from `main`. It uses `discussions: write` and the temporary repository token to create a post in [Announcements](https://github.com/Finland6738/wow-forever-game-design-proposal/discussions/categories/announcements). No personal access token is stored in the repository.
 
-[The publisher](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/scripts/announce_concept_changes.py) summarizes newly added/edited `CHANGELOG.md` bullets and links the affected README, design documents and diagrams at the exact source revision. If release notes are absent, it reports commit subjects as such. Metadata/code-only changes are skipped; editorial changes within concept sources are still documentation updates and are announced conservatively.
+[The publisher](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/scripts/announce_concept_changes.py) summarizes newly added/edited `CHANGELOG.md` bullets and links the affected README, design documents and diagrams at the exact source revision. If release notes are absent, it reports commit subjects as such. Metadata/code-only changes are skipped; editorial changes within concept sources are still documentation updates and are announced conservatively.
 
 Each post includes a repository-and-commit marker. A rerun detects an existing post, and a later run catches up from the latest successfully announced ancestor. An older workflow rerun cannot announce a revision already covered by a newer post. Publications are serialized by the workflow's concurrency group.
 
-[Configuration](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/.github/concept-announcements.json) selects the category slug and initial baseline commit. Do not reset the baseline to hide a failed announcement. If publishing fails, rerun the workflow; it rechecks the existing Discussion before creating another. If a request timed out after GitHub accepted it, the marker prevents a duplicate on that rerun. Missing permissions/category or unrelated rewritten history fail visibly rather than posting to a different destination.
+[Configuration](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/.github/concept-announcements.json) selects the category slug and initial baseline commit. Do not reset the baseline to hide a failed announcement. If publishing fails, rerun the workflow; it rechecks the existing Discussion before creating another. If a request timed out after GitHub accepted it, the marker prevents a duplicate on that rerun. Missing permissions/category or unrelated rewritten history fail visibly rather than posting to a different destination.
 
 The local default is preview-only: `python scripts/announce_concept_changes.py --output .preview/announcement.md`. The workflow's explicit `--publish` performs the live operation. Pull requests run checks without wiki or Discussion publication.
 
@@ -63,7 +63,7 @@ No separate manual wiki edit is needed. Direct edits to generated pages are repl
 
 ## Addition, rename and removal
 
-New source documents are discovered automatically. [wiki/navigation.json](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/wiki/navigation.json) assigns topic labels, categories, descriptions and stable page names such as `Raids`, `Races` and `Classes`. Topics not yet assigned to a category remain visible under Additional Topics. Default names derive from source paths; conflicting names fail validation rather than overwriting a page.
+New source documents are discovered automatically. [wiki/navigation.json](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/wiki/navigation.json) assigns topic labels, categories, descriptions and stable page names such as `Raids`, `Races` and `Classes`. Topics not yet assigned to a category remain visible under Additional Topics. Default names derive from source paths; conflicting names fail validation rather than overwriting a page.
 
 When moving content between topic sources, update incoming section links as part of the same change. Category configuration and source links are validated before publication. Project Reference can be collapsed so technical material does not obscure activity navigation.
 
@@ -92,6 +92,6 @@ The workflow also supports manual dispatch from its Actions page. Automatic sync
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/14-wiki-maintenance.md)
+> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/14-wiki-maintenance.md)
 
 </details>

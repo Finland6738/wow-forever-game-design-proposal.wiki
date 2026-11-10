@@ -11,6 +11,7 @@
 - [Customization and cultural direction](#customization-and-cultural-direction)
 - [Acceptance scenes](#acceptance-scenes)
 - [Evaluation handoff](#evaluation-handoff)
+- [Selected silhouette and equipment exception policy](#selected-silhouette-and-equipment-exception-policy)
 
 </details>
 
@@ -26,7 +27,7 @@
 
 **Fantasy:** a visibly serpentine character. Replacing the tail with ordinary legs removes the main reason for selecting this candidate.
 
-**Equipment proposal:** retain leg and foot item statistics, enchantments, set identity and loot eligibility. A proposed adaptation maps leg armor to tail plating and foot armor to a recognizable lower-tail treatment. This is **pending the equipment-presentation decision**, not permission to hide boots silently. Helmets, fins, cloaks and different arm configurations need separate tests. Extra visible arms do not add weapon slots or attacks.
+**Equipment proposal:** retain leg and foot item statistics, enchantments, set identity and loot eligibility. A proposed adaptation maps leg armor to tail plating and foot armor to a recognizable lower-tail treatment. Recognizable anatomical adaptation is selected; the exact tail mapping still needs a wardrobe prototype. Footwear is not approved to disappear silently. Helmets, fins, cloaks and different arm configurations need separate tests. Extra visible arms do not add weapon slots or attacks.
 
 **Story proposal:** introduce a specific independent group and its reason to cooperate; do not assume all Naga renounce existing allegiances.
 
@@ -85,9 +86,13 @@ The character-art team owns mesh/rig/attachment evidence; animation owns player-
 
 Before advancing, provide the asset audit, defect list, supported body options, approved armor exceptions, race/class matrix, starting-experience dependencies and test captures. The dossier is ready to guide that evaluation; production readiness requires the evidence defined in the [implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard).
 
+## Selected silhouette and equipment exception policy
+
+Wrist items, cloaks and gloves may be hidden or anatomically varied where needed; document every exception. Footwear is audited per anatomy and has no blanket invisibility approval. Head and weapon presentation are key audit requirements: preserve readable headgear/weapon identity, casting source and the wider class signals in PvP. Gear silhouette alone cannot prove class recognition, so test poses, effects, movement and authoritative nameplate/faction cues too. These requirements revise any earlier all-items-visible assumption; they do not erase slot effects or item ownership.
+
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/identity/races/naga.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/5dd7f0ad0cbf0fde1b5fce84e276a330d2d59426/docs/identity/races/naga.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races/naga.md)
+> Source: [docs/identity/races/naga.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/21dd4e4d63ccb366a5a0078406ad5740ae9d8093/docs/identity/races/naga.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/identity/races/naga.md)
 
 </details>
