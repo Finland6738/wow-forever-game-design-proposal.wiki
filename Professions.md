@@ -14,7 +14,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Open World](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World) · [Rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)
 
-![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/world-activities.svg)
+![Professions, exploration and short group adventures offer useful choices and shared accomplishments without a required universal activity circuit.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/world-activities.svg)
 
 ## Purpose
 
@@ -47,6 +47,6 @@ Progression must not reward producing and destroying trivial items solely to inf
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/professions.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/professions.md)
+> Source: [docs/activities/professions.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/professions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/professions.md)
 
 </details>

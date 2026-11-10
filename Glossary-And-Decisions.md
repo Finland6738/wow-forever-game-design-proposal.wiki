@@ -50,6 +50,12 @@
 | Claim ledger | Authoritative records preventing duplicate rewards for the same entitlement |
 | Idempotent operation | Repeating a request returns the intended result without repeating its side effects |
 | Source of truth | Repository Markdown from which the published wiki is generated |
+| Neutral race origin | A new race's introduction before the player chooses Alliance or Horde |
+| Armor adaptation | Anatomy-specific visible fitting that preserves an item's identity, slots and power |
+| Pure support | A distinct utility responsibility with low direct damage and no full healer/tank role |
+| Specialization | A coherent role/resource branch within a class family, not an additional class by default |
+| Summoner reserve | Small beings accumulated and committed through abilities; no individual targetability or HP |
+| Puppet Warden | Artificer tank specialization using stationary repairable dummies and commanded positioning |
 
 ## Status vocabulary
 
@@ -69,11 +75,11 @@
 | D08 | Expeditions target 5–20 players and a committed 1–5-floor envelope | Requested prototype | [Expedition access](https://github.com/Finland6738/wow-forever-game-design/wiki/Procedural-Dungeons#entry-and-expedition-identity) |
 | D09 | Prestige is separate from statistics, economic throughput and skill ratings | Commitment | [Prestige boundaries](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#rewards-and-progression-boundaries) |
 | D10 | Kill scoring starts from native level ×1/×2/×5 before eligibility/repeat rules | Prototype | [Scoring](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#adventurer-a-simple-starting-score) |
-| D11 | New identities need distinct culture/loops and the same power policy | Commitment | [Identity gates](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#development-gates) |
+| D11 | New identities need distinct culture/loops and the same power policy | Commitment | [Identity gates](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes#shared-balance-and-development-gates) |
 | D12 | Cooperative play anchors meaningful endgame achievement; prestige remains earned | Commitment | [Social design](https://github.com/Finland6738/wow-forever-game-design/wiki/Social-Design-And-Earned-Prestige) |
 | D13 | Loot cadence, shared allowances, rates, caps and economic tuning require pilots | Open | [Reward policies](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition) |
 | D14 | Exact rank thresholds, repeat windows and public presentation require evaluation | Open | [Prestige evaluation](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks#evaluation-and-unresolved-choices) |
-| D15 | Class/race working names are exploratory and do not define a release roster | Prototype | [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) · [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) |
+| D15 | Established race candidates and English class archetypes form an exploratory catalog, not a release roster | Clarified in v0.7 | [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) · [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) |
 | D16 | Repository edits automatically publish the wiki after validation | Commitment | [Wiki maintenance](https://github.com/Finland6738/wow-forever-game-design/wiki/Wiki-Maintenance) |
 | D17 | Runes can grant finite statistics within a fixed lifetime envelope, without another rank ladder | Selected direction | [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) |
 | D18 | A desired historical raid ability may remain source-exclusive and useful outside its raid; one repertoire option is equipped | Selected direction, revises earlier blanket equivalence | [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) |
@@ -81,12 +87,18 @@
 | D20 | City rivalry allows allied-major-faction opponents only in Warfare areas with both city flags active; ordinary PvP remains separate | Selected constraint of the preferred bivalent prototype | [Warfare models](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models) |
 | D21 | With city service retained, base cosmetics stay owned, city variants need eligible service and switching city loses reputation | Selected direction; amount/thresholds open | [City rewards](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Rewards) |
 | D22 | Toggling city combat and changing the city served are distinct operations | Recommended separation for the prototype | [Warfare states](https://github.com/Finland6738/wow-forever-game-design/wiki/Warfare-Models#three-independent-states) |
+| D23 | Every new race permits Alliance or Horde choice after its introduction | Selected boundary | [Neutral origins](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#neutral-origins-and-faction-choice) |
+| D24 | Earned equipment remains recognizable through visible anatomy-specific adaptations | Selected goal; fitting unverified | [Armor contract](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#equipment-contract-for-every-candidate) |
+| D25 | Pure support is distinct; it may replace a DPS in five-player content, while both compositions remain viable | Selected prototype goal; numbers unvalidated | [Group roles](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles#five-player-compositions) |
+| D26 | Artificer tank uses stationary movable dummies with independent HP repaired only by the Artificer; autonomous capstone is extra and temporary | Selected concept; exact budgets open | [Artificer](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) |
+| D27 | Summoner beings follow/order-attack, cannot be selected and have no HP; counterplay targets the caster/effects | Selected constraint | [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner#targetability-and-counterplay) |
+| D28 | Summoner contains Swarmcaller and Soulbinder DPS trees and Sporekeeper pure support | Selected three-tree direction; kit/numbers require testing | [Summoner trees](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner) |
 
 Keep IDs stable when clarifying a decision. A substantial reversal should explain the affected player experience, trade-off and evidence, with a change-history entry. Unsettled numbers must not quietly become fixed rules merely because a wiki page describes them.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/13-glossary-and-decisions.md)
+> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/13-glossary-and-decisions.md)
 
 </details>

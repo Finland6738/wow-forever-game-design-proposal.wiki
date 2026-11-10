@@ -15,7 +15,7 @@
 
 ## Expand the world without importing a new power ladder
 
-Future content updates can add regions, cultures, stories, dungeon environments and original playable identities while retaining level 60 and the permanent equipment budget. New areas should stand beside older content rather than functioning as the next mandatory level band.
+Future updates can add regions, cultures, stories, dungeon environments and new playable options while retaining level 60 and the permanent equipment budget. Established Warcraft peoples can become candidates alongside original concepts. New areas stand beside older content rather than functioning as the next mandatory level band.
 
 “Season” describes a content-release cadence here. It does not imply character wipes, disappearing regions, expiring rank totals or a promise to deliver a new race and class every season. New playable identities have substantial art, animation, narrative, itemization and balance costs.
 
@@ -33,14 +33,17 @@ New regions also create maintenance commitments: pathing, quest continuity, even
 
 | Topic | Scope |
 | --- | --- |
-| [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Six exploratory peoples, cultures, anatomy and racial mechanics |
-| [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | Eighteen class families, thirteen mechanical studies, roles and development gates |
+| [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Ten established Vanilla/TBC/Wrath candidates, six original alternatives, neutral origins and visible armor adaptations |
+| [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | Eighteen English archetype families, roles, candidate specializations and thirteen mapped studies |
+| [Roles and Specializations](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles) | Pure support, two viable five-player compositions and recorded/open decisions |
+| [Artificer](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) | Tank dummies, hammer positioning, repairs, threat and extra autonomous capstone puppet |
+| [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner) | Insects, souls/wisps, non-selectable beings without HP and the proposed third tree |
 
 New regions can introduce stories and cultures without committing a new playable race or class each update. A future identity still needs its own narrative, technical and balance review. The [source register](https://github.com/Finland6738/wow-forever-game-design/wiki/References) keeps concept proposals distinct from official context.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/09-regions-races-and-classes.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/09-regions-races-and-classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/09-regions-races-and-classes.md)
+> Source: [docs/09-regions-races-and-classes.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/09-regions-races-and-classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/09-regions-races-and-classes.md)
 
 </details>

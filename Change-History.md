@@ -3,6 +3,7 @@
 <details>
 <summary>On this page</summary>
 
+- [0.7 — 2026-11-10](#07--2026-11-10)
 - [0.6 — 2026-11-10](#06--2026-11-10)
 - [0.5 — 2026-11-10](#05--2026-11-10)
 - [0.4 — 2026-11-10](#04--2026-11-10)
@@ -13,6 +14,17 @@
 </details>
 
 # Change history
+
+## 0.7 — 2026-11-10
+
+- Prioritized ten established Vanilla/TBC/Wrath race candidates ahead of the six original alternatives, with historical references, equipment analysis and candidate-specific review gates.
+- Selected neutral introductions followed by Alliance/Horde choice for all new races, and visible anatomy-specific armor adaptations preserving item identity.
+- Restored English class archetype names with traceable aliases; expanded the eighteen-family role/spec/equipment matrix and mapped the thirteen mechanical studies into candidate branches.
+- Selected pure support as a distinct role to investigate, replacing one DPS in a five-player group while retaining the traditional composition as a viable alternative; deferred bruiser.
+- Added a detailed Artificer tank dossier with stationary taunting dummies, separate construct HP repaired only by the Artificer, hammer/kick positioning, functional talents and an extra temporary autonomous capstone puppet.
+- Added a detailed Summoner dossier for selected Swarmcaller/Soulbinder DPS and Sporekeeper pure-support trees, non-selectable beings without HP and caster counterplay.
+- Added matching Artificer-frontline and Summoner-branch diagrams to their shared repository/wiki dossiers.
+- Updated README, shared diagram, wiki navigation, decision register, FAQ, technical acceptance cases, evaluation roadmap and unpublished forum draft; kept unselected mechanics and numerical tuning explicit.
 
 ## 0.6 — 2026-11-10
 
@@ -67,6 +79,6 @@ This version describes a design proposal. It does not ship gameplay systems or r
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
+> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/CHANGELOG.md)
 
 </details>

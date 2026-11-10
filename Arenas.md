@@ -29,6 +29,6 @@ Arena participation does not select a city allegiance or activate the separate [
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/arenas.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/arenas.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/arenas.md)
+> Source: [docs/activities/arenas.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/arenas.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/arenas.md)
 
 </details>

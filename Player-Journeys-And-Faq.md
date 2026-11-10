@@ -19,6 +19,9 @@
 - [Do Runes add another rank to maintain?](#do-runes-add-another-rank-to-maintain)
 - [Can I switch a raid ability between encounters?](#can-i-switch-a-raid-ability-between-encounters)
 - [Are all concept names and numerical values final?](#are-all-concept-names-and-numerical-values-final)
+- [Can friends choose different new races and still join one faction?](#can-friends-choose-different-new-races-and-still-join-one-faction)
+- [Does pure support require a sixth player or a compulsory new class?](#does-pure-support-require-a-sixth-player-or-a-compulsory-new-class)
+- [Are the Artificer's devices and the Summoner's small beings the same pet system?](#are-the-artificers-devices-and-the-summoners-small-beings-the-same-pet-system)
 - [Where should a correction be made?](#where-should-a-correction-be-made)
 
 </details>
@@ -105,7 +108,19 @@ Yes, outside combat under the encounter, cooldown and persistent-effect rules. F
 
 ## Are all concept names and numerical values final?
 
-No. Invented working names identify proposed peoples, classes and mechanical studies. The five-to-twenty-player expedition envelope and one-to-five-floor depth are requested parameters; scoring weights and suggested time windows are prototypes. Loot rates, caps, thresholds and exact tuning require evidence.
+No. The race catalog now prioritizes ten established peoples from Vanilla/TBC/Wrath, with six invented alternatives kept secondary. Classes use English archetypes and mapped specializations. These are proposals, not a release roster or proof that NPC bodies support all player equipment. The five-to-twenty-player expedition envelope and one-to-five-floor depth are requested parameters; rates, caps, thresholds and exact tuning still require evidence.
+
+## Can friends choose different new races and still join one faction?
+
+Yes. Every new playable race has an introductory experience followed by an Alliance/Horde choice. That choice defines the character's faction and eligible Warfare city standards; ancestry does not fix them. The exact introductions and later faction-change policy remain open. See [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races#neutral-origins-and-faction-choice).
+
+## Does pure support require a sixth player or a compulsory new class?
+
+No. The selected goal supports both 1 tank + 1 healer + 3 DPS and 1 tank + 1 healer + 2 DPS + 1 support in the same ordinary five-player content. Support contributes active utility rather than full damage, tanking or healing. Whether the kits and encounters achieve this remains a prototype test. See [Roles](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles).
+
+## Are the Artificer's devices and the Summoner's small beings the same pet system?
+
+No. The [Artificer tank](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) uses stationary dummies with separate HP, repaired only by the Artificer, with threat, taunt and deliberate repositioning. Its extra autonomous capstone puppet is temporary. Exact survival numbers need testing. The [Summoner](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner) uses non-selectable beings with no HP as an accumulated and commanded resource; opponents pressure the caster and respond to its effects.
 
 ## Where should a correction be made?
 
@@ -114,6 +129,6 @@ Edit the relevant Markdown in the main repository and submit the change through 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/12-player-journeys-and-faq.md)
+> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/12-player-journeys-and-faq.md)
 
 </details>

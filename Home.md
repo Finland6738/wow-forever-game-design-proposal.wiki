@@ -48,8 +48,11 @@ Choose an activity or character topic below. Each page contains its rules, rewar
 | [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) | Finite permanent stat progression, a fixed lifetime ceiling and history without a new rank. |
 | [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) | Permanently useful historical raid options, one equipped entry and distinct Normal/Veteran unlocks. |
 | [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | Adventurer, Explorer, Honor, Gladiator, Challenger and city-service boundaries. |
-| [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Six playable-people concepts, cultures, anatomy and racial-power rules. |
-| [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | Eighteen class families, thirteen mechanical studies, roles and design gates. |
+| [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Ten established race candidates, original alternatives, neutral origins and visible armor fitting. |
+| [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | English archetypes, role/spec matrix, eighteen family briefs and thirteen mapped studies. |
+| [Class Roles and Specializations](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles) | Pure support, traditional/support five-player groups and design-review decisions. |
+| [Artificer — Puppet Warden](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) | Stationary tank dummies, hammer positioning, repairs and an extra autonomous capstone puppet. |
+| [Summoner — Swarms and Spirits](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner) | Swarmcaller, Soulbinder and Sporekeeper; accumulation, orders and caster counterplay. |
 | [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition) | Reward matrix, ownership, lockouts, alternatives and economic faucets. |
 
 ## Project Reference

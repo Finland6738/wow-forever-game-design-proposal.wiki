@@ -1,12 +1,15 @@
 {
   "version": 1,
-  "source_commit": "33152f1f05c9e395d9e10cef6c024e32de1b7b7a",
+  "source_commit": "6be63f6ce76ffe0272461920aee3780cd37de21e",
   "pages": [
     "Adventurer-Abilities.md",
     "Arenas.md",
     "Asset-Notes.md",
     "Challenge-Dungeons.md",
     "Change-History.md",
+    "Class-Artificer.md",
+    "Class-Roles.md",
+    "Class-Summoner.md",
     "Classes.md",
     "Contributing.md",
     "Documentation-Index.md",

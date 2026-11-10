@@ -19,7 +19,7 @@ Cooperative territorial bosses embedded in dangerous elite regions. This page ex
 
 An elite region is a proposed level-60 area in which the approach to a territorial World Boss forms part of the encounter experience. It is an addition to the world, rather than a replacement for ordinary leveling zones.
 
-![Conceptual elite region: outer patrols lead through alternative objectives and guardians to a central World Boss, with optional exploration separate from access.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/elite-region.svg)
+![Conceptual elite region: outer patrols lead through alternative objectives and guardians to a central World Boss, with optional exploration separate from access.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/elite-region.svg)
 
 | Region layer | Play experience | Design constraint |
 | --- | --- | --- |
@@ -62,6 +62,6 @@ An alternative path must be reasonable in time, cost and availability. Merely pl
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/world-bosses.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/world-bosses.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/world-bosses.md)
+> Source: [docs/activities/world-bosses.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/world-bosses.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/world-bosses.md)
 
 </details>

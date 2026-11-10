@@ -17,7 +17,7 @@
 
 Normalized timed five-player dungeons with keyless entry, free retries, medals and records. This page covers the complete Challenge rule set; untimed tactical play belongs to [Heroic Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Heroic-Dungeons).
 
-![Normalize the group, confirm a roster, complete and validate a timed run, then freely reset and improve for medals and standings.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/challenge-loop.svg)
+![Normalize the group, confirm a roster, complete and validate a timed run, then freely reset and improve for medals and standings.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/challenge-loop.svg)
 
 ## Challenge Mode rules
 
@@ -78,6 +78,6 @@ Measure medal completion, composition diversity, ranked abandonment, restart fri
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/challenge-dungeons.md)
+> Source: [docs/activities/challenge-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/challenge-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/challenge-dungeons.md)
 
 </details>

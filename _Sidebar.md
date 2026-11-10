@@ -37,6 +37,9 @@
 - [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks)
 - [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races)
 - [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes)
+- [Class Roles and Specializations](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles)
+- [Artificer — Puppet Warden](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer)
+- [Summoner — Swarms and Spirits](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner)
 - [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition)
 
 <details>

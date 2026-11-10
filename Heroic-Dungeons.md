@@ -16,7 +16,7 @@
 
 Tactical, untimed five-player level-60 adventures. This page covers access, encounter design, composition, rewards and the Heroic pilot. For timed competition, see [Challenge Dungeons](https://github.com/Finland6738/wow-forever-game-design/wiki/Challenge-Dungeons).
 
-![An untimed five-player level-60 Heroic uses tactical choices against an illustrative healer, summoner, guardian and scout pack.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/heroic-dungeon.svg)
+![An untimed five-player level-60 Heroic uses tactical choices against an illustrative healer, summoner, guardian and scout pack.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/heroic-dungeon.svg)
 
 ## Heroic design goals
 
@@ -54,6 +54,6 @@ Start with a few representative dungeons and test pacing, composition diversity,
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/heroic-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/heroic-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/heroic-dungeons.md)
+> Source: [docs/activities/heroic-dungeons.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/heroic-dungeons.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/heroic-dungeons.md)
 
 </details>

@@ -45,7 +45,7 @@ No separate manual wiki edit is needed. Direct edits to generated pages are repl
 
 ## Addition, rename and removal
 
-New source documents are discovered automatically. [wiki/navigation.json](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/wiki/navigation.json) assigns topic labels, categories, descriptions and stable page names such as `Raids`, `Races` and `Classes`. Topics not yet assigned to a category remain visible under Additional Topics. Default names derive from source paths; conflicting names fail validation rather than overwriting a page.
+New source documents are discovered automatically. [wiki/navigation.json](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/wiki/navigation.json) assigns topic labels, categories, descriptions and stable page names such as `Raids`, `Races` and `Classes`. Topics not yet assigned to a category remain visible under Additional Topics. Default names derive from source paths; conflicting names fail validation rather than overwriting a page.
 
 When moving content between topic sources, update incoming section links as part of the same change. Category configuration and source links are validated before publication. Project Reference can be collapsed so technical material does not obscure activity navigation.
 
@@ -74,6 +74,6 @@ The workflow also supports manual dispatch from its Actions page. Automatic sync
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/14-wiki-maintenance.md)
+> Source: [docs/14-wiki-maintenance.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/14-wiki-maintenance.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/14-wiki-maintenance.md)
 
 </details>

@@ -18,7 +18,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design/wiki/Documentation-Index) · [Settlement recognition](https://github.com/Finland6738/wow-forever-game-design/wiki/NPC-Invasions)
 
-![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/recognition-domains.svg)
+![Adventurer, Explorer and Honor recognize participation; Gladiator and Challenger identify competitive results. City service is separate and Runes add no rank.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/recognition-domains.svg)
 
 ## Recognition without another power system
 
@@ -127,6 +127,6 @@ Thresholds, repeat windows, completion recognition, discoverable objectives and 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/08-prestige-ranks.md)
+> Source: [docs/08-prestige-ranks.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/08-prestige-ranks.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/08-prestige-ranks.md)
 
 </details>

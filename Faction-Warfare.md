@@ -17,7 +17,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design/wiki/Proposal) · [PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/PvP) · [Open-World PvP](https://github.com/Finland6738/wow-forever-game-design/wiki/Open-World-PvP)
 
-![Ordinary faction PvP and local opt-in city rivalry are separate relationships; city service, city flag and ordinary PvP state remain distinct.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/assets/diagrams/warfare-layers.svg)
+![Ordinary faction PvP and local opt-in city rivalry are separate relationships; city service, city flag and ordinary PvP state remain distinct.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design/6be63f6ce76ffe0272461920aee3780cd37de21e/assets/diagrams/warfare-layers.svg)
 
 ## Preferred prototype: ordinary factions with voluntary city rivalry
 
@@ -98,6 +98,6 @@ The province/supply/fortress proposal remains a separate expansion candidate. It
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/activities/faction-warfare.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/activities/faction-warfare.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/faction-warfare.md)
+> Source: [docs/activities/faction-warfare.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/activities/faction-warfare.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/activities/faction-warfare.md)
 
 </details>

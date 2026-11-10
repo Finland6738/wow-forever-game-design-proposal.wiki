@@ -58,8 +58,11 @@ Choose an activity or character topic. Pages distinguish selected directions, re
 | [Runes](https://github.com/Finland6738/wow-forever-game-design/wiki/Runes) | Finite permanent stat progression, a fixed lifetime ceiling and history without a new rank. |
 | [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design/wiki/Adventurer-Abilities) | Permanently useful historical raid options, one equipped entry and distinct Normal/Veteran unlocks. |
 | [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design/wiki/Prestige-Ranks) | Adventurer, Explorer, Honor, Gladiator, Challenger and city-service boundaries. |
-| [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Six playable-people concepts, cultures, anatomy and racial-power rules. |
-| [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | Eighteen class families, thirteen mechanical studies, roles and design gates. |
+| [Races](https://github.com/Finland6738/wow-forever-game-design/wiki/Races) | Ten established race candidates, original alternatives, neutral origins and visible armor fitting. |
+| [Classes](https://github.com/Finland6738/wow-forever-game-design/wiki/Classes) | English archetypes, role/spec matrix, eighteen family briefs and thirteen mapped studies. |
+| [Class Roles and Specializations](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Roles) | Pure support, traditional/support five-player groups and design-review decisions. |
+| [Artificer — Puppet Warden](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Artificer) | Stationary tank dummies, hammer positioning, repairs and an extra autonomous capstone puppet. |
+| [Summoner — Swarms and Spirits](https://github.com/Finland6738/wow-forever-game-design/wiki/Class-Summoner) | Swarmcaller, Soulbinder and Sporekeeper; accumulation, orders and caster counterplay. |
 | [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design/wiki/Rewards-and-Acquisition) | Reward matrix, ownership, lockouts, alternatives and economic faucets. |
 
 ## Project Reference
@@ -89,6 +92,6 @@ Changes merged into `main` automatically update the wiki, including its topic ca
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design/blob/33152f1f05c9e395d9e10cef6c024e32de1b7b7a/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/README.md)
+> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design/blob/6be63f6ce76ffe0272461920aee3780cd37de21e/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design/edit/main/docs/README.md)
 
 </details>
