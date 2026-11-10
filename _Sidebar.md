@@ -38,9 +38,49 @@
 - [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races)
 - [Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes)
 - [Class Roles and Specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles)
-- [Artificer — Puppet Warden](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer)
-- [Summoner — Swarms and Spirits](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)
 - [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition)
+- [Identity Implementation Standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard)
+- [Archetype and Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage)
+
+<details>
+<summary>Class Dossiers</summary>
+
+- [Bard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Bard)
+- [Alchemist](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Alchemist)
+- [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner)
+- [Inquisitor](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Inquisitor)
+- [Oracle](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Oracle)
+- [Witch](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Witch)
+- [Investigator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Investigator)
+- [Spellblade](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Spellblade)
+- [Gunslinger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger)
+- [Cavalier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier)
+- [Necromancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Necromancer)
+- [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer)
+- [Warden](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden)
+- [Dark Ranger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Dark-Ranger)
+- [Runemaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster)
+- [Beastmaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Beastmaster)
+- [Hemomancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer)
+- [Martial Adept](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Martial-Adept)
+
+</details>
+
+<details>
+<summary>Race Dossiers</summary>
+
+- [Ethereals](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ethereals)
+- [Ogres](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ogres)
+- [Naga](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Naga)
+- [Classic Worgen](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Classic-Worgen)
+- [Quilboar / Razormane](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Quilboar)
+- [Kobolds](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Kobolds)
+- [Gnolls](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Gnolls)
+- [Furbolgs](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Furbolgs)
+- [Arakkoa](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Arakkoa)
+- [Tuskarr](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Tuskarr)
+
+</details>
 
 <details>
 <summary>Project Reference</summary>

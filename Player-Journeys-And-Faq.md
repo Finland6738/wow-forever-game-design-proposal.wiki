@@ -19,6 +19,7 @@
 - [Do Runes add another rank to maintain?](#do-runes-add-another-rank-to-maintain)
 - [Can I switch a raid ability between encounters?](#can-i-switch-a-raid-ability-between-encounters)
 - [Are all concept names and numerical values final?](#are-all-concept-names-and-numerical-values-final)
+- [Were the supplied mechanical studies preserved?](#were-the-supplied-mechanical-studies-preserved)
 - [Can friends choose different new races and still join one faction?](#can-friends-choose-different-new-races-and-still-join-one-faction)
 - [Does pure support require a sixth player or a compulsory new class?](#does-pure-support-require-a-sixth-player-or-a-compulsory-new-class)
 - [Are the Artificer's devices and the Summoner's small beings the same pet system?](#are-the-artificers-devices-and-the-summoners-small-beings-the-same-pet-system)
@@ -108,7 +109,11 @@ Yes, outside combat under the encounter, cooldown and persistent-effect rules. F
 
 ## Are all concept names and numerical values final?
 
-No. The race catalog now prioritizes ten established peoples from Vanilla/TBC/Wrath, with six invented alternatives kept secondary. Classes use English archetypes and mapped specializations. These are proposals, not a release roster or proof that NPC bodies support all player equipment. The five-to-twenty-player expedition envelope and one-to-five-floor depth are requested parameters; rates, caps, thresholds and exact tuning still require evidence.
+No. The catalog has ten established race dossiers and eighteen candidate class dossiers, each with three talent-tree specifications. English archetypes and mapped mechanical studies make the proposals readable. This is not a release roster or proof that NPC bodies support all player equipment. Full talent allocations, numerical tuning, engine and asset evidence remain required under the [implementation standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard).
+
+## Were the supplied mechanical studies preserved?
+
+Their core decisions now have explicit class/tree homes. Some details are adapted to the selected MMO rules: Moon Predator uses an internal combat cycle; Summoner beings have no HP; Artificer dummies have separate repair-only HP; finite interventions do not generate wealth or unlimited resurrection. The [coverage audit](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage) maps the latest nine studies, four earlier ones and tabletop-style archetypes.
 
 ## Can friends choose different new races and still join one faction?
 
@@ -129,6 +134,6 @@ Edit the relevant Markdown in the main repository and submit the change through 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/12-player-journeys-and-faq.md)
+> Source: [docs/12-player-journeys-and-faq.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/12-player-journeys-and-faq.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/12-player-journeys-and-faq.md)
 
 </details>

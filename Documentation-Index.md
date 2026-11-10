@@ -7,6 +7,8 @@
 - [Open World](#open-world)
 - [PvP and Faction Warfare](#pvp-and-faction-warfare)
 - [Character and Progression](#character-and-progression)
+- [Class Dossiers](#class-dossiers)
+- [Race Dossiers](#race-dossiers)
 - [Project Reference](#project-reference)
 - [Design Status](#design-status)
 
@@ -58,12 +60,50 @@ Choose an activity or character topic. Pages distinguish selected directions, re
 | [Runes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Runes) | Finite permanent stat progression, a fixed lifetime ceiling and history without a new rank. |
 | [Adventurer Abilities](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Adventurer-Abilities) | Permanently useful historical raid options, one equipped entry and distinct Normal/Veteran unlocks. |
 | [Recognition and Competitive Standing](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Prestige-Ranks) | Adventurer, Explorer, Honor, Gladiator, Challenger and city-service boundaries. |
-| [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races) | Ten established race candidates, original alternatives, neutral origins and visible armor fitting. |
-| [Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) | English archetypes, role/spec matrix, eighteen family briefs and thirteen mapped studies. |
+| [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races) | Ten individual race dossiers, original alternatives, neutral origins and visible armor fitting. |
+| [Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) | Eighteen individual class dossiers, 54 tree specifications and a role/equipment matrix. |
 | [Class Roles and Specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) | Pure support, traditional/support five-player groups and design-review decisions. |
-| [Artificer — Puppet Warden](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) | Stationary tank dummies, hammer positioning, repairs and an extra autonomous capstone puppet. |
-| [Summoner — Swarms and Spirits](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner) | Swarmcaller, Soulbinder and Sporekeeper; accumulation, orders and caster counterplay. |
+| [Identity Implementation Standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) | State/ability handoff, talent allocation, hybrid review and evidence gates. |
+| [Archetype and Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage) | Latest nine studies, four earlier studies and their explicit class/tree homes. |
 | [Rewards and Acquisition](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Rewards-and-Acquisition) | Reward matrix, ownership, lockouts, alternatives and economic faucets. |
+
+## Class Dossiers
+
+| Class | Talent trees |
+| --- | --- |
+| [Bard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Bard) | Conductor · Cantor · Deep Cantor |
+| [Alchemist](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Alchemist) | Bombardier · Combat Medic · Mutagenist |
+| [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner) | Swarmcaller · Soulbinder · Sporekeeper |
+| [Inquisitor](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Inquisitor) | Judgment · Interrogator · Absolver |
+| [Oracle](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Oracle) | Seer · Omen · Doomweaver |
+| [Witch](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Witch) | Hexkeeper · Familiar · Coven |
+| [Investigator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Investigator) | Field Agent · Analyst · Saboteur |
+| [Spellblade](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Spellblade) | Channeler · Spellguard · Oath Duelist |
+| [Gunslinger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Gunslinger) | Sharpshooter · Trickshot · Gunmarshal |
+| [Cavalier](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Cavalier) | Outrider · Mounted Guardian · Beast Rider |
+| [Necromancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Necromancer) | Legion · Decay · Boneweaver |
+| [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) | Puppet Warden · Artillery · Field Engineer |
+| [Warden](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden) | Moon Predator · Sentinel · Duelist |
+| [Dark Ranger](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Dark-Ranger) | Shade Archer · Spectral Marks · Banshee Caller |
+| [Runemaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Runemaster) | Runeblade · Rune Scholar · Rime Scholar |
+| [Beastmaster](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Beastmaster) | Packleader · Wildbond · Trailwarden |
+| [Hemomancer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Hemomancer) | Bloodweaver · Nightform · Lifewarden |
+| [Martial Adept](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Martial-Adept) | Guarded Staff · Open Hand · Waykeeper |
+
+## Race Dossiers
+
+| Race | Evaluation focus |
+| --- | --- |
+| [Ethereals](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ethereals) | Wrapped-energy body with recognizable armor, not a permanent bandage outfit. |
+| [Ogres](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Ogres) | A broad single-headed body whose size survives the playable-scale review. |
+| [Naga](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Naga) | A serpentine playable body with genuine tail locomotion and visible lower-body item adaptation. |
+| [Classic Worgen](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Classic-Worgen) | The older Silverpine/Arugal-associated werewolf appearance, with a player-capable rig preserving its mood. |
+| [Quilboar / Razormane](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Quilboar) | Bristles, tusks and a coherent thornland culture; Razormane remains a tribal reference. |
+| [Kobolds](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Kobolds) | A genuinely small mine-dwelling silhouette with readable earned items and full player actions. |
+| [Gnolls](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Gnolls) | The early hyena-like frontier profile with individual agency and recognizable equipment. |
+| [Furbolgs](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Furbolgs) | A broad forest people with substantial culture and a workable full-armor presentation. |
+| [Arakkoa](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Arakkoa) | The original hunched, flightless TBC appearance rather than a later winged model. |
+| [Tuskarr](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Race-Tuskarr) | The older walrus-like coastal body and a communal seafaring identity. |
 
 ## Project Reference
 
@@ -92,6 +132,6 @@ Changes merged into `main` automatically update the wiki, including its topic ca
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
+> Source: [docs/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/README.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/README.md)
 
 </details>

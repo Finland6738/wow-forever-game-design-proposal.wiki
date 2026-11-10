@@ -28,7 +28,7 @@
 
 > This is a behavior specification and an illustrative data model. It is not production code, an API contract, a database migration, or a description of Blizzard's internal systems. Exact budgets, performance costs and engine integration need investigation.
 
-![Server-owned policies validate equipment, finite Runes, contextual scope and one repertoire entry before computing the effective loadout.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/power-validation.svg)
+![Server-owned policies validate equipment, finite Runes, contextual scope and one repertoire entry before computing the effective loadout.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/4cfd61d79896bef934e1017de6dddbb83d421b53/assets/diagrams/power-validation.svg)
 
 ## Invariants
 
@@ -270,6 +270,12 @@ These are proposed implementation acceptance cases, not tests executed against a
 | An NPC is greeted repeatedly or a zone boundary is crossed in a loop | No fresh Explorer objective claim is created |
 | A high prestige tier is reached | Grants approved recognition only; no stats, increased loot/material yield or activity-access gate |
 | A new race or class prototype is added | Fits permanent budgets and activity policies; no mandatory racial utility or new required party slot |
+| A candidate class has three talent trees | Evaluate actual point allocation, prerequisites and hybrid builds; do not assume three mutually exclusive full kits |
+| Moon Predator fights at different world times | Uses the same internal combat-cycle rules; personal combat toggles cannot reset an active encounter's phase |
+| A primed companion action has several hit components | Consumes one enhancement entitlement and applies the reviewed total effect once |
+| A cold damage state is applied to a slow-immune boss | Damage eligibility and control immunity resolve separately under the tree policy |
+| An anchored remote caster must move | Owner stays vulnerable; movement cancels/reconfigures the channel with the published cost and recovery |
+| A rare intervention is spent during an encounter | Personal combat loss does not restore its finite allowance |
 | A new race finishes its introduction | Can choose Alliance or Horde; its ancestry does not force membership |
 | A neutral-origin race chooses a Warfare city | Only standards eligible for its chosen major faction are offered |
 | An unusual anatomy equips leg/foot armor | Keeps ordinary slot effects and a recognizable approved visual adaptation |
@@ -305,6 +311,6 @@ The largest unresolved risk is effective-power balancing across classes and enco
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/04-technical-framework.md)
+> Source: [docs/04-technical-framework.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/04-technical-framework.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/04-technical-framework.md)
 
 </details>

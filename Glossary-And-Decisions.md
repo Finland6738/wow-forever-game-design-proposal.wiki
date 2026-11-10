@@ -93,12 +93,14 @@
 | D26 | Artificer tank uses stationary movable dummies with independent HP repaired only by the Artificer; autonomous capstone is extra and temporary | Selected concept; exact budgets open | [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) |
 | D27 | Summoner beings follow/order-attack, cannot be selected and have no HP; counterplay targets the caster/effects | Selected constraint | [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner#targetability-and-counterplay) |
 | D28 | Summoner contains Swarmcaller and Soulbinder DPS trees and Sporekeeper pure support | Selected three-tree direction; kit/numbers require testing | [Summoner trees](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner) |
+| D29 | Each candidate class has three Vanilla-style talent trees; hybrid allocation is evaluated at the approved level-60 point budget | Selected structure; individual proposed kits require evaluation | [Implementation contract](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard#class-and-talent-tree-contract) |
+| D30 | Moon Predator alternates through an automatic internal combat cycle, independent of world day/night | Selected constraint; phase timing/reset parameters open | [Moon Predator](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Warden#moon-predator) |
 
 Keep IDs stable when clarifying a decision. A substantial reversal should explain the affected player experience, trade-off and evidence, with a change-history entry. Unsettled numbers must not quietly become fixed rules merely because a wiki page describes them.
 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/13-glossary-and-decisions.md)
+> Source: [docs/13-glossary-and-decisions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/13-glossary-and-decisions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/13-glossary-and-decisions.md)
 
 </details>

@@ -33,6 +33,8 @@ Useful feedback describes the affected player, a specific situation, the propose
 6. Put images in `assets/images/`, editable diagrams in `assets/diagrams/`, and document provenance in [assets/README.md](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Asset-Notes).
 7. Record material design decisions in [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Change-History).
 8. Use the established race names and English class archetypes in the catalog, with self-contained mechanic descriptions. Original alternatives remain labeled; put personal background in the author section.
+9. Keep each class/race dossier and its overview synchronized. Class candidates have three talent trees; record role, resource/state transitions, baseline actions, talent anchors and acceptance scenes. Update the [mechanic coverage register](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage) when moving a study between trees.
+10. Follow the [implementation evidence standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard): a prose specification does not establish engine feasibility, complete talent balance or race asset compatibility.
 
 ## Wiki updates
 
@@ -63,6 +65,6 @@ For substantial changes, use a `codex/` branch or another descriptive contributo
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CONTRIBUTING.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/CONTRIBUTING.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CONTRIBUTING.md)
+> Source: [CONTRIBUTING.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/CONTRIBUTING.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CONTRIBUTING.md)
 
 </details>

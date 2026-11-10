@@ -39,7 +39,7 @@ The wider endgame could grow through:
 
 Warfare now focuses on capturing designated guard-and-boss camps and expressing service through city-themed cosmetic rewards. The preferred bivalent prototype combines ordinary Horde/Alliance combat and local voluntary city rivalry, with a separate NPC-managed flag. Base cosmetics remain owned; city variants require eligible service, and changing city loses some reputation. Detailed capture/support rules and the penalty amount still need testing.
 
-Future updates could also explore established peoples from Vanilla/TBC/Wrath, starting with ten race candidates and a choice of either faction after their introduction. Equipment should stay recognizable through anatomy-specific fitting. English class archetypes now have a role/spec matrix, detailed Artificer tank and Summoner dossiers, and a pure-support proposal that can replace one DPS without making support compulsory. These remain narrative, technical and balance studies rather than a release roster.
+Future updates could also explore established peoples from Vanilla/TBC/Wrath, with ten individual race dossiers and either-faction choice after their introduction. Equipment should stay recognizable through anatomy-specific fitting. Eighteen English class archetypes have individual dossiers and three talent-tree specifications each, with a traceable mechanical-study audit. Pure support can replace one DPS without becoming compulsory. These remain implementation-evaluation proposals rather than a validated release roster.
 
 The important constraint is that these activities remain parallel choices. PvP buffs should not be raid prerequisites, world artifacts should have reasonable functional alternatives, and Challenge competition should not require farming old gear.
 
@@ -54,6 +54,6 @@ Would local raid progression feel rewarding with stable permanent power? What wo
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/forum-summary.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/forum-summary.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/forum-summary.md)
+> Source: [docs/forum-summary.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/forum-summary.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/forum-summary.md)
 
 </details>

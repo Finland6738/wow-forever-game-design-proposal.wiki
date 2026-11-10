@@ -3,6 +3,7 @@
 <details>
 <summary>On this page</summary>
 
+- [0.9 — 2026-11-10](#09--2026-11-10)
 - [0.8 — 2026-11-10](#08--2026-11-10)
 - [0.7 — 2026-11-10](#07--2026-11-10)
 - [0.6 — 2026-11-10](#06--2026-11-10)
@@ -15,6 +16,16 @@
 </details>
 
 # Change history
+
+## 0.9 — 2026-11-10
+
+- Added individual implementation-evaluation dossiers for all eighteen candidate classes and ten established race candidates; retained overview pages as navigation and comparison indexes.
+- Selected three Vanilla-style talent trees per candidate class and specified all 54 tree identities, roles, baseline actions, talent anchors and acceptance work; removed the previous-alias table column.
+- Selected an automatic internal combat cycle for the two-form Moon Predator, independent of world day/night.
+- Added a traceable coverage audit for the latest nine mechanical studies, the four earlier studies and the supplied tabletop-style archetypes; recorded preserved decisions, adaptations and exclusions.
+- Gave companion next-action priming, finite interventions, anchored remote casting and cold-state consumption explicit homes rather than leaving them as unattached ideas.
+- Added an implementation/evidence standard covering target validation, state recovery, point-grid/hybrid review, power profiles, race wardrobe/animation proof and production-readiness gates.
+- Added categorized Class Dossiers and Race Dossiers to the automatically synchronized wiki; final numerical balance and engine/asset validation remain unperformed.
 
 ## 0.8 — 2026-11-10
 
@@ -87,6 +98,6 @@ This version describes a design proposal. It does not ship gameplay systems or r
 <details>
 <summary>Source and editing</summary>
 
-> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CHANGELOG.md)
+> Source: [CHANGELOG.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/CHANGELOG.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/CHANGELOG.md)
 
 </details>

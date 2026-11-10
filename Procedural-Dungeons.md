@@ -17,7 +17,7 @@
 
 [← Main proposal](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Proposal) · [Documentation index](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Documentation-Index) · [Dungeon modes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Dungeons) · [Technical rules](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Technical-Framework)
 
-![A world portal admits 5–20 level-60 players to a committed seed with one to five generated floors and checkpoint-bound scaling.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/assets/diagrams/procedural-expedition.svg)
+![A world portal admits 5–20 level-60 players to a committed seed with one to five generated floors and checkpoint-bound scaling.](https://raw.githubusercontent.com/Finland6738/wow-forever-game-design-proposal/4cfd61d79896bef934e1017de6dddbb83d421b53/assets/diagrams/procedural-expedition.svg)
 
 ## Explore an uncertain route together
 
@@ -109,6 +109,6 @@ Pilot one environment family, a small encounter pool and limited depth first. Va
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/07-procedural-expeditions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/07-procedural-expeditions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/07-procedural-expeditions.md)
+> Source: [docs/07-procedural-expeditions.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/07-procedural-expeditions.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/07-procedural-expeditions.md)
 
 </details>

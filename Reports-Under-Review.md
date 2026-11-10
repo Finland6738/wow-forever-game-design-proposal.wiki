@@ -77,6 +77,6 @@ Specify the smallest useful Rune/repertoire and Warfare pilots, choose stat and 
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/proposals/incoming-reports-review.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/proposals/incoming-reports-review.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/proposals/incoming-reports-review.md)
+> Source: [docs/proposals/incoming-reports-review.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/proposals/incoming-reports-review.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/proposals/incoming-reports-review.md)
 
 </details>

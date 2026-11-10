@@ -33,8 +33,10 @@ New regions also create maintenance commitments: pathing, quest continuity, even
 
 | Topic | Scope |
 | --- | --- |
-| [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races) | Ten established Vanilla/TBC/Wrath candidates, six original alternatives, neutral origins and visible armor adaptations |
-| [Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) | Eighteen English archetype families, roles, candidate specializations and thirteen mapped studies |
+| [Races](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Races) | Ten individual Vanilla/TBC/Wrath race dossiers, secondary original alternatives, neutral origins and visible armor adaptations |
+| [Classes](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Classes) | Eighteen individual class dossiers and 54 talent-tree specifications, with roles and baseline actions |
+| [Implementation Standard](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Identity-Implementation-Standard) | State/ability handoff, talent allocation, hybrid builds, asset proof and evidence gates |
+| [Mechanic Coverage](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Archetype-And-Mechanic-Coverage) | Latest nine studies, four earlier studies and tabletop-style archetype mapping |
 | [Roles and Specializations](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Roles) | Pure support, two viable five-player compositions and recorded/open decisions |
 | [Artificer](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Artificer) | Tank dummies, hammer positioning, repairs, threat and extra autonomous capstone puppet |
 | [Summoner](https://github.com/Finland6738/wow-forever-game-design-proposal/wiki/Class-Summoner) | Insects, souls/wisps, non-selectable beings without HP and the proposed third tree |
@@ -44,6 +46,6 @@ New regions can introduce stories and cultures without committing a new playable
 <details>
 <summary>Source and editing</summary>
 
-> Source: [docs/09-regions-races-and-classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/e66eb69e0b85e9b4122c0c1e10f31d61aa2426eb/docs/09-regions-races-and-classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/09-regions-races-and-classes.md)
+> Source: [docs/09-regions-races-and-classes.md](https://github.com/Finland6738/wow-forever-game-design-proposal/blob/4cfd61d79896bef934e1017de6dddbb83d421b53/docs/09-regions-races-and-classes.md) · [Edit the concept](https://github.com/Finland6738/wow-forever-game-design-proposal/edit/main/docs/09-regions-races-and-classes.md)
 
 </details>
